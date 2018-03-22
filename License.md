@@ -1,8 +1,8 @@
-This project is licensed under the LGPL v3.0 with the following exceptions.
+MobileFFmpeg is licensed under the LGPL v3.0 with the following exceptions.
 
 ## ffmpeg
 
-ffmpeg is licensed under the LGPL v3.0. Source code, under ffmpeg folder, is not modified and includes all files from original v3.4.2 release.
+ffmpeg is licensed under the LGPL v3.0. Source code, under src/ffmpeg folder, is not modified and includes all files from original v3.4.2 release.
 
 ### fontconfig
 
@@ -34,15 +34,15 @@ DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
 TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
 
-#### freetype
+### freetype
 
 freetype is licensed under BSD like FreeType License.
 
-#### fribidi
+### fribidi
 
-fribidi is licensed under the LGPL v2.1. Source code, under fribidi folder, is not modified and includes all files from original v1.0.1 release.
+fribidi is licensed under the LGPL v2.1. Source code, under src/fribidi folder, is not modified and includes all files from original v1.0.1 release.
 
-#### giflib
+### giflib
 
 giflib is licensed under the MIT License with the following notice.
 
@@ -65,27 +65,27 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 
-#### gmp
+### gmp
 
-gmp is licensed under the LGPL v3.0. Source code, under gmp folder, is not modified and includes all files from original v6.1.2 release.
+gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not modified and includes all files from original v6.1.2 release.
 
-#### gnutls
+### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under gnutls folder, is not modified and includes all files from original v3.5.18 release.
+gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from original v3.5.18 release.
 
-#### lame
+### lame
 
-lame is licensed under the LGPL v2.0. Source code, under lame folder, is not modified and includes all files from original v3.100 release.
+lame is licensed under the LGPL v2.0. Source code, under src/lame folder, is not modified and includes all files from original v3.100 release.
 
-#### libass
+### libass
 
 libass is licensed under the ISC License.
 
-#### libiconv
+### libiconv
 
-libiconv is licensed under the LGPL v2.0. Source code, under libiconv folder, is not modified and includes all files from original v1.15 release.
+libiconv is licensed under the LGPL v2.0. Source code, under src/libiconv folder, is not modified and includes all files from original v1.15 release.
 
-#### libjpeg
+### libjpeg
 
 libjpeg is licensed under the following BSD like license.
 
@@ -138,7 +138,7 @@ to produce "uncompressed GIFs".  This technique does not use the LZW
 algorithm; the resulting GIF files are larger than usual, but are readable
 by all standard GIF decoders.
 
-#### libpng
+### libpng
 
 libpng is licensed under the Libpng License with the following notice.
 
@@ -235,7 +235,7 @@ supporting the PNG file format in commercial products.  If you use this
 source code in a product, acknowledgment is not required but would be
 appreciated.
 
-#### libtheora
+### libtheora
 
 libtheora is licensed under the 3-clause BSD License with the following notice.
 
@@ -268,11 +268,11 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-#### libuuid
+### libuuid
 
 libuuid is licensed under the Modified BSD License.
 
-#### libvpx
+### libvpx
 
 libvpx is licensed under the New BSD License with the following notice.
 
@@ -307,7 +307,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-#### libwebp
+### libwebp
 
 libwebp is licensed under the New BSD License with the following notice.
 
@@ -341,7 +341,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-#### libxml2
+### libxml2
 
 libxml2 is licensed under the MIT License with the following notice.
 
@@ -369,19 +369,19 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-#### nettle
+## nettle
 
-nettle is licensed under the LGPL v3.0. Source code, under nettle folder, is not modified and includes all files from original v3.4 release.
+nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from original v3.4 release.
 
-#### opencore-amr
+### opencore-amr
 
 opencore-amr is licensed under the Apache License v2.0.
 
-#### shine
+### shine
 
-shine is licensed under the LGPL v2.0. Source code, under shine folder, is not modified and includes all files from original v3.1.1 release.
+shine is licensed under the LGPL v2.0. Source code, under src/shine folder, is not modified and includes all files from original v3.1.1 release.
 
-#### speex
+### speex
 
 speex is licensed under the Revised BSD License with the following notice.
 
@@ -421,7 +421,7 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-#### tiff
+### tiff
 
 tiff is licensed under the following BSD like license.
 
@@ -447,7 +447,7 @@ WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
 LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
 OF THIS SOFTWARE.
 
-#### wavpack
+### wavpack
 
 wavpack is licensed under the New BSD License with the following notice.
 
