@@ -1,10 +1,10 @@
 This project is licensed under the LGPL v3.0 with the following exceptions.
 
-#### ffmpeg
+## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. Source code, under ffmpeg folder, is not modified and includes all files from original v3.4.2 release.
 
-#### fontconfig
+### fontconfig
 
 fontconfig is licensed with the following open-source license.
 
