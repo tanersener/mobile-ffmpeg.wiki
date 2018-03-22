@@ -86,14 +86,14 @@ Libraries:
 ##### 1. Default build
 `android.sh` is called without any options. FFmpeg is built for all five platforms without any external library support.
 
-![](android_default.gif)
+![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/android_default.gif)
 
 ##### 2. Full build
 `android.sh` is called with `--full` option. FFmpeg is built for all five platforms with all external libraries enabled.
 
-![](android_full.gif)
+![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/android_full.gif)
 
 ##### 3. Custom build
 `android.sh` is called with a series of `--enable-*` and `--disable-*` options. Options define which platforms and libraries will be built.
 
-![](android_custom.gif)
+![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/android_custom.gif)
