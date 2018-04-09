@@ -1,4 +1,4 @@
-This project contains source code of FFmpeg and the following libraries. MobileFFmpeg top level scripts (android.sh, ios.sh) automatically compiles these libraries based on build options.
+This project contains source code of FFmpeg and the following libraries. MobileFFmpeg top level scripts (android.sh, ios.sh) automatically compile these libraries based on build options.
 
 ### Supported Libraries
 
