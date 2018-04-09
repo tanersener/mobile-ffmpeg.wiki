@@ -3,7 +3,9 @@ This project contains source code of FFmpeg and the following libraries.
 ### Supported Libraries
 
 These libraries are supported by FFmpeg and needs to be compiled before FFmpeg.
-Below you can find their respective versions and dependencies.
+Below you can find their respective versions and dependencies. 
+
+MobileFFmpeg top level scripts (android.sh, ios.sh) automatically compiles these libraries based on build options.
 
 - fontconfig v2.12.93
     - depends libuuid, libxml2, libiconv, freetype
@@ -13,6 +15,7 @@ Below you can find their respective versions and dependencies.
 - gmp v6.1.2
 - gnutls v3.5.18
     - depends nettle, gmp, libiconv
+- kvazaar v1.2.0
 - libiconv v1.15
 - lame v3.100
     - depends libiconv
