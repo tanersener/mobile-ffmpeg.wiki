@@ -1,11 +1,9 @@
-This project contains source code of FFmpeg and the following libraries.
+This project contains source code of FFmpeg and the following libraries. MobileFFmpeg top level scripts (android.sh, ios.sh) automatically compiles these libraries based on build options.
 
 ### Supported Libraries
 
 These libraries are supported by FFmpeg and needs to be compiled before FFmpeg.
 Below you can find their respective versions and dependencies. 
-
-MobileFFmpeg top level scripts (android.sh, ios.sh) automatically compiles these libraries based on build options.
 
 - fontconfig v2.12.93
     - depends libuuid, libxml2, libiconv, freetype
