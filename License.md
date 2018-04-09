@@ -73,6 +73,20 @@ gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not m
 
 gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from original v3.5.18 release.
 
+### kvazaar
+
+kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to "rt library". Other than that, all files are from original v1.2.0 release.
+
+Copyright to the code is held by the following parties:
+2012-2015              Tampere University of Technology
+2014                   CES-Creative Electronic Systems SA
+2013-2015              Private individuals who contributed to Kvazaar
+2010-2012              ITU/ISO/IEC
+
+Kvazaar uses x264asm abstraction layer -library (included in src/x86/x86inc.asm) licensed under ISC license.
+
+Kvazaar uses "Greatest" C unit testing library, licensed under ISC license. A fork of the library is included in the git project as a submodule. The original can be found at https://github.com/silentbicycle/greatest .
+
 ### lame
 
 lame is licensed under the LGPL v2.0. Source code, under src/lame folder, is not modified and includes all files from original v3.100 release.
