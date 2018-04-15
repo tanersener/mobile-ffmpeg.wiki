@@ -321,7 +321,7 @@ libuuid is licensed under the Modified BSD License.
 
 ### libvorbis
 
-libvorbis is licensed under the 3-clause BSD License with the following notice. Source code, under src/libvorbis folder, is not modified but configure script is edited to remove '-force_cpusubtype_ALL' flag for Darwin. Other than that, all files are from original v1.3.5 release.
+libvorbis is licensed under the 3-clause BSD License with the following notice. Source code, under src/libvorbis folder, is not modified but configure script is edited to remove "force_cpusubtype_ALL" flag for Darwin. Other than that, all files are from original v1.3.5 release.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
