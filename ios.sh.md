@@ -20,6 +20,7 @@ Platforms:
 
 Libraries:
   --full			enables all external libraries
+  --enable-ios-zlib             build with built-in zlib
   --enable-fontconfig		build with fontconfig
   --enable-freetype		build with freetype
   --enable-fribidi		build with fribidi
