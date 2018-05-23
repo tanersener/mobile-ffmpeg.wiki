@@ -1,3 +1,0 @@
-Github includes many repositories which include instructions to build FFmpeg from source. Contrarily, most of them are platform specific and include instructions to build only one mobile platform, either Android or IOS. Besides, majority of them targets on building FFmpeg only and external library support is not covered enough. Furthermore, some repositories are licensed under GPL and bound you to open your source code if you distribute your application.
-
-This repository aims to fill this gap and help everyone who needs to use FFmpeg on both mobile platforms with support for external libraries without GPL restrictions.
