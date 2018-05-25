@@ -556,3 +556,8 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+## other
+
+### test application assets
+Three photos (colosseum.jpg, pyramid.jpg and tajmahal.jpg) used in test applications, under `android/test-app/src/main/res/drawable` folder for Android Test App, under `ios/test-app/Resources` folder for IOS Test App) are published in the public domain.
