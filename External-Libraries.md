@@ -1,8 +1,8 @@
-This project contains source code of FFmpeg and the following external libraries. MobileFFmpeg top level scripts (android.sh, ios.sh) automatically compile these libraries based on build options.
+This project contains source code of FFmpeg and the following external libraries. MobileFFmpeg top level build scripts (android.sh, ios.sh) automatically compile these libraries based on build options.
 
 ### External Libraries
 
-These libraries are supported by FFmpeg and needs to be compiled before FFmpeg.
+These libraries are supported by FFmpeg and needs to be compiled before FFmpeg when enabled.
 Below you can find their respective versions and dependencies. 
 
 - fontconfig v2.12.93
@@ -35,7 +35,7 @@ Below you can find their respective versions and dependencies.
 
 ### Supplementary Packages
 
-Supplementary packages are libraries required to compile external libraries.
+Supplementary packages are libraries required to compile external libraries. Please note that when top level scripts build an external library, its supplementary packages are built first before the external library itself.
 
 - giflib v5.1.4
 - libjpeg v9c
