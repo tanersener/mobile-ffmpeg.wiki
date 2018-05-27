@@ -284,7 +284,7 @@ appreciated.
 
 ### libtheora
 
-libtheora is licensed under the 3-clause BSD License with the following notice.
+libtheora is licensed under the 3-clause BSD License with the following notice. Source code, under src/libtheora folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from original v1.1.1 release.
 
 Copyright (C) 2002-2009 Xiph.org Foundation
 
@@ -503,7 +503,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### tiff
 
-tiff is licensed under the following BSD like license.
+tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than that, all files are from original v4.0.9 release.
 
 Copyright (c) 1988-1997 Sam Leffler
 Copyright (c) 1991-1997 Silicon Graphics, Inc.
