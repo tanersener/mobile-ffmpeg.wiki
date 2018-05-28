@@ -39,6 +39,7 @@ Libraries:
   --enable-shine		build with shine
   --enable-speex		build with speex
   --enable-wavpack		build with wavpacks
+  --reconf-LIBRARY		run autoreconf before building LIBRARY
 ```
 
 #### Example Usage
@@ -54,6 +55,6 @@ Libraries:
 ![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/ios_full.gif)
 
 ##### 3. Custom build
-`ios.sh` is called with a series of `--enable-*` and `--disable-*` options. Options define which platforms and libraries will be built.
+`ios.sh` is called with a series of `--enable-*`, `--disable-*` and `--reconf-*` options. Options define which platforms and libraries will be built, which libraries will be reconfigured.
 
 ![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/ios_custom.gif)
