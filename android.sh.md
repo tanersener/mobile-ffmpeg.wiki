@@ -1,6 +1,6 @@
-``android.sh`` builds FFmpeg for Android platform.
+``android.sh`` builds FFmpeg and MobileFFmpeg for Android platform.
 
-By default five Android ABIs (armeabi-v7a, armeabi-v7a-neon, arm64-v8a, x86 and x86_64) are built without any external libraries enabled.
+By default five Android ABIs (armeabi-v7a, armeabi-v7a-neon, arm64-v8a, x86 and x86_64) are built without any external libraries enabled. When compilation ends an Android Archive (AAR) file is created with enabled platforms inside.
 
 Options can be used to disable ABIs and/or enable external libraries.
 
