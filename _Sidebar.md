@@ -2,6 +2,7 @@
   -  [[Using]]
   -  [[Building]]
      -  [[Project Layout]]
+     -  [[Logging]]
      -  [[Android|Android]]
         -  [[Requirements]]
         -  [[android.sh|android.sh]]
