@@ -1,0 +1,49 @@
+Files in this project are organized according to the following layout.
+```
+mobile-ffmpeg/
+├── LICENSE
+├── README.md
+├── android
+│   ├── ...
+│   ├── app/
+│   ├── jni/
+│   └── test-app/
+├── android.sh
+├── build/
+│   └── ...
+├── doc/
+├── ios/
+│   ├── ...
+│   ├── src/ 
+│   └── test-app/
+├── ios.sh
+├── src/
+│   └── ...
+├── prebuilt/
+└── tools/
+    └── tag.sh
+```
+
+Project root includes six directories, two top-level build scripts (`android.sh` and `ios.sh`) for each platform, the LICENSE file and the README.md markdown file.
+- `android` folder contains files necessary to build MobileFFmpeg Android library. These are;
+
+  - Configuration files required by `gradle` 
+  - Source files stored inside `app` folder
+  - NDK build files under `jni` folder
+  - Android test application in `test-app` folder
+
+- `build` directory includes all scripts called by top-level build scripts. Android specific scripts start with `android-` prefix and IOS specific scripts start with `ios-` prefix. The other two files, prefixed with `main-`, are responsible of building an architecture for each platform.
+
+- `doc` folder contains documentation files.
+
+- `ios` directory contains MobileFFmpeg IOS library files. These are;
+
+  - Configuration files required by Autotools
+  - Source files stored inside `src` folder
+  - IOS test application in `test-app` folder
+
+- `src` directory includes source code of FFmpeg and all external libraries.
+
+- `tools` directory includes utility scripts which are invoked manually. 
+
+- After the compilation, another directory called `prebuilt` is created with compiled objects (headers, libraries, configurations, etc.) inside.
