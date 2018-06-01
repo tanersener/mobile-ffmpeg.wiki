@@ -36,7 +36,7 @@ Project root includes six directories, two top-level build scripts (`android.sh`
 
 - `doc` folder contains documentation files.
 
-- `ios` directory contains MobileFFmpeg IOS library files. These are;
+- `ios` directory contains MobileFFmpeg files for IOS platform. These are;
 
   - Configuration files required by Autotools
   - Source files stored inside `src` folder
