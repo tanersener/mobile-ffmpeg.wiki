@@ -6,7 +6,7 @@
         -  [[Prerequisites|Android-Prerequisites]]
         -  [[android.sh|android.sh]]
         -  [[Test Application]]
-        -  [[NEON Support|Android-NEON-Support]]
+        -  [[NEON|Android-NEON-Support]]
      -  [[IOS|IOS]]
         -  [[Prerequisites|IOS-Prerequisites]]
         -  [[ios.sh|ios.sh]]
