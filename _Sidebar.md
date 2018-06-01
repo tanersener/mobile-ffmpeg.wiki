@@ -1,5 +1,4 @@
 [[Home|Home]]
-  -  [[Using]]
   -  [[Building]]
      -  [[Project Layout]]
      -  [[Logging]]
