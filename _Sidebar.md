@@ -11,5 +11,6 @@
         -  [[Requirements]]
         -  [[ios.sh|ios.sh]]
         -  [[Test Application]]
+     -  [[Known Issues]]
   -  [[External Libraries|External-Libraries]]
   -  [[License|License]]
