@@ -1,6 +1,6 @@
 [[Home|Home]]
+  -  [[Project Layout]]
   -  [[Building]]
-     -  [[Project Layout]]
      -  [[Logging]]
      -  [[Android|Android]]
         -  [[Prerequisites|Android-Prerequisites]]
