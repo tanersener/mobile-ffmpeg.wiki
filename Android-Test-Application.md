@@ -2,4 +2,4 @@ There is an Android test application under the `android/test-app` folder. You ca
 
 Current version of this app demonstrates running FFmpeg commands, collecting logs and creating video slideshows.
 
-![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/android_test_app.gif)
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/android_test_app.gif" width="320">
