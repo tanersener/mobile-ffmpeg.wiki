@@ -5,8 +5,12 @@ Use these scripts to build MobileFFmpeg for each platform. For Android you will 
 Both `android.sh` and `ios.sh` can be customized to override default settings. [android.sh](https://github.com/tanersener/mobile-ffmpeg/wiki/android.sh) and [ios.sh](https://github.com/tanersener/mobile-ffmpeg/wiki/ios.sh) pages include details of all available build options.
 
 ##### Android
->export ANDROID_NDK_ROOT=\<Android NDK Path\><br>
->./android.sh
+```
+export ANDROID_NDK_ROOT=<Android NDK Path>
+./android.sh
+```
 
 ##### IOS
->./ios.sh
+```
+./ios.sh
+```
