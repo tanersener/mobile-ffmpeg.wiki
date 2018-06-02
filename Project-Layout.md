@@ -39,7 +39,7 @@ Project root includes six directories, two top-level build scripts (`android.sh`
 
 - `ios` directory contains MobileFFmpeg files for IOS platform. These are;
 
-  - Configuration files required by Autotools
+  - Configuration files required by `Autotools`
   - Documentation configuration file for `doxygen`
   - Source files stored inside `src` folder
   - IOS test application in `test-app` folder
