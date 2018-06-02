@@ -27,7 +27,8 @@ mobile-ffmpeg/
 Project root includes six directories, two top-level build scripts (`android.sh` and `ios.sh`) for each platform, the LICENSE file and the README.md markdown file.
 - `android` folder contains files necessary to build MobileFFmpeg Android library. These are;
 
-  - Configuration files required by `gradle` 
+  - Configuration files required by `gradle`
+  - Documentation configuration file for `doxygen`
   - Source files stored inside `app` folder
   - NDK build files under `jni` folder
   - Android test application in `test-app` folder
@@ -39,6 +40,7 @@ Project root includes six directories, two top-level build scripts (`android.sh`
 - `ios` directory contains MobileFFmpeg files for IOS platform. These are;
 
   - Configuration files required by Autotools
+  - Documentation configuration file for `doxygen`
   - Source files stored inside `src` folder
   - IOS test application in `test-app` folder
 
