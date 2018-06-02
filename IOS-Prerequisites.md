@@ -1,11 +1,11 @@
 1. The following packages are required by the build scripts.
-
->autoconf automake libtool pkg-config
-
+```
+autoconf automake libtool pkg-config
+```
 2. These optional packages should be installed only if you want to build corresponding external libraries.
-
->gcc cmake gperf yasm texinfo
-
+```
+gcc cmake gperf yasm texinfo
+```
 - **cmake v3.9.x or later** required by libwebp
 - **gcc** required by freetype, fribidi
 - **gperf** required by fontconfig
