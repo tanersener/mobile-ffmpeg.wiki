@@ -1,6 +1,6 @@
 1. The following packages are required by the build scripts.
 ```
-autoconf automake libtool pkg-config gettext
+autoconf automake libtool pkg-config
 ```
 2. These optional packages should be installed only if you want to build corresponding external libraries.
 ```
