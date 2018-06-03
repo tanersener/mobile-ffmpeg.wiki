@@ -1,6 +1,9 @@
 [[Home|Home]]
   -  [[Project Layout]]
   -  [[API]]
+     -  [Android API](https://tanersener.github.io/mobile-ffmpeg/android/javadoc)
+     -  [Android Native API](https://tanersener.github.io/mobile-ffmpeg/ios/html) 
+     -  [IOS API](https://tanersener.github.io/mobile-ffmpeg/android/doc/html)
   -  [[Building]]
      -  [[Logging]]
      -  [[Android|Android]]
