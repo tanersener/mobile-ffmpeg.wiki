@@ -1,1 +1,1 @@
-Below you can find documentation for all APIs exposed.
+Use sidebar to navigate API documentation.
