@@ -11,7 +11,7 @@ mobile-ffmpeg/
 ├── android.sh
 ├── build/
 │   └── ...
-├── doc/
+├── docs/
 ├── ios/
 │   ├── ...
 │   ├── src/ 
@@ -35,7 +35,7 @@ Project root includes six directories, two top-level build scripts (`android.sh`
 
 - `build` directory includes all scripts called by top-level build scripts. Android specific scripts start with `android-` prefix and IOS specific scripts start with `ios-` prefix. The other two files, prefixed with `main-`, are responsible of building an architecture for each platform.
 
-- `doc` folder contains documentation files.
+- `docs` folder contains documentation files.
 
 - `ios` directory contains MobileFFmpeg files for IOS platform. These are;
 
