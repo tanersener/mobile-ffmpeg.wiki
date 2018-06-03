@@ -1,5 +1,6 @@
 [[Home|Home]]
   -  [[Project Layout]]
+  -  [[API]]
   -  [[Building]]
      -  [[Logging]]
      -  [[Android|Android]]
