@@ -1,6 +1,7 @@
+Below you can find documentation for all APIs exposed.
 
-[Android API Javadoc](https://tanersener.github.io/mobile-ffmpeg/android/javadoc)
+[Android API](https://tanersener.github.io/mobile-ffmpeg/android/javadoc)
 
-[Android API Native Documenation](https://tanersener.github.io/mobile-ffmpeg/ios/html) 
+[Android Native API](https://tanersener.github.io/mobile-ffmpeg/ios/html) 
 
-[IOS API Documenation](https://tanersener.github.io/mobile-ffmpeg/android/doc/html)
+[IOS API](https://tanersener.github.io/mobile-ffmpeg/android/doc/html)
