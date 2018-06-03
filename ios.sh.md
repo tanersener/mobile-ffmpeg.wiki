@@ -47,14 +47,14 @@ Libraries:
 ##### 1. Default build
 `ios.sh` is called without any options. FFmpeg is built for all five platforms without any external library support.
 
-![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/ios_default.gif)
+![](https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/ios_default.gif)
 
 ##### 2. Full build
 `ios.sh` is called with `--full` option. FFmpeg is built for all five platforms with all external libraries enabled.
 
-![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/ios_full.gif)
+![](https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/ios_full.gif)
 
 ##### 3. Custom build
 `ios.sh` is called with a series of `--enable-*`, `--disable-*` and `--reconf-*` options. Options define which platforms and libraries will be built, which libraries will be reconfigured.
 
-![](https://github.com/tanersener/mobile-ffmpeg/blob/master/doc/ios_custom.gif)
+![](https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/ios_custom.gif)
