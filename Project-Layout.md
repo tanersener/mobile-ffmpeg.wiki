@@ -2,8 +2,9 @@ Files in this project are organized according to the following layout.
 ```
 mobile-ffmpeg/
 ├── LICENSE
+├── LICENSE.GPLv3
 ├── README.md
-├── android
+├── android/
 │   ├── ...
 │   ├── app/
 │   ├── jni/
@@ -20,11 +21,12 @@ mobile-ffmpeg/
 ├── src/
 │   └── ...
 ├── prebuilt/
-└── tools/
-    └── tag.sh
+├── tools/
+│   └── ...
+└── .tmp/
 ```
 
-Project root includes six directories, two top-level build scripts (`android.sh` and `ios.sh`) for each platform, the LICENSE file and the README.md markdown file.
+Project root includes six directories, two top level build scripts (`android.sh` and `ios.sh`), two LICENSE files and the README.md markdown file.
 - `android` folder contains files necessary to build MobileFFmpeg Android library. These are;
 
   - Configuration files required by `gradle`
@@ -48,4 +50,4 @@ Project root includes six directories, two top-level build scripts (`android.sh`
 
 - `tools` directory includes utility scripts which are invoked manually. 
 
-- After the compilation, another directory called `prebuilt` is created with compiled objects (headers, libraries, configurations, etc.) inside.
+- After the compilation, a directory called `prebuilt` with compiled objects (headers, libraries, configurations, etc.) inside and a temp directory with `.tmp` name is created. 
