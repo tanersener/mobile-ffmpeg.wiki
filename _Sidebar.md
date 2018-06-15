@@ -8,6 +8,7 @@
   -  [[Building]]
      -  [[Logs]]
      -  [[Reconf Option]]
+     -  [[Rebuild Option]]
      -  [[Android|Android]]
         -  [[Prerequisites|Android-Prerequisites]]
         -  [[android.sh|android.sh]]
