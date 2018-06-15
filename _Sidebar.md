@@ -7,7 +7,7 @@
      -  [IOS API](https://tanersener.github.io/mobile-ffmpeg/android/doc/html)
   -  [[Building]]
      -  [[Logs]]
-     -  [[Reconfiguring]]
+     -  [[Reconf Option]]
      -  [[Android|Android]]
         -  [[Prerequisites|Android-Prerequisites]]
         -  [[android.sh|android.sh]]
