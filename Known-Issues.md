@@ -1,3 +1,22 @@
 - On very few occasions, top level build scripts fail to build one of the external libraries randomly.
 When the details are analyzed it is seen that compilation fails due to not-existing cpu specific instructions.
 When the top level script is run again the error disappears. I guess somehow cleaning the previous architecture build fails and this breaks the new compilation for that library. It wasn't possible to find the exact cause of this issue since it happens rarely and disappears on the next run.
+
+- Some libraries, like `xvidcore` below, may fail when performing an I/O operation during compile. It is a race condition and occurs because build scripts do not support parallel execution well. Rebuild that library and error will be gone. 
+```
+  A: utils/x86_asm/mem_transfer_mmx.asm
+  A: utils/x86_asm/mem_transfer_3dne.asm
+  A: utils/x86_asm/interlacing_mmx.asm
+install: mkdir =build/utils/x86_asm: File exists
+make: *** [utils/x86_asm/mem_transfer_3dne.o] Error 71
+make: *** Waiting for unfinished jobs....
+```
+
+### IOS
+- `autoreconf` receives the following error if `gettext` path is not correctly set by `Homebrew`.
+```
+Can't exec "autopoint": No such file or directory at /usr/local/Cellar/autoconf/2.69/share/autoconf/Autom4te/FileUtils.pm line 345.
+autoreconf: failed to run autopoint: No such file or directory
+autoreconf: autopoint is needed because this package uses Gettext
+```
+You can fix it by running either `brew link gettext --force` or `echo 'export PATH="/usr/local/opt/gettext/bin:$PATH"' >> ~/.bash_profile`.
