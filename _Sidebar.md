@@ -5,7 +5,7 @@
      -  [Android API](https://tanersener.github.io/mobile-ffmpeg/android/javadoc)
      -  [Android Native API](https://tanersener.github.io/mobile-ffmpeg/ios/html) 
      -  [IOS API](https://tanersener.github.io/mobile-ffmpeg/android/doc/html)
-  -  [[Building Source]]
+  -  [[Building]]
      -  [[Logging]]
      -  [[Reconfiguring]]
      -  [[Android|Android]]
