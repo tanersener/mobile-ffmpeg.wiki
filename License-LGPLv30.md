@@ -727,4 +727,6 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ***
 
-**PS:** Three photos (`colosseum.jpg`, `pyramid.jpg` and `tajmahal.jpg`) used in test applications, under `android/test-app/src/main/res/drawable` folder for Android Test App and `ios/test-app/Resources` folder for IOS Test App, are published in the public domain.
+### other
+ 
+- Three photos (`colosseum.jpg`, `pyramid.jpg` and `tajmahal.jpg`) used in test applications, under `android/test-app/src/main/res/drawable` folder for Android Test App and `ios/test-app/Resources` folder for IOS Test App, are published in the public domain.
