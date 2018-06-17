@@ -13,7 +13,7 @@ All notable changes to this project will be documented in this file.
 - Licensed under `LGPL v3.0` or `GPL v3.0`
 
 ## [v1.0](https://github.com/tanersener/mobile-ffmpeg/tree/v1.0) - 04-06-2018
-- Build scrips generated around `FFmpeg v3.4.2`
+- Build scrips generated for `FFmpeg v3.4.2`
 - Supports 5 Android and 5 IOS platforms
 - 18 external libraries can be enabled for FFmpeg
 - Shared libraries generated for both Android and IOS
