@@ -4,6 +4,32 @@ MobileFFmpeg is licensed under the LGPL v3.0 with the following exceptions.
 
 ffmpeg is licensed under the LGPL v3.0. Source code, under src/ffmpeg folder, is not modified and includes all files from original v3.4.2 release.
 
+### expat
+
+expat is licensed under the MIT License with the following copyright notice.
+
+Copyright (c) 1998-2000 Thai Open Source Software Center Ltd and Clark Cooper
+Copyright (c) 2001-2017 Expat maintainers
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
 ### fontconfig
 
 fontconfig is licensed with the following open-source license.
@@ -44,7 +70,7 @@ fribidi is licensed under the LGPL v2.1. Source code, under src/fribidi folder, 
 
 ### giflib
 
-giflib is licensed under the MIT License with the following notice.
+giflib is licensed under the MIT License with the following copyright notice.
 
 The GIFLIB distribution is Copyright (c) 1997  Eric S. Raymond
 
@@ -154,7 +180,7 @@ by all standard GIF decoders.
 
 ### libogg
 
-libogg is licensed under the 3-clause BSD License with the following notice.
+libogg is licensed under the 3-clause BSD License with the following copyright notice.
 
 Copyright (c) 2002, Xiph.org Foundation
 
@@ -187,7 +213,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### libpng
 
-libpng is licensed under the Libpng License with the following notice.
+libpng is licensed under the Libpng License with the following copyright notice.
 
 libpng versions 1.0.7, July 1, 2000 through 1.6.34, September 29, 2017 are
 Copyright (c) 2000-2002, 2004, 2006-2017 Glenn Randers-Pehrson, are
@@ -284,7 +310,7 @@ appreciated.
 
 ### libtheora
 
-libtheora is licensed under the 3-clause BSD License with the following notice. Source code, under src/libtheora folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from original v1.1.1 release.
+libtheora is licensed under the 3-clause BSD License with the following copyright notice. Source code, under src/libtheora folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from original v1.1.1 release.
 
 Copyright (C) 2002-2009 Xiph.org Foundation
 
@@ -321,7 +347,7 @@ libuuid is licensed under the Modified BSD License.
 
 ### libvorbis
 
-libvorbis is licensed under the 3-clause BSD License with the following notice. Source code, under src/libvorbis folder, is not modified but configure script is edited to remove "force_cpusubtype_ALL" flag for Darwin. Other than that, all files are from original v1.3.5 release.
+libvorbis is licensed under the 3-clause BSD License with the following copyright notice. Source code, under src/libvorbis folder, is not modified but configure script is edited to remove "force_cpusubtype_ALL" flag for Darwin. Other than that, all files are from original v1.3.5 release.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
@@ -354,7 +380,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### libvpx
 
-libvpx is licensed under the New BSD License with the following notice.
+libvpx is licensed under the New BSD License with the following copyright notice.
 
 Copyright (c) 2010, The WebM Project authors. All rights reserved.
 
@@ -389,7 +415,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### libwebp
 
-libwebp is licensed under the New BSD License with the following notice.
+libwebp is licensed under the New BSD License with the following copyright notice.
 
 Copyright (c) 2010, Google Inc. All rights reserved.
 
@@ -423,7 +449,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### libxml2
 
-libxml2 is licensed under the MIT License with the following notice.
+libxml2 is licensed under the MIT License with the following copyright notice.
 
 Except where otherwise noted in the source code (e.g. the files hash.c,
 list.c and the trio files, which are covered by a similar licence but
@@ -463,7 +489,7 @@ shine is licensed under the LGPL v2.0. Source code, under src/shine folder, is n
 
 ### speex
 
-speex is licensed under the Revised BSD License with the following notice.
+speex is licensed under the Revised BSD License with the following copyright notice.
 
 Copyright 2002-2008     Xiph.org Foundation
 Copyright 2002-2008     Jean-Marc Valin
@@ -529,7 +555,7 @@ OF THIS SOFTWARE.
 
 ### wavpack
 
-wavpack is licensed under the New BSD License with the following notice.
+wavpack is licensed under the New BSD License with the following copyright notice.
 
                   Copyright (c) 1998 - 2017 David Bryant
                           All rights reserved.
