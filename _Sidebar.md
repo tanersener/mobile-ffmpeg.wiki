@@ -22,3 +22,5 @@
         -  [[Test Application|IOS Test Application]]
   -  [[External Libraries|External-Libraries]]
   -  [[License|License]]
+        -  [[LGPL v3.0|License-LGPLv30]]
+        -  [[GPL v3.0|License-GPLv30]]
