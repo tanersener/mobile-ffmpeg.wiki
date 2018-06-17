@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## [v1.x](https://github.com/tanersener/mobile-ffmpeg/tree/dev-v1.x) - 18-06-2018
+## [v1.1](https://github.com/tanersener/mobile-ffmpeg/tree/v1.1) - 18-06-2018
 - New external libraries supported: `expat`, `libilbc`, `opus` and `snappy`
 - Support for GPL libraries; `x264` and `Xvid` added
 - `fontconfig` dependency changed from `libxml2` to `expat` 
