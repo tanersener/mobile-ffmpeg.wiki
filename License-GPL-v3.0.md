@@ -727,8 +727,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### x264
 
-x264 is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-x264` flag source code of `x264 snapshot-20180606-2245` is downloaded from (www.videolan.org)[ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180606-2245-stable.tar.bz2]. Top level scripts build x264 library without making any modifications.
+x264 is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-x264` flag source code of `x264 snapshot-20180606-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180606-2245-stable.tar.bz2). Top level scripts build x264 library without making any modifications.
 
 ### xvid
 
-xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.5` is downloaded from (www.xvid.com)[https://downloads.xvid.com/downloads/xvidcore-1.3.5.tar.gz]. Top level scripts build xvidcore library without making any modification.
+xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.5` is downloaded from [www.xvid.com](https://downloads.xvid.com/downloads/xvidcore-1.3.5.tar.gz). Top level scripts build xvidcore library without making any modification.
