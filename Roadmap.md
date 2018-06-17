@@ -1,0 +1,4 @@
+- Put prebuilt binaries to CocoaPods and JCenter
+- Enable FFmpeg v4 support
+- Support libaom media codec
+- Try to replace libjpeg v9 with [libjpeg-turbo](https://libjpeg-turbo.org) which has SIMD optimizations for mobile processors.
