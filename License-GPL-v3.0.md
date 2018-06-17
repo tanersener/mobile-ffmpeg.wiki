@@ -1,4 +1,4 @@
-MobileFFmpeg built using `--enable-gpl` flag is licensed under the GPL v3.0 with the following copyright notices.
+If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.0 with the following copyright notices.
 
 ## ffmpeg
 
