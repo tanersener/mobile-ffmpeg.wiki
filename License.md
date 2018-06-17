@@ -1,1 +1,1 @@
-MobileFFmpeg is licensed under the LGPL v3.0. However, if source code is built using optional `--enable-gpl` flag MobileFFmpeg is subject to the GPL v3.0 license. 
+MobileFFmpeg is licensed under the LGPL v3.0. However, if source code is built using optional `--enable-gpl` flag or prebuilt binaries with `-gpl` postfix are used then MobileFFmpeg is subject to the GPL v3.0 license.
