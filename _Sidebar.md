@@ -23,4 +23,4 @@
   -  [[External Libraries|External-Libraries]]
   -  [[License|License]]
         -  [[LGPL v3.0|License-LGPL-v3.0]]
-        -  [[GPL v3.0|License-GPLv30]]
+        -  [[GPL v3.0|License-GPL-v3.0]]
