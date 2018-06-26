@@ -12,6 +12,18 @@ make: *** [utils/x86_asm/mem_transfer_3dne.o] Error 71
 make: *** Waiting for unfinished jobs....
 ```
 
+- When building `kvazaar` library for the first time on a new host, the following error may occur. Use `--reconf-kvazaar` flag to fix it.
+
+```
+  GEN      libkvazaar.la
+  GEN      kvazaar
+./.libs/libkvazaar.a(libkvazaar_la-nal-generic.o):nal-generic.c:function array_md5_generic: error: undefined reference to 'kvz_md5_init'
+./.libs/libkvazaar.a(libkvazaar_la-nal-generic.o):nal-generic.c:function array_md5_generic: error: undefined reference to 'kvz_md5_update'
+./.libs/libkvazaar.a(libkvazaar_la-nal-generic.o):nal-generic.c:function array_md5_generic: error: undefined reference to 'kvz_md5_final'
+clang60: error: linker command failed with exit code 1 (use -v to see invocation)
+Makefile:905: recipe for target 'kvazaar' failed
+```
+
 ### IOS
 - `autoreconf` receives the following error if `gettext` path is not correctly set by `Homebrew`.
 ```
