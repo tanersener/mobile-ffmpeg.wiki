@@ -731,4 +731,4 @@ x264 is licensed under the GPL v3.0. Source code is not included in the reposito
 
 ### xvid
 
-xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.5` is downloaded from [www.xvid.com](https://downloads.xvid.com/downloads/xvidcore-1.3.5.tar.gz). Top level scripts build xvidcore library without making any modification.
+xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.5` is downloaded from [www.xvid.com](https://downloads.xvid.com/downloads/xvidcore-1.3.5.tar.gz). `configure` script distributed with `v1.3.5` release can not enable asm when `-fembed-bitcode` is provided. To overcome this problem `-Wl,-read_only_relocs,suppress` and `-flat_namespace` flags are removed from `configure` script. Other than that `xvidcore` is built without making any modifications.
