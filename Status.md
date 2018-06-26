@@ -2,4 +2,4 @@
 
 `dev-v1.x` branch include fixes and new features for `v1.x`.
 
-`dev-v2.x` is the development branch for `FFmpeg v4.0`.
+`dev-v2.x` is the development branch for `FFmpeg v4.0.1`.
