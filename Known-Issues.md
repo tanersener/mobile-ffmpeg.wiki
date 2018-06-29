@@ -12,7 +12,7 @@ make: *** [utils/x86_asm/mem_transfer_3dne.o] Error 71
 make: *** Waiting for unfinished jobs....
 ```
 
-- When building `kvazaar` library for the first time on a new host, the following error may occur. Use `--reconf-kvazaar` flag to fix it.
+- When building `kvazaar` library for the first time on a new host, the following error may occur. Trying again or using `--reconf-kvazaar` flag fixes it.
 
 ```
   GEN      libkvazaar.la
@@ -22,6 +22,25 @@ make: *** Waiting for unfinished jobs....
 ./.libs/libkvazaar.a(libkvazaar_la-nal-generic.o):nal-generic.c:function array_md5_generic: error: undefined reference to 'kvz_md5_final'
 clang60: error: linker command failed with exit code 1 (use -v to see invocation)
 Makefile:905: recipe for target 'kvazaar' failed
+```
+
+- `fontconfig` library fails on some hosts with the following link errors. Apply `--rebuild-libuuid` flag and rebuild `libuuid` library to fix it.
+
+```
+  CCLD     fc-cache
+../src/.libs/libfontconfig.a(fccache.o):fccache.c:function FcDirCacheCreateUUID: error: undefined reference to 'uuid_unparse'
+../src/.libs/libfontconfig.a(fccache.o):fccache.c:function FcDirCacheBasenameUUID: error: undefined reference to 'uuid_unparse'
+../src/.libs/libfontconfig.a(fccache.o):fccache.c:function FcDirCacheLoad: error: undefined reference to 'uuid_parse'
+../src/.libs/libfontconfig.a(fchash.o):fchash.c:function FcHashUuidCopy: error: undefined reference to 'uuid_copy'
+/home/taner/Projects/mobile-ffmpeg/prebuilt/android-arm/libuuid/lib/libuuid.a(libuuid_la-gen_uuid.o):gen_uuid.c:function __uuid_generate_time: error: undefined reference to 'random_get_bytes'
+/home/taner/Projects/mobile-ffmpeg/prebuilt/android-arm/libuuid/lib/libuuid.a(libuuid_la-gen_uuid.o):gen_uuid.c:function __uuid_generate_time: error: undefined reference to 'random_get_bytes'
+/home/taner/Projects/mobile-ffmpeg/prebuilt/android-arm/libuuid/lib/libuuid.a(libuuid_la-gen_uuid.o):gen_uuid.c:function __uuid_generate_time: error: undefined reference to 'uuid_pack'
+/home/taner/Projects/mobile-ffmpeg/prebuilt/android-arm/libuuid/lib/libuuid.a(libuuid_la-gen_uuid.o):gen_uuid.c:function __uuid_generate_random: error: undefined reference to 'random_get_bytes'
+/home/taner/Projects/mobile-ffmpeg/prebuilt/android-arm/libuuid/lib/libuuid.a(libuuid_la-gen_uuid.o):gen_uuid.c:function __uuid_generate_random: error: undefined reference to 'uuid_unpack'
+/home/taner/Projects/mobile-ffmpeg/prebuilt/android-arm/libuuid/lib/libuuid.a(libuuid_la-gen_uuid.o):gen_uuid.c:function __uuid_generate_random: error: undefined reference to 'uuid_pack'
+clang60: error: linker command failed with exit code 1 (use -v to see invocation)
+Makefile:513: recipe for target 'fc-cache' failed
+make[2]: *** [fc-cache] Error 1
 ```
 
 ### IOS
