@@ -1,6 +1,6 @@
 1. Add MobileFFmpeg pod to your `Podfile`
     ```
-    pod 'mobile-ffmpeg-full-gpl', '~> 1.1'
+    pod 'mobile-ffmpeg-full-gpl', '~> 2.0'
     ```
 
 2. Create and execute commands using the following `Objective-C` example.
