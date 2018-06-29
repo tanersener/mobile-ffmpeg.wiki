@@ -18,6 +18,6 @@ WARNING: 'automake-1.15' is probably too old.
 
 All external libraries and supplementary packages support this option except libraries listed below.
 
-* Libraries built with `CMake` are not affected by this issue. There are two libraries built with `CMake`: `snappy` and `libwebp`.
+* Libraries built with `CMake` are not affected by this issue. There are four libraries built with `CMake`: `libaom`, `snappy`, `soxr` and `libwebp`.
 
 * Some of the libraries does not come with necessary input files to run `autoreconf`. For them `autoreconf` fails with `autoreconf: 'configure.ac' or 'configure.in' is required` or a similar message. They are `ffmpeg`, `freetype`, `libvpx` and `x264`.
