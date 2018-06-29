@@ -1,5 +1,11 @@
 All notable changes to this project will be documented in this file.
 
+## [v2.0](https://github.com/tanersener/mobile-ffmpeg/tree/v2.0) - 29-06-2018
+- Includes `FFmpeg v4.0.1` with [xcode neon patch](http://ffmpeg.org/pipermail/ffmpeg-devel/2018-April/229129.html) applied
+- New external libraries supported: `soxr` and `libaom`
+- Using new versions of `fontconfig`, `fribidi`, `libvorbis`, `libwebp`, `libxml2` and `x264`
+- `libjpeg` replaced with `libjpeg-turbo`
+
 ## [v1.1](https://github.com/tanersener/mobile-ffmpeg/tree/v1.1) - 18-06-2018
 - New external libraries supported: `expat`, `libilbc`, `opus` and `snappy`
 - Support for GPL libraries; `x264` and `Xvid` added
