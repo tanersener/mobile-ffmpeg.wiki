@@ -34,6 +34,7 @@ Libraries:
   --enable-gnutls		build with gnutls [no]
   --enable-kvazaar		build with kvazaar [no]
   --enable-lame			build with lame [no]
+  --enable-libaom		build with libaom [no]
   --enable-libass		build with libass [no]
   --enable-libiconv		build with libiconv [no]
   --enable-libilbc		build with libilbc [no]
@@ -46,6 +47,7 @@ Libraries:
   --enable-opus			build with opus [no]
   --enable-shine		build with shine [no]
   --enable-snappy		build with snappy [no]
+  --enable-soxr			build with soxr [no]
   --enable-speex		build with speex [no]
   --enable-wavpack		build with wavpack [no]
 
