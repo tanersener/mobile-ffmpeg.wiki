@@ -1,7 +1,7 @@
 Files in this project are organized according to the following layout.
 ```
 mobile-ffmpeg/
-├── LICENSE
+├── LICENSE.LGPLv3
 ├── LICENSE.GPLv3
 ├── README.md
 ├── android/
