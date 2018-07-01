@@ -1,5 +1,3 @@
-Prebuilt libraries are available under [Github](https://github.com/tanersener/mobile-ffmpeg/releases), [JCenter](https://bintray.com/bintray/jcenter) and [CocoaPods](https://cocoapods.org).
-
 There are six different prebuilt packages. Below you can see which external libraries are enabled in each of them.
 
 |        | min | min-gpl | https | https-gpl | full | full-gpl |
