@@ -5,7 +5,7 @@ Additionally, there are libraries with GPL license which are also supported by t
 ### External Libraries
 
 These libraries are supported by FFmpeg and needs to be compiled before FFmpeg when enabled.
-Below you can find their respective versions and dependencies. 
+Below you can find the list of external libraries included and dependencies between them. Their versions are explained in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
 
 - fontconfig
     - depends libuuid, expat, libiconv, freetype
@@ -62,6 +62,9 @@ Supplementary packages are libraries required to compile external libraries. Ple
     - depends gmp
 - tiff
     - depends libjpeg / libjpeg-turbo
+
+### expat
+Since `v1.1`, `fontconfig` and `libass` depends on `expat` instead of `libxml2`.
 
 ### libjpeg-turbo
 In `v2.x` releases `libjpeg` is replaced with `libjpeg-turbo`, `libwebp` and `tiff` libraries both depends on it. `libjpeg-turbo` is a `libjpeg` fork which uses SIMD instructions to accelerate JPEG operations.
