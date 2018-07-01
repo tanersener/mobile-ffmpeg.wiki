@@ -46,7 +46,7 @@ Project root includes six directories, two top level build scripts (`android.sh`
   - Source files stored inside `src` folder
   - IOS test application in `test-app` folder
 
-- `src` directory includes source code of FFmpeg and all external libraries.
+- `src` directory includes source code of FFmpeg and all external libraries without GPL license.
 
 - `tools` directory includes utility scripts which are invoked manually. 
 
