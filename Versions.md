@@ -2,7 +2,7 @@
 
 `v2.x` packages are releases from `dev-v2.x` branch.
 
-The following table includes version information of all libraries included in each release.
+The following table shows which libraries and which versions are included in each release.
 
 |        | v1.0 | v1.1 | v2.0 |
 | :----: | :----: | :----: | :----: |
