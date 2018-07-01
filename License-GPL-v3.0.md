@@ -2,7 +2,9 @@ If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.
 
 ## ffmpeg
 
-ffmpeg is licensed under the GPL v3.0. Source code, under src/ffmpeg folder, is not modified and includes all files from original v3.4.2 release.
+ffmpeg is licensed under the GPL v3.0. 
+- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v3.4.2 release. 
+- In `dev-v2.x` branch, source code includes v4.0.1 release with [xcode neon patch](http://ffmpeg.org/pipermail/ffmpeg-devel/2018-April/229129.html) applied.
 
 ### expat
 
@@ -66,7 +68,9 @@ freetype is licensed under BSD like FreeType License.
 
 ### fribidi
 
-fribidi is licensed under the LGPL v2.1. Source code, under src/fribidi folder, is not modified and includes all files from original v1.0.1 release.
+fribidi is licensed under the LGPL v2.1. 
+- In `dev-v1.x` branch, source code under src/fribidi folder is not modified and includes all files from v1.0.1 release.
+- In `dev-v2.x` branch, source code includes v1.0.4 release.
 
 ### giflib
 
@@ -93,15 +97,15 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 
 ### gmp
 
-gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not modified and includes all files from original v6.1.2 release.
+gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not modified and includes all files from v6.1.2 release.
 
 ### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from original v3.5.18 release.
+gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.5.18 release.
 
 ### kvazaar
 
-kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to "rt library". Other than that, all files are from original v1.2.0 release.
+kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to `rt library`. Other than that, all files are from v1.2.0 release.
 
 Copyright to the code is held by the following parties:
 2012-2015              Tampere University of Technology
@@ -115,7 +119,7 @@ Kvazaar uses "Greatest" C unit testing library, licensed under ISC license. A fo
 
 ### lame
 
-lame is licensed under the LGPL v2.0. Source code, under src/lame folder, is not modified and includes all files from original v3.100 release.
+lame is licensed under the LGPL v2.0. Source code, under src/lame folder, is not modified and includes all files from v3.100 release.
 
 ### libass
 
@@ -123,7 +127,7 @@ libass is licensed under the ISC License.
 
 ### libiconv
 
-libiconv is licensed under the LGPL v2.0. Source code, under src/libiconv folder, is not modified and includes all files from original v1.15 release.
+libiconv is licensed under the LGPL v2.0. Source code, under src/libiconv folder, is not modified and includes all files from v1.15 release.
 
 ### libilbc
 
@@ -344,7 +348,7 @@ appreciated.
 
 ### libtheora
 
-libtheora is licensed under the 3-clause BSD License with the following copyright notice. Source code, under src/libtheora folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from original v1.1.1 release.
+libtheora is licensed under the 3-clause BSD License with the following copyright notice. Source code, under src/libtheora folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v1.1.1 release.
 
 Copyright (C) 2002-2009 Xiph.org Foundation
 
@@ -381,7 +385,9 @@ libuuid is licensed under the Modified BSD License.
 
 ### libvorbis
 
-libvorbis is licensed under the 3-clause BSD License with the following copyright notice. Source code, under src/libvorbis folder, is not modified but configure script is edited to remove "force_cpusubtype_ALL" flag for Darwin. Other than that, all files are from original v1.3.5 release.
+libvorbis is licensed under the 3-clause BSD License with the following copyright notice. 
+- In `dev-v1.x` branch, source code under src/libvorbis folder is not modified but configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin. Other than that, all files are from v1.3.5 release.
+- In `dev-v2.x` branch, source code includes v1.3.6 release and again configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
@@ -511,7 +517,7 @@ THE SOFTWARE.
 
 ## nettle
 
-nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from original v3.4 release.
+nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from v3.4 release.
 
 ### opencore-amr
 
@@ -568,7 +574,7 @@ https://datatracker.ietf.org/ipr/1526/
 
 ### shine
 
-shine is licensed under the LGPL v2.0. Source code, under src/shine folder, is not modified and includes all files from original v3.1.1 release.
+shine is licensed under the LGPL v2.0. Source code, under src/shine folder, is not modified and includes all files from v3.1.1 release.
 
 ### snappy
 
@@ -671,7 +677,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### tiff
 
-tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than that, all files are from original v4.0.9 release.
+tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than that, all files are from v4.0.9 release.
 
 Copyright (c) 1988-1997 Sam Leffler
 Copyright (c) 1991-1997 Silicon Graphics, Inc.
@@ -727,8 +733,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### x264
 
-x264 is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-x264` flag source code of `x264 snapshot-20180606-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180606-2245-stable.tar.bz2). Top level scripts build x264 library without making any modifications.
+x264 is licensed under the GPL v3.0. Source code is not included in the repository. 
+- In `dev-v1.x` branch, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20180606-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180606-2245-stable.tar.bz2). Then top level scripts build x264 library without making any modifications.
+- In `dev-v2.x` branch, source code of `x264 snapshot-20180627-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180627-2245-stable.tar.bz2).
 
 ### xvid
 
-xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.5` is downloaded from [www.xvid.com](https://downloads.xvid.com/downloads/xvidcore-1.3.5.tar.gz). `configure` script distributed with `v1.3.5` release can not enable asm when `-fembed-bitcode` is provided. To overcome this problem `-Wl,-read_only_relocs,suppress` and `-flat_namespace` flags are removed from `configure` script. Other than that `xvidcore` is built without making any modifications.
+xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.5` is downloaded from [www.xvid.com](https://downloads.xvid.com/downloads/xvidcore-1.3.5.tar.gz). `configure` script distributed with `v1.3.5` release can not enable asm when `-fembed-bitcode` is provided for Darwin. To overcome this problem `-Wl,-read_only_relocs,suppress` and `-flat_namespace` flags are removed from `configure` script. Other than that `xvidcore` is built without making any modifications.
