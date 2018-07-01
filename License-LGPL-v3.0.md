@@ -105,7 +105,7 @@ gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is
 
 ### kvazaar
 
-kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to "rt library". Other than that, all files are from v1.2.0 release.
+kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to `rt library`. Other than that, all files are from v1.2.0 release.
 
 Copyright to the code is held by the following parties:
 2012-2015              Tampere University of Technology
@@ -386,8 +386,8 @@ libuuid is licensed under the Modified BSD License.
 ### libvorbis
 
 libvorbis is licensed under the 3-clause BSD License with the following copyright notice. 
-- In `dev-v1.x` branch, source code under src/libvorbis folder is not modified but configure script is edited to remove "force_cpusubtype_ALL" flag for Darwin. Other than that, all files are from v1.3.5 release.
-- In `dev-v2.x` branch, source code includes v1.3.6 release and again configure script is edited to remove "force_cpusubtype_ALL" flag for Darwin.
+- In `dev-v1.x` branch, source code under src/libvorbis folder is not modified but configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin. Other than that, all files are from v1.3.5 release.
+- In `dev-v2.x` branch, source code includes v1.3.6 release and again configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
