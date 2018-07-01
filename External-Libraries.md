@@ -7,67 +7,61 @@ Additionally, there are libraries with GPL license which are also supported by t
 These libraries are supported by FFmpeg and needs to be compiled before FFmpeg when enabled.
 Below you can find their respective versions and dependencies. 
 
-- fontconfig v2.13.0
+- fontconfig
     - depends libuuid, expat, libiconv, freetype
-- freetype v2.9
+- freetype
     - depends libpng
-- fribidi v1.0.4
-- gmp v6.1.2
-- gnutls v3.5.18
+- fribidi
+- gmp
+- gnutls
     - depends nettle, gmp, libiconv
-- kvazaar v1.2.0
-- lame v3.100
+- kvazaar
+- lame
     - depends libiconv
-- libaom v2018.06.27-snapshot (**)
-- libass v0.14.0
+- libaom
+- libass
     - depends freetype, fribidi, fontconfig, libiconv, libuuid, expat
-- libiconv v1.15
-- libilbc v2.0.2 (*)
-- libtheora v1.1.1
+- libiconv
+- libilbc
+- libtheora
     - depends libogg, libvorbis
-- libvorbis v1.3.6
+- libvorbis
     - depends libogg
-- libvpx v1.7.0
-- libwebp v1.0.0
-    - depends giflib, libjpeg, libpng, tifflib
-- libxml2 v2.9.8
+- libvpx
+- libwebp
+    - depends giflib, libjpeg / libjpeg-turbo, libpng, tifflib
+- libxml2
     - depends libiconv
-- opencore-amr v0.1.5
-- opus v1.2.1 (*)
-- shine v3.1.1
-- snappy v1.1.7 (*)
-- soxr v0.1.3 (**)
-- speex v1.2.0
-- wavpack v5.1.0
+- opencore-amr
+- opus
+- shine
+- snappy
+- soxr
+- speex
+- wavpack
 
 ### External Libraries with GPL License
 
 These libraries are supported by FFmpeg and requires `--enable-gpl` option to be set explicitly.
 
-- x264 v20180627-2245-stable (*)
-- xvidcore v1.3.5 (*)
+- x264
+- xvidcore
 
 ### Supplementary Packages
 
 Supplementary packages are libraries required to compile external libraries. Please note that when top level scripts build an external library, its supplementary packages are built first before the external library itself.
 
-- expat v2.2.5 (*)
-- giflib v5.1.4
-- libjpeg v9c
-- libogg v1.3.3
-- libpng v1.6.34
-- libuuid v1.0.3
-- nettle v3.4
+- expat
+- giflib
+- libjpeg
+- libjpeg-turbo
+- libogg
+- libpng
+- libuuid
+- nettle
     - depends gmp
-- tiff v4.0.9
-    - depends libjpeg
+- tiff
+    - depends libjpeg / libjpeg-turbo
 
 ### libjpeg-turbo
-`v2.x` releases replace libjpeg v9c with libjpeg-turbo v1.5.3. libjpeg-turbo is a libjpeg fork which uses SIMD instructions to accelerate JPEG operations.
-
-<br/>
-<br/>
-
-(*) - Supported since v1.1
-
-(**) - Supported since v2.0
+In `v2.x` releases `libjpeg` is replaced with `libjpeg-turbo`, `libwebp` and `tiff` libraries both depends on it. `libjpeg-turbo` is a `libjpeg` fork which uses SIMD instructions to accelerate JPEG operations.
