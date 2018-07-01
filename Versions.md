@@ -2,7 +2,9 @@
 
 `v2.x` packages are releases from `dev-v2.x` branch.
 
-The following table shows which libraries and which versions are included in each release.
+The following table shows which libraries and which versions are included in each release. Both source code releases and prebuilt binaries are created according to this mapping. 
+
+Remember that there are different prebuilt packages available for each release and each package includes different set of external libraries, as explained in [Prebuilt Packages](https://github.com/tanersener/mobile-ffmpeg/wiki/Packages) page.
 
 |        | v1.0 | v1.1 | v2.0 |
 | :----: | :----: | :----: | :----: |
