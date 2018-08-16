@@ -12,7 +12,7 @@ make: *** [utils/x86_asm/mem_transfer_3dne.o] Error 71
 make: *** Waiting for unfinished jobs....
 ```
 
-- When building `kvazaar` library for the first time on a new host, the following error may occur. Trying again or using `--reconf-kvazaar` flag fixes it.
+- When building `kvazaar` library for the first time on a new host, the following error may occur. Try again or use `--reconf-kvazaar` flag to fix it.
 
 ```
   GEN      libkvazaar.la
