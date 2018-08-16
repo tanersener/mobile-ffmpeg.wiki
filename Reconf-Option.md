@@ -14,7 +14,7 @@ WARNING: 'automake-1.15' is probably too old.
            <http://www.gnu.org/software/m4/>
            <http://www.perl.org/>
 ```
- It does not happen frequently but when it does, `autoreconf` should be called for that external library. You can manually call it in library's source folder under `src` or set `--reconf-LIBRARY` option available in top level build scripts which does it for you automatically. 
+ It does not happen frequently but when it does, `autoreconf` (or `autogen.sh` if available) should be called for that external library. You can manually call it in library's source folder under `src` or set `--reconf-LIBRARY` option available in top level build scripts which does it for you automatically. 
 
 All external libraries and supplementary packages support this option except libraries listed below.
 
