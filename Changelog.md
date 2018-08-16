@@ -1,5 +1,9 @@
 All notable changes to this project will be documented in this file.
 
+## [v1.2](https://github.com/tanersener/mobile-ffmpeg/tree/v1.2) - 16-08-2018
+- Includes FFmpeg v3.4.4
+- Using new versions of `expat`, `freetype`, `fribidi`, `gnutls` and `x264`
+
 ## [v2.0](https://github.com/tanersener/mobile-ffmpeg/tree/v2.0) - 29-06-2018
 - Includes `FFmpeg v4.0.1` with [xcode neon patch](http://ffmpeg.org/pipermail/ffmpeg-devel/2018-April/229129.html) applied
 - New external libraries supported: `soxr` and `libaom`
