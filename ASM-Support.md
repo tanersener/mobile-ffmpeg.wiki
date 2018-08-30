@@ -3,9 +3,10 @@ Build scripts of libraries try to enable all CPU optimizations possible. But som
 Below you can find these libraries, asm is disabled for them on the specified platforms.
 
 ### Android
-- asm enabled for `x86` ABI in `libass`, `xvidcore` and `x264` libraries causes text relocation errors for `libavfilter.so`/`libavcodec.so`.
+- `gmp`: Enabling assembly on `arm` ABIs produces `cannot locate symbol "__gmp_binvert_limb_table"` error when library is loaded.
+- `libass`, `xvidcore`, `x264`: Enabling asm for `x86` ABI causes text relocation errors for `libavfilter.so`/`libavcodec.so`.
 
 ### IOS
-- `gnutls` can not be built on `armv8` architecture with asm enabled.
-- asm in `gmp` for `armv7`, `armv7s` and `arm64` architecture causes `configure` to fail with `configure: error: cannot determine how to define a 32-bit word`.
-- `xvidcore` library fails for `i386` architecture when asm is enabled.
+- `gmp`: Enabling assembly on `armv7`, `armv7s` and `arm64` architecture causes `configure` to fail with `configure: error: cannot determine how to define a 32-bit word`.
+- `gnutls`: Library can not be built on `armv8` architecture with asm enabled (compiling assembly files fail).
+- `xvidcore`: Build fails for `i386` architecture when asm is enabled.
