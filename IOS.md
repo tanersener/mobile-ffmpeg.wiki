@@ -7,7 +7,7 @@
     ```
     #import <mobileffmpeg/mobileffmpeg.h>
 
-    NSString* command = @"-i file1.mp4 -c:v libxvid file1.avi";
+    NSString* command = @"-i file1.mp4 -c:v mpeg4 file1.avi";
     NSArray* commandArray = [command componentsSeparatedByString:@" "];
     char **arguments = (char **)malloc(sizeof(char*) * ([commandArray count]));
     for (int i=0; i < [commandArray count]; i++) {
