@@ -3,8 +3,8 @@ If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.
 ## ffmpeg
 
 ffmpeg is licensed under the GPL v3.0. 
-- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v3.4.2 release. 
-- In `dev-v2.x` branch, source code includes v4.0.1 release with [xcode neon patch](http://ffmpeg.org/pipermail/ffmpeg-devel/2018-April/229129.html) applied.
+- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v3.4.4 release. 
+- In `dev-v2.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v4.0.2 release.
 
 ### expat
 
@@ -69,7 +69,7 @@ freetype is licensed under BSD like FreeType License.
 ### fribidi
 
 fribidi is licensed under the LGPL v2.1. 
-- In `dev-v1.x` branch, source code under src/fribidi folder is not modified and includes all files from v1.0.1 release.
+- In `dev-v1.x` branch, source code under src/fribidi folder is not modified and includes all files from v1.0.5 release.
 - In `dev-v2.x` branch, source code includes v1.0.4 release.
 
 ### giflib
@@ -101,7 +101,7 @@ gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not m
 
 ### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.5.18 release.
+gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.5.19 release.
 
 ### kvazaar
 
@@ -302,8 +302,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 libpng is licensed under the Libpng License with the following copyright notice.
 
-libpng versions 1.0.7, July 1, 2000 through 1.6.34, September 29, 2017 are
-Copyright (c) 2000-2002, 2004, 2006-2017 Glenn Randers-Pehrson, are
+libpng versions 1.0.7, July 1, 2000 through 1.6.35, July 15, 2018 are
+Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson, are
 derived from libpng-1.0.6, and are distributed according to the same
 disclaimer and license as libpng-1.0.6 with the following individuals
 added to the list of Contributing Authors:
