@@ -9,6 +9,6 @@
     ```
     import com.arthenica.mobileffmpeg.FFmpeg;
 
-    int rc = FFmpeg.execute("-i", "file1.mp4", "-c:v", "libxvid", "file1.avi");
+    int rc = FFmpeg.execute("-i", "file1.mp4", "-c:v", "mpeg4", "file1.avi");
     Log.i(Log.TAG, String.format("Command execution %s.", (rc == 0?"completed successfully":"failed with rc=" + rc));
     ```
