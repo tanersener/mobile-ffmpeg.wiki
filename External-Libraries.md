@@ -7,6 +7,7 @@ Additionally, there are libraries with GPL license which are also supported by t
 These libraries are supported by FFmpeg and needs to be compiled before FFmpeg when enabled.
 Below you can find the list of external libraries included and dependencies between them. Their versions are explained in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
 
+- chromaprint
 - fontconfig
     - depends libuuid, expat, libiconv, freetype
 - freetype
@@ -44,7 +45,9 @@ Below you can find the list of external libraries included and dependencies betw
 
 These libraries are supported by FFmpeg and requires `--enable-gpl` option to be set explicitly.
 
+- libvid.stab
 - x264
+- x265
 - xvidcore
 
 ### Supplementary Packages
