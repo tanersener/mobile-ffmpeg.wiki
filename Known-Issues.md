@@ -26,6 +26,10 @@ Makefile:905: recipe for target 'kvazaar' failed
 
 - `fontconfig` library fails on some hosts with the following link errors. Apply `--rebuild-libuuid` flag and rebuild `libuuid` library to fix it.
 
+- Media player can not play `theora` files and show error. Contrarily, `hap` files are played but no error is shown.
+
+- `libaom` support is experimental and `libaom` is crashing frequently in test-app.
+
 ```
   CCLD     fc-cache
 ../src/.libs/libfontconfig.a(fccache.o):fccache.c:function FcDirCacheCreateUUID: error: undefined reference to 'uuid_unparse'
@@ -51,3 +55,9 @@ autoreconf: failed to run autopoint: No such file or directory
 autoreconf: autopoint is needed because this package uses Gettext
 ```
 You can fix it by running either `brew link gettext --force` or `echo 'export PATH="/usr/local/opt/gettext/bin:$PATH"' >> ~/.bash_profile`.
+
+- `AVPlayer` in test application can not play `hap`, `kvazaar` and `x265` files but does not print error.
+
+- `libaom` support is experimental and `libaom` is crashing frequently in test-app.
+
+- `libass` crashes for arm64 architecture on some operations.
