@@ -10,6 +10,7 @@ Usage: ``./ios.sh [OPTION]...``
 Options:
   -h, --help			display this help and exit
   -V, --version			display version information and exit
+  -d, --debug			build with debug information
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
@@ -27,6 +28,7 @@ Libraries:
   --enable-ios-coreimage	build with built-in Apple CoreImage [no]
   --enable-ios-bzip2		build with built-in bzip2 [no]
   --enable-ios-zlib		build with built-in zlib [no]
+  --enable-chromaprint		build with chromaprint [no]
   --enable-fontconfig		build with fontconfig [no]
   --enable-freetype		build with freetype [no]
   --enable-fribidi		build with fribidi [no]
@@ -52,7 +54,9 @@ Libraries:
   --enable-wavpack		build with wavpack [no]
 
 GPL libraries:
+  --enable-libvidstab		build with libvidstab [no]
   --enable-x264			build with x264 [no]
+  --enable-x265			build with x265 [no]
   --enable-xvidcore		build with xvidcore [no]
 
 Advanced options:
