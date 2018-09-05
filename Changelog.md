@@ -1,5 +1,19 @@
 All notable changes to this project will be documented in this file.
 
+## [v2.1](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1) - 05-09-2018
+- Includes FFmpeg v4.0.2
+- New object-oriented IOS API
+- Log callback support for IOS
+- Statistics callback support for both Android/IOS
+- New cancel operation
+- Font configuration operations
+- Accessing and modifying log severity
+- More detailed test-applications
+- New `audio` and `video` packages
+- New external libraries supported `chromaprint`, `libvid.stab` and `x265`
+- Using new versions of `expat`, `freetype`, `fribidi`, `gnutls`, `libaom`, `libjpeg-turbo`, `libpng` and `x264`
+- Disables assembly for `gmp` due to linking errors
+
 ## [v1.2](https://github.com/tanersener/mobile-ffmpeg/tree/v1.2) - 30-08-2018
 - Includes FFmpeg v3.4.4
 - Using new versions of `expat`, `freetype`, `fribidi`, `gnutls`, `libpng` and `x264`
