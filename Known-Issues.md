@@ -26,10 +26,6 @@ Makefile:905: recipe for target 'kvazaar' failed
 
 - `fontconfig` library fails on some hosts with the following link errors. Apply `--rebuild-libuuid` flag and rebuild `libuuid` library to fix it.
 
-- Media player can not play `theora` files and show error. Contrarily, `hap` files are played but no error is shown.
-
-- `libaom` support is experimental and `libaom` is crashing frequently in test-app.
-
 ```
   CCLD     fc-cache
 ../src/.libs/libfontconfig.a(fccache.o):fccache.c:function FcDirCacheCreateUUID: error: undefined reference to 'uuid_unparse'
@@ -46,6 +42,10 @@ clang60: error: linker command failed with exit code 1 (use -v to see invocation
 Makefile:513: recipe for target 'fc-cache' failed
 make[2]: *** [fc-cache] Error 1
 ```
+
+- Media player can not play `theora` files and show error. Contrarily, `hap` files are played but no error is shown.
+
+- `libaom` support is experimental and `libaom` is crashing frequently in Android test-app.
 
 ### IOS
 - `autoreconf` receives the following error if `gettext` path is not correctly set by `Homebrew`.
