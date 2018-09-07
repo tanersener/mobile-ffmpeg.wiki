@@ -57,5 +57,3 @@ autoreconf: autopoint is needed because this package uses Gettext
 You can fix it by running either `brew link gettext --force` or `echo 'export PATH="/usr/local/opt/gettext/bin:$PATH"' >> ~/.bash_profile`.
 
 - `AVPlayer` in test application can not play `hap`, `kvazaar` and `x265` files but does not print error.
-
-- `libaom` support is experimental and `libaom` is crashing frequently in Android test-app.
