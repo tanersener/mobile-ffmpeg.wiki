@@ -50,6 +50,6 @@ Project root includes six directories, two top level build scripts (`android.sh`
 
 - `tools` directory includes utility scripts which are invoked manually. 
 
-- Temporary folder `.tmp` is created at the beginning of compilation to download `gas-preprocessor.pl` and sources of GPL libraries.
+- A temporary folder named `.tmp` is created at the beginning of compilation to download `gas-preprocessor.pl` and sources of GPL libraries.
 
-- After the compilation, compiled objects (libraries, universal binaries, frameworks, android archives, etc.) are generated under `prebuilt` directory.
+- After the compilation, all compiled objects (libraries, universal binaries, frameworks, android archives, etc.) are generated under `prebuilt` directory.
