@@ -1,6 +1,6 @@
 1. Add MobileFFmpeg pod to your `Podfile`
     ```
-    pod 'mobile-ffmpeg-full', '~> 2.1'
+    pod 'mobile-ffmpeg-full', '~> 2.1.1'
     ```
 
 2. Create and execute commands.
