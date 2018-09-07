@@ -50,4 +50,4 @@ Project root includes six directories, two top level build scripts (`android.sh`
 
 - `tools` directory includes utility scripts which are invoked manually. 
 
-- After the compilation, a directory called `prebuilt` with compiled objects (headers, libraries, configurations, etc.) inside and a temp directory with `.tmp` name is created. 
+- After the compilation, a directory called `prebuilt` with compiled objects inside (headers, libraries, universal binaries, frameworks, android archives, etc.) is created. 
