@@ -1,5 +1,9 @@
 All notable changes to this project will be documented in this file.
 
+## [v2.1.1](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1.1) - 07-09-2018
+- Patch for Mobile FFmpeg IOS v2.1
+- Fixes [[IOS] burning subtitles fails on arm64](https://github.com/tanersener/mobile-ffmpeg/issues/22) issue
+
 ## [v2.1](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1) - 05-09-2018
 - Includes FFmpeg v4.0.2
 - New object-oriented IOS API
