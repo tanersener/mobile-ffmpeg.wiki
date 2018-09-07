@@ -29,4 +29,4 @@
 
 - Integrate SDL
 
-- Fix command parsing leaks
+- Fix argument parsing leaks
