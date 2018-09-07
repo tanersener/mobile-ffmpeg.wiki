@@ -28,3 +28,5 @@
   `completed 05.09.2018`
 
 - Integrate SDL
+
+- Fix command parsing leaks
