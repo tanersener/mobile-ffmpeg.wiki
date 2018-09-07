@@ -58,6 +58,4 @@ You can fix it by running either `brew link gettext --force` or `echo 'export PA
 
 - `AVPlayer` in test application can not play `hap`, `kvazaar` and `x265` files but does not print error.
 
-- `libaom` support is experimental and `libaom` is crashing frequently in test-app.
-
-- `libass` crashes for arm64 architecture on some operations.
+- `libaom` support is experimental and `libaom` is crashing frequently in Android test-app.
