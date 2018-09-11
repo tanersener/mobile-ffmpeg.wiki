@@ -13,6 +13,7 @@
      -  [[Android|Android]]
      -  [[IOS|IOS]]
         - [[Universal Binaries|Using-IOS-Universal-Binaries]]
+        - [[External Library Memory Usage|External-Library-Memory-Usage]]
   -  [[Building]]
      -  [[Logs]]
      -  [[Reconf Option]]
