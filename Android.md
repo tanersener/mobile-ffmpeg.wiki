@@ -50,5 +50,5 @@
 
 7. Register custom fonts directory.
     ```
-    Config.setFontDirectory(this, "fonts", Collections.EMPTY_MAP);
+    Config.setFontDirectory(this, "<folder with fonts>", Collections.EMPTY_MAP);
     ```
