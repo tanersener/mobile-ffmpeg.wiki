@@ -52,5 +52,5 @@
 
 7. Register custom fonts directory.
     ```
-    [MobileFFmpegConfig setFontDirectory:@"fonts" with:nil];
+    [MobileFFmpegConfig setFontDirectory:@"<folder with fonts>" with:nil];
     ```
