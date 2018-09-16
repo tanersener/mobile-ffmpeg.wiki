@@ -1,6 +1,10 @@
 All notable changes to this project will be documented in this file.
 
-## [v2.1.1](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1.1) - 07-09-2018
+## [v2.1.1 - Android](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1.1) - 16-09-2018
+- Patch for Mobile FFmpeg Android v2.1
+- Fixes [Statistics always returning 0 for all properties](https://github.com/tanersener/mobile-ffmpeg/issues/24) issue
+
+## [v2.1.1 - IOS](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1.1.ios) - 07-09-2018
 - Patch for Mobile FFmpeg IOS v2.1
 - Fixes [[IOS] burning subtitles fails on arm64](https://github.com/tanersener/mobile-ffmpeg/issues/22) issue
 
