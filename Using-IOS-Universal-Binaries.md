@@ -3,7 +3,7 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 `v2.1.1` patch release for `IOS` includes dynamic universal binaries for `full-gpl` package. You can import them to your project using instructions below. 
 
 
-**1.** Download `mobile-ffmpeg-full-gpl-2.1.1-ios-universal-binary.zip` from [v2.1.1 release](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1) and extract it
+**1.** Download `mobile-ffmpeg-full-gpl-2.1.1-ios-universal-binary.zip` from [v2.1.1 release](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.ios) and extract it
 
   
 **2.** Drag & drop extracted `mobile-ffmpeg-universal` folder to your project root in `Xcode`
