@@ -2,6 +2,7 @@ All notable changes to this project will be documented in this file.
 
 ## [v2.1.1](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1.1) - 16-09-2018
 - Patch for Mobile FFmpeg v2.1
+- Includes shared and static universal binaries for IOS
 - Fixes [[IOS] burning subtitles fails on arm64](https://github.com/tanersener/mobile-ffmpeg/issues/22) issue
 - Fixes [[Android] Statistics always returning 0 for all properties](https://github.com/tanersener/mobile-ffmpeg/issues/24) issue
 
