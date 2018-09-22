@@ -1,4 +1,4 @@
-There are eight different prebuilt packages. Below you can see which external libraries are enabled in each of them.
+There are eight different binary packages. Below you can see which external libraries are enabled in each of them.
 
 | min | min-gpl | https | https-gpl | audio | video | full | full-gpl |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
