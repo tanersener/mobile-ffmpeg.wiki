@@ -4,7 +4,7 @@
 
 The following table shows which libraries and which versions are included in each release. Both source code releases and prebuilt binaries are created according to this mapping. 
 
-Remember that there are different prebuilt packages available for each release and each package includes different set of external libraries, as explained in [Prebuilt Packages](https://github.com/tanersener/mobile-ffmpeg/wiki/Packages) page.
+Remember that there are different binary packages available for each release and each package includes different set of external libraries, as explained in [Binary Packages](https://github.com/tanersener/mobile-ffmpeg/wiki/Packages) page.
 
 |        | v1.0 | v1.1 | v1.2 | v2.0 | v2.1 |
 | :----: | :----: | :----: | :----: | :----: | :----: |
