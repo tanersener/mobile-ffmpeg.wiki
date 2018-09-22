@@ -32,7 +32,23 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/7.png" width="600">
 
-  
+
 **8.** Add all shared/static libraries under `mobile-ffmpeg-<package-name>-universal/lib` to `Build Phases` -> `Embed Frameworks` section
 
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/8.png" width="600">
+
+
+**9.** (Static binaries only) Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
+
+|        | libz | libc++ | libbz2 |
+| :----: | :----: | :----: | :----: |
+| audio |  | x |  |
+| full | x | x | x |
+| full-gpl | x | x | x |
+| https | x |  |  |
+| https-gpl | x | x |  |
+| min |  |  |  |
+| min-gpl |  | x |  |
+| video | x | x |  |
+
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/9.png" width="600">
