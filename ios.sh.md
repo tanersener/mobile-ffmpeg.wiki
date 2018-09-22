@@ -11,6 +11,7 @@ Options:
   -h, --help			display this help and exit
   -V, --version			display version information and exit
   -d, --debug			build with debug information
+  -s, --static			build static mobile-ffmpeg libraries (by default shared libraries are built)
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
