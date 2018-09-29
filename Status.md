@@ -2,4 +2,4 @@
 
 `dev-v1.x` branch includes source code for `FFmpeg v3.4.x` based releases. Latest published release on this line is `v1.2` with `FFmpeg v3.4.4` included.
 
-`dev-v2.x` is the branch for `FFmpeg v4.0.x`. All new features are planned on this branch. Releases on this branch are merged into master.
+`dev-v2.x` is the branch for `FFmpeg v4.x`. All new features are planned on this branch. Releases on this branch are merged into master.
