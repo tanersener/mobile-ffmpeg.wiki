@@ -30,3 +30,5 @@
 - Integrate SDL
 
 - Fix argument parsing leaks
+
+- Integrate FFmpeg from master
