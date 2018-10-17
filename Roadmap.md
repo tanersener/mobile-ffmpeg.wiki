@@ -27,7 +27,7 @@
 
   `completed 05.09.2018`
 
-- Integrate SDL
+- Implement SDL based player
 
 - Fix argument parsing leaks
 
