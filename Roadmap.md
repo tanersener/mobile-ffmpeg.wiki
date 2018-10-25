@@ -27,8 +27,10 @@
 
   `completed 05.09.2018`
 
+- ~~Use `FFmpeg` from master tree / Do not depend on `FFmpeg` releases~~
+
+  `completed 25.10.2018`
+
 - Implement SDL based player
 
 - Fix argument parsing leaks
-
-- Integrate `FFmpeg` from master
