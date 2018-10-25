@@ -1,8 +1,8 @@
 By default `IOS` releases are published and used as dynamic frameworks. But top-level build script (`ios.sh`) generates universal binaries too and it is possible to use them if it is not possible to import dynamic frameworks.
 
-[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal) release includes both static and shared universal IOS binaries for all `Mobile FFmpeg` packages. You can import them to your project using instructions below. 
+[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal) and [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) releases include both static and shared universal IOS binaries for all `Mobile FFmpeg` packages. You can import them to your project using instructions below. 
 
-**1.** Choose one of the packages, download `mobile-ffmpeg-<package-name>-universal.zip` from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal) release and extract it
+**1.** Choose one of the packages, download `mobile-ffmpeg-<package-name>-universal.zip` from the release and extract it
 
   
 **2.** Drag & drop extracted `mobile-ffmpeg-<package-name>-universal` folder to your project root in `Xcode`
@@ -40,15 +40,15 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 
 **9.** (Static binaries only) Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
 
-|        | libz | libc++ | libbz2 |
-| :----: | :----: | :----: | :----: |
-| audio |  | x |  |
-| full | x | x | x |
-| full-gpl | x | x | x |
-| https | x |  |  |
-| https-gpl | x | x |  |
-| min |  |  |  |
-| min-gpl |  | x |  |
-| video | x | x |  |
+|        | VideoToolbox | CoreMotion | GameController | libz | libc++ | libbz2 |
+| :----: | :----: | :----: | :----: | :----: | :----: | :----: |
+| audio | x |  |  |  | x |  |
+| full | x | x | x | x | x | x |
+| full-gpl | x | x | x | x | x | x |
+| https | x |  |  | x |  |  |
+| https-gpl | x |  |  | x | x |  |
+| min | x |  |  |  |  |  |
+| min-gpl | x |  |  |  | x |  |
+| video | x |  |  | x | x |  |
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/9.png" width="600">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-universal/9-2.png" width="600">
