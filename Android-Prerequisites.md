@@ -15,7 +15,7 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 - **nasm** required for x264 on x86 and x86-64 platforms
 - **bison** required for gnutls
 - **autogen** required for libsndfile
-- **patch** required for x265
+- **patch** required for x265 v2.9
 
 **3.** Android builds require these additional packages.
 - **Android SDK 5.0 Lollipop (API Level 21)** or later
