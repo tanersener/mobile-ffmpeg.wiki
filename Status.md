@@ -4,4 +4,4 @@
 
 `dev-v2.x` branch is based on `FFmpeg v4.0.x`. It is currently in maintenance mode and receives only critical updates.
 
-`dev-v3.x` branch is based on `FFmpeg v4.1.x`. All new features are planned on this branch.
+`dev-v3.x` branch is based on `FFmpeg v4.1-dev-x` (master). All new features are planned on this branch.
