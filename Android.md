@@ -1,7 +1,7 @@
 1. Add MobileFFmpeg dependency from `jcenter()`
     ```
     dependencies {`
-        implementation 'com.arthenica:mobile-ffmpeg-full:2.1.1'
+        implementation 'com.arthenica:mobile-ffmpeg-full:3.0'
     }
     ```
 
@@ -9,23 +9,39 @@
     ```
     import com.arthenica.mobileffmpeg.FFmpeg;
 
-    int rc = FFmpeg.execute("-i file1.mp4 -c:v mpeg4 file2.mp4");
+    FFmpeg.execute("-i file1.mp4 -c:v mpeg4 file2.mp4");
+    ```
 
+3. Check execution output.
+    ```
+    int rc = FFmpeg.getLastReturnCode();
+    String output = FFmpeg.getLastCommandOutput();
+ 
     if (rc == RETURN_CODE_SUCCESS) {
         Log.i(Config.TAG, "Command execution completed successfully.");
     } else if (rc == RETURN_CODE_CANCEL) {
         Log.i(Config.TAG, "Command execution cancelled by user.");
     } else {
-        Log.i(Config.TAG, String.format("Command execution failed with rc=%d.", rc));
+        Log.i(Config.TAG, String.format("Command execution failed with rc=%d and output=%s.", rc, output));
     }
     ```
 
-3. Stop an ongoing operation.
+4. Stop an ongoing operation.
     ```
     FFmpeg.cancel();
     ```
 
-4. Enable log callback.
+5. Get media information for a file.
+    ```
+    MediaInformation info = FFmpeg.getMediaInformation('<file path or uri>');
+    ```
+
+6. List enabled external libraries.
+    ```
+    List<String> externalLibraries = Config.getExternalLibraries();
+    ```
+
+7. Enable log callback.
     ```
     Config.enableLogCallback(new LogCallback() {
         public void apply(LogMessage message) {
@@ -34,7 +50,7 @@
     });
     ```
 
-5. Enable statistics callback.
+8. Enable statistics callback.
     ```
     Config.enableStatisticsCallback(new StatisticsCallback() {
         public void apply(Statistics newStatistics) {
@@ -43,12 +59,12 @@
     });
     ```
 
-6. Set log level.
+9. Set log level.
     ```
     Config.setLogLevel(Level.AV_LOG_FATAL);
     ```
 
-7. Register custom fonts directory.
+10. Register custom fonts directory.
     ```
     Config.setFontDirectory(this, "<folder with fonts>", Collections.EMPTY_MAP);
     ```
