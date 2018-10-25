@@ -35,10 +35,15 @@ Below you can find the list of external libraries included and dependencies betw
     - depends libiconv
 - opencore-amr
 - opus
+- sdl
 - shine
 - snappy
 - soxr
 - speex
+- tesseract
+    - depends leptonica
+- twolame
+    - depends libsndfile
 - wavpack
 
 ### External Libraries with GPL License
