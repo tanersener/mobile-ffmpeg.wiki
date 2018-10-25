@@ -18,6 +18,7 @@
      -  [[Logs]]
      -  [[Reconf Option]]
      -  [[Rebuild Option]]
+     -  [[Optimize for Speed Option|Speed-Optimization]]
      -  [[Known Issues]]
      -  [[ASM Support]]
      -  [[Offline Build|Offline-Build]]
