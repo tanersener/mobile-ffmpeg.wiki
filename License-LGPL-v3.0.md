@@ -3,8 +3,9 @@ By default MobileFFmpeg is licensed under the LGPL v3.0 with the following excep
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v3.4.4 release. 
-- In `dev-v2.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v4.0.2 release.
+- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
+- In `dev-v2.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v4.0.2` release.
+- In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-dev-1517-gc2ac3b8e6a`.
 
 ### chromaprint
 
