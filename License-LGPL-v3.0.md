@@ -424,6 +424,10 @@ supporting the PNG file format in commercial products.  If you use this
 source code in a product, acknowledgment is not required but would be
 appreciated.
 
+### libsndfile
+
+libsndfile is licensed under the LGPL v2.1. Source code, under src/libsndfile folder, is not modified and includes all files from v1.0.28 release.
+
 ### libtheora
 
 libtheora is licensed under the 3-clause BSD License with the following copyright notice. Source code, under src/libtheora folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v1.1.1 release.
