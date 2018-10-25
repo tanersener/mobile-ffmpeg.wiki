@@ -61,10 +61,13 @@ Supplementary packages are libraries required to compile external libraries. Ple
 
 - expat
 - giflib
+- leptonica
+    - depends giflib, libjpeg-turbo, libpng, libwebp, tiff
 - libjpeg
 - libjpeg-turbo
 - libogg
 - libpng
+- libsndfile
 - libuuid
 - nettle
     - depends gmp
