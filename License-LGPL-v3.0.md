@@ -794,6 +794,10 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+### tesseract
+
+tesseract is licensed under the Apache License v2.0.
+
 ### tiff
 
 tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than that, all files are from v4.0.9 release.
