@@ -11,6 +11,7 @@ Options:
   -h, --help			display this help and exit
   -V, --version			display version information and exit
   -d, --debug			build with debug information
+  -S, --speed			optimize for speed instead of size
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
@@ -24,8 +25,8 @@ Platforms:
 
 Libraries:
   --full			enables all external libraries
-  --enable-android-media-codec	build with built-in Android MediaCodec [no]
-  --enable-android-zlib		build with built-in zlib [no]
+  --enable-android-media-codec	build with built-in Android MediaCodec support[no]
+  --enable-android-zlib		build with built-in zlib support[no]
   --enable-chromaprint		build with chromaprint [no]
   --enable-fontconfig		build with fontconfig [no]
   --enable-freetype		build with freetype [no]
@@ -45,10 +46,13 @@ Libraries:
   --enable-libxml2		build with libxml2 [no]
   --enable-opencore-amr		build with opencore-amr [no]
   --enable-opus			build with opus [no]
+  --enable-sdl			build with sdl [no]
   --enable-shine		build with shine [no]
   --enable-snappy		build with snappy [no]
   --enable-soxr			build with soxr [no]
   --enable-speex		build with speex [no]
+  --enable-tesseract		build with tesseract [no]
+  --enable-twolame		build with twolame [no]
   --enable-wavpack		build with wavpack [no]
 
 GPL libraries:
