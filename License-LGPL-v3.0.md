@@ -792,7 +792,7 @@ OF THIS SOFTWARE.
 
 ### twolame
 
-twolame is licensed under the LGPL v2.1. Source code, under src/twolame folder, is not modified and includes all files from v0.3.13 release.
+twolame is licensed under the LGPL v2.1. Source code, under src/twolame folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.3.13 release.
 
 ### wavpack
 
