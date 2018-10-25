@@ -1,29 +1,45 @@
 1. Add MobileFFmpeg pod to your `Podfile`
     ```
-    pod 'mobile-ffmpeg-full', '~> 2.1.1'
+    pod 'mobile-ffmpeg-full', '~> 3.0'
     ```
 
-2. Create and execute commands.
+2. Execute commands.
     ```
     #import <mobileffmpeg/MobileFFmpeg.h>
 
-    int rc = [MobileFFmpeg execute: @"-i file1.mp4 -c:v mpeg4 file2.mp4"];
+    [MobileFFmpeg execute: @"-i file1.mp4 -c:v mpeg4 file2.mp4"];
+    ```
+    
+3. Check execution output.
+    ```
+    int rc = [MobileFFmpeg getLastReturnCode];
+    NSString *output = [MobileFFmpeg getLastCommandOutput];
 
     if (rc == RETURN_CODE_SUCCESS) {
         NSLog(@"Command execution completed successfully.\n");
     } else if (rc == RETURN_CODE_CANCEL) {
         NSLog(@"Command execution cancelled by user.\n");
     } else {
-        NSLog(@"Command execution failed with rc=%d.\n", rc);
+        NSLog(@"Command execution failed with rc=%d and output=%@.\n", rc, output);
     }
     ```
 
-3. Stop an ongoing operation.
+4. Stop an ongoing operation.
     ```
     [MobileFFmpeg cancel];
     ```
 
-4. Enable log callback.
+5. Get media information for a file.
+    ```
+    MediaInformation *mediaInformation = [MobileFFmpeg getMediaInformation:@"<file path or uri>"];
+    ```
+
+6. List enabled external libraries.
+    ```
+    NASArray *externalLibraries = [MobileFFmpegConfig getExternalLibraries];
+    ```
+
+7. Enable log callback.
     ```
     - (void)logCallback: (int)level :(NSString*)message {
         dispatch_async(dispatch_get_main_queue(), ^{
@@ -34,7 +50,7 @@
     [MobileFFmpegConfig setLogDelegate:self];
     ```
 
-5. Enable statistics callback.
+8. Enable statistics callback.
     ```
     - (void)statisticsCallback:(Statistics *)newStatistics {
         dispatch_async(dispatch_get_main_queue(), ^{
@@ -45,12 +61,12 @@
     [MobileFFmpegConfig setStatisticsDelegate:self];
     ```
 
-6. Set log level.
+9. Set log level.
     ```
     [MobileFFmpegConfig setLogLevel:AV_LOG_FATAL];
     ```
 
-7. Register custom fonts directory.
+10. Register custom fonts directory.
     ```
     [MobileFFmpegConfig setFontDirectory:@"<folder with fonts>" with:nil];
     ```
