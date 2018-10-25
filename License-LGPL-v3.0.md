@@ -790,6 +790,10 @@ WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
 LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
 OF THIS SOFTWARE.
 
+### twolame
+
+twolame is licensed under the LGPL v2.1. Source code, under src/twolame folder, is not modified and includes all files from v0.3.13 release.
+
 ### wavpack
 
 wavpack is licensed under the New BSD License with the following copyright notice.
