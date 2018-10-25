@@ -1,5 +1,19 @@
 All notable changes to this project will be documented in this file.
 
+## [v3.0](https://github.com/tanersener/mobile-ffmpeg/tree/v3.0) - 25-10-2018
+- Includes `FFmpeg v4.1-dev-1517` from FFmpeg master tree
+- Adds support for custom delimiter on `execute` API method
+- New `getMediaInformation` API method
+- New `getLastReturnCode` and `getLastCommandOutput` API methods
+- New `getExternalLibraries` API method
+- Adds support for IOS `AudioToolbox` and `VideoToolbox`
+- Android system libraries, `zlib` and `MediaCodec` enabled for all Android packages
+- IOS system libraries, `bzip2`, `zlib` and IOS system frameworks, `AudioToolbox`, `CoreImage`, `VideoToolbox`, `AVFoundation` enabled for IOS all packages
+- New external libraries supported `sdl`, `tesseract` and `twolame`
+- Using new versions of `fontconfig`, `libaom`, `opus` and `x264`, `x265`
+- IOS binaries support `Xcode v7.3.1` or later
+- Includes Static and Shared Universal Binaries for IOS
+
 ## [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/tree/v2.1.1.universal) - 20-09-2018
 - Includes shared and static IOS universal binaries for `Mobile FFmpeg v2.1.1`
 
