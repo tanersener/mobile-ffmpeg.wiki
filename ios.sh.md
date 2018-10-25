@@ -12,6 +12,7 @@ Options:
   -V, --version			display version information and exit
   -d, --debug			build with debug information
   -s, --static			build static mobile-ffmpeg libraries (by default shared libraries are built)
+  -S, --speed			optimize for speed instead of size
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
@@ -25,9 +26,11 @@ Platforms:
 
 Libraries:
   --full			enables all non-GPL external libraries
-  --enable-ios-audiotoolbox	build with built-in Apple AudioToolbox [no]
-  --enable-ios-coreimage	build with built-in Apple CoreImage [no]
-  --enable-ios-bzip2		build with built-in bzip2 [no]
+  --enable-ios-audiotoolbox	build with built-in Apple AudioToolbox support[no]
+  --enable-ios-avfoundation	build with built-in Apple AVFoundation support[no]
+  --enable-ios-coreimage	build with built-in Apple CoreImage support[no]
+  --enable-ios-bzip2		build with built-in bzip2 support[no]
+  --enable-ios-videotoolbox	build with built-in Apple VideoToolbox support[no]
   --enable-ios-zlib		build with built-in zlib [no]
   --enable-chromaprint		build with chromaprint [no]
   --enable-fontconfig		build with fontconfig [no]
@@ -48,10 +51,13 @@ Libraries:
   --enable-libxml2		build with libxml2 [no]
   --enable-opencore-amr		build with opencore-amr [no]
   --enable-opus			build with opus [no]
+  --enable-sdl			build with sdl [no]
   --enable-shine		build with shine [no]
   --enable-snappy		build with snappy [no]
   --enable-soxr			build with soxr [no]
   --enable-speex		build with speex [no]
+  --enable-tesseract		build with tesseract [no]
+  --enable-twolame		build with twolame [no]
   --enable-wavpack		build with wavpack [no]
 
 GPL libraries:
