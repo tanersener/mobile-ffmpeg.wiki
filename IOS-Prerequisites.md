@@ -1,8 +1,9 @@
-1. The following packages are required by the build scripts.
+**1.** The following packages are required by the build scripts.
 ```
 autoconf automake libtool pkg-config curl
 ```
-2. These optional packages should be installed only if you want to build corresponding external libraries.
+
+**2.** These optional packages should be installed only if you want to build corresponding external libraries.
 ```
 cmake gcc gperf texinfo yasm nasm bison autogen
 ```
@@ -15,7 +16,7 @@ cmake gcc gperf texinfo yasm nasm bison autogen
 - **bison** required for gnutls
 - **autogen** required for libsndfile
 
-3. IOS builds require these extra packages and tools.
+**3.** IOS builds require these extra packages and tools.
 - **IOS SDK 8.0.x** or later
 - **Xcode 7.3.1** or later
 - **Command Line Tools** from [Downloads for Apple Developers](https://developer.apple.com/download/more)
