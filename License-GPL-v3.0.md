@@ -890,6 +890,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 x264 is licensed under the GPL v3.0. Source code is not included in the repository. 
 - In `dev-v1.x` branch, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180815-2245-stable.tar.bz2). Then top level scripts build x264 library without making any modifications.
 - In `dev-v2.x` branch, source code of `x264 snapshot-20180829-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180829-2245-stable.tar.bz2).
+- In `dev-v3.x` branch, source code of `x264 snapshot-20181015-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20181015-2245-stable.tar.bz2).
 
 ### x265
 
