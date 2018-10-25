@@ -4,7 +4,7 @@ autoconf automake libtool pkg-config curl
 ```
 2. These optional packages should be installed only if you want to build corresponding external libraries.
 ```
-cmake gcc gperf texinfo yasm nasm bison
+cmake gcc gperf texinfo yasm nasm bison autogen
 ```
 - **cmake v3.9.x or later** required by libwebp and x265
 - **gcc** required by freetype, fribidi
@@ -13,8 +13,9 @@ cmake gcc gperf texinfo yasm nasm bison
 - **yasm** required for libvpx and x265 on some platforms
 - **nasm** required for x264 on x86 and x86-64 platforms
 - **bison** required for gnutls
+- **autogen** required for libsndfile
 
 3. IOS builds require these extra packages and tools.
-- **IOS SDK 7.0.x** or later
-- **Xcode 8.x** or later
+- **IOS SDK 8.0.x** or later
+- **Xcode 7.3.1** or later
 - **Command Line Tools** from [Downloads for Apple Developers](https://developer.apple.com/download/more)
