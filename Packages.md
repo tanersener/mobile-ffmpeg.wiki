@@ -1,11 +1,46 @@
-There are eight different binary packages. Below you can see which external libraries are enabled in each of them.
+There are eight different binary packages. Below you can see which external libraries and system libraries are enabled in each of them.
 
-| min | min-gpl | https | https-gpl | audio | video | full | full-gpl |
-| :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
-|  -  |  <sup>vid.stab<sup>3</sup></sup></sup> <br/> <sup>x264<sup>1</sup></sup> <br/> <sup>x265<sup>3</sup></sup> <br/> <sup>xvidcore<sup>1</sup></sup>  |  <sup>gnutls</sup>  |  <sup>gnutls</sup> <br/> <sup>vid.stab<sup>3</sup></sup> <br/> <sup>x264<sup>1</sup></sup> <br/> <sup>x265<sup>3</sup></sup> <br/> <sup>xvidcore<sup>1</sup></sup>  |  <sup>chromaprint<sup>3</sup></sup> <br/> <sup>lame</sup> <br/> <sup>libilbc<sup>1</sup></sup> <br/> <sup>libvorbis</sup> <br/> <sup>opencore-amr</sup> <br/> <sup>opus<sup>1</sup></sup> <br/> <sup>shine</sup> <br/> <sup>soxr<sup>2</sup></sup> <br/> <sup>speex</sup> <br/> <sup>wavpack</sup>  |  <sup>fontconfig</sup> <br/> <sup>freetype</sup> <br/> <sup>fribidi</sup> <br/> <sup>kvazaar</sup> <br/> <sup>libaom<sup>2</sup></sup> <br/> <sup>libass</sup> <br/> <sup>libiconv</sup> <br/> <sup>libtheora</sup> <br/> <sup>libvpx</sup> <br/> <sup>snappy<sup>1</sup></sup>  |  <sup>chromaprint<sup>3</sup></sup> <br/> <sup>fontconfig</sup> <br/> <sup>freetype</sup> <br/> <sup>fribidi</sup> <br/> <sup>gmp</sup> <br/> <sup>gnutls</sup> <br/> <sup>kvazaar</sup> <br/> <sup>lame</sup> <br/> <sup>libaom<sup>2</sup></sup> <br/> <sup>libass</sup> <br/> <sup>libiconv</sup> <br/> <sup>libilbc<sup>1</sup></sup> <br/> <sup>libtheora</sup> <br/> <sup>libvorbis</sup> <br/> <sup>libvpx</sup> <br/> <sup>libwebp</sup> <br/> <sup>libxml2</sup> <br/> <sup>opencore-amr</sup> <br/> <sup>opus<sup>1</sup></sup> <br/> <sup>shine</sup> <br/> <sup>snappy<sup>1</sup></sup> <br/> <sup>soxr<sup>2</sup></sup> <br/> <sup>speex</sup> <br/> <sup>wavpack</sup>  |  <sup>chromaprint<sup>3</sup></sup> <br/> <sup>fontconfig</sup> <br/> <sup>freetype</sup> <br/> <sup>fribidi</sup> <br/> <sup>gmp</sup> <br/> <sup>gnutls</sup> <br/> <sup>kvazaar</sup> <br/> <sup>lame</sup> <br/> <sup>libaom<sup>2</sup></sup> <br/> <sup>libass</sup> <br/> <sup>libiconv</sup> <br/> <sup>libilbc<sup>1</sup></sup> <br/> <sup>libtheora</sup> <br/> <sup>libvorbis</sup> <br/> <sup>libvpx</sup> <br/> <sup>libwebp</sup> <br/> <sup>libxml2</sup> <br/> <sup>opencore-amr</sup> <br/> <sup>opus<sup>1</sup></sup> <br/> <sup>shine</sup> <br/> <sup>snappy<sup>1</sup></sup> <br/> <sup>soxr<sup>2</sup></sup> <br/> <sup>speex</sup> <br/> <sup>vid.stab<sup>3</sup></sup> <br/> <sup>wavpack</sup> <br/> <sup>x264<sup>1</sup></sup> <br/> <sup>x265<sup>3</sup></sup> <br/> <sup>xvidcore<sup>1</sup></sup>  |
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center">min</th>
+<th align="center">min-gpl</th>
+<th align="center">https</th>
+<th align="center">https-gpl</th>
+<th align="center">audio</th>
+<th align="center">video</th>
+<th align="center">full</th>
+<th align="center">full-gpl</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><sup>external libraries</sup></td>
+<td align="center">-</td>
+<td align="center"><sup>vid.stab</sup><br><sup>x264</sup><br><sup>x265</sup><br><sup>xvidcore</sup></td>
+<td align="center"><sup>gmp</sup><br><sup>gnutls</sup></td>
+<td align="center"><sup>gmp</sup><br><sup>gnutls</sup><br><sup>vid.stab</sup><br><sup>x264</sup><br><sup>x265</sup><br><sup>xvidcore</sup></td>
+<td align="center"><sup>chromaprint</sup><br><sup>lame</sup><br><sup>libilbc</sup><br><sup>libvorbis</sup><br><sup>opencore-amr</sup><br><sup>opus</sup><br><sup>shine</sup><br><sup>soxr</sup><br><sup>speex</sup><br><sup>twolame</sup><br><sup>wavpack</sup></td>
+<td align="center"><sup>fontconfig</sup><br><sup>freetype</sup><br><sup>fribidi</sup><br><sup>kvazaar</sup><br><sup>libaom</sup><br><sup>libass</sup><br><sup>libiconv</sup><br><sup>libtheora</sup><br><sup>libvpx</sup><br><sup>libwebp</sup><br><sup>snappy</sup></td>
+<td align="center"><sup>chromaprint</sup><br><sup>fontconfig</sup><br><sup>freetype</sup><br><sup>fribidi</sup><br><sup>gmp</sup><br><sup>gnutls</sup><br><sup>kvazaar</sup><br><sup>lame</sup><br><sup>libaom</sup><br><sup>libass</sup><br><sup>libiconv</sup><br><sup>libilbc</sup><br><sup>libtheora</sup><br><sup>libvorbis</sup><br><sup>libvpx</sup><br><sup>libwebp</sup><br><sup>libxml2</sup><br><sup>opencore-amr</sup><br><sup>opus</sup><br><sup>sdl</sup><br><sup>shine</sup><br><sup>snappy</sup><br><sup>soxr</sup><br><sup>speex</sup><br><sup>tesseract</sup><br><sup>twolame</sup><br><sup>wavpack</sup></td>
+<td align="center"><sup>chromaprint</sup><br><sup>fontconfig</sup><br><sup>freetype</sup><br><sup>fribidi</sup><br><sup>gmp</sup><br><sup>gnutls</sup><br><sup>kvazaar</sup><br><sup>lame</sup><br><sup>libaom</sup><br><sup>libass</sup><br><sup>libiconv</sup><br><sup>libilbc</sup><br><sup>libtheora</sup><br><sup>libvorbis</sup><br><sup>libvpx</sup><br><sup>libwebp</sup><br><sup>libxml2</sup><br><sup>opencore-amr</sup><br><sup>opus</sup><br><sup>sdl</sup><br><sup>shine</sup><br><sup>snappy</sup><br><sup>soxr</sup><br><sup>speex</sup><br><sup>tesseract</sup><br><sup>twolame</sup><br><sup>vid.stab</sup><br><sup>wavpack</sup><br><sup>x264</sup><br><sup>x265</sup><br><sup>xvidcore</sup></td>
+</tr>
+<tr>
+<td align="center"><sup>android system libraries</sup></td>
+<td align="center" colspan=8><sup>zlib</sup><br><sup>MediaCodec</sup></td>
+</tr>
+<tr>
+<td align="center"><sup>ios system libraries</sup></td>
+<td align="center" colspan=8><sup>zlib</sup><br><sup>AudioToolbox</sup><br><sup>AVFoundation</sup><br><sup>CoreImage</sup><br><sup>VideoToolbox</sup><br><sup>bzip2</sup></td>
+</tr>
+</tbody>
+</table>
 
-<sup>1</sup> - Supported since `v1.1`
+ - `libilbc`, `opus`, `snappy`, `x264` and `xvidcore` are supported since `v1.1`
 
-<sup>2</sup> - Supported since `v2.0`
+ - `libaom` and `soxr` are supported since `v2.0`
 
-<sup>3</sup> - Supported since `v2.1`
+ - `chromaprint`, `vid.stab` and `x265` are supported since `v2.1`
+
+ - `sdl`, `tesseract`, `twolame` external libraries; `zlib`, `MediaCodec` Android system libraries; `bzip2`, `zlib` IOS system libraries and `AudioToolbox`, `CoreImage`, `VideoToolbox`, `AVFoundation` IOS system frameworks are supported since `v3.0`
