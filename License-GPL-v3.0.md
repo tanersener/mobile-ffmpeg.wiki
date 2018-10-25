@@ -2,9 +2,10 @@ If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.
 
 ## ffmpeg
 
-ffmpeg is licensed under the GPL v3.0. 
-- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v3.4.4 release. 
-- In `dev-v2.x` branch, source code under src/ffmpeg folder is not modified and includes all files from v4.0.2 release.
+ffmpeg is licensed under the LGPL v3.0. 
+- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
+- In `dev-v2.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v4.0.2` release.
+- In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-dev-1517-gc2ac3b8e6a`.
 
 ### chromaprint
 
@@ -148,6 +149,36 @@ Kvazaar uses "Greatest" C unit testing library, licensed under ISC license. A fo
 ### lame
 
 lame is licensed under the LGPL v2.0. Source code, under src/lame folder, is not modified and includes all files from v3.100 release.
+
+### leptonica
+
+leptonica is licensed under the BSD 2-clause license with the following copyright notice.
+
+/*====================================================================*
+ -  Copyright (C) 2001 Leptonica.  All rights reserved.
+ -
+ -  Redistribution and use in source and binary forms, with or without
+ -  modification, are permitted provided that the following conditions
+ -  are met:
+ -  1. Redistributions of source code must retain the above copyright
+ -     notice, this list of conditions and the following disclaimer.
+ -  2. Redistributions in binary form must reproduce the above
+ -     copyright notice, this list of conditions and the following
+ -     disclaimer in the documentation and/or other materials
+ -     provided with the distribution.
+ -
+ -  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ -  ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ -  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ -  A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL ANY
+ -  CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+ -  EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+ -  PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ -  PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+ -  OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+ -  NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ -  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ *====================================================================*/
 
 ### libaom
 
@@ -423,6 +454,10 @@ supporting the PNG file format in commercial products.  If you use this
 source code in a product, acknowledgment is not required but would be
 appreciated.
 
+### libsndfile
+
+libsndfile is licensed under the LGPL v2.1. Source code, under src/libsndfile folder, is not modified and includes all files from v1.0.28 release.
+
 ### libtheora
 
 libtheora is licensed under the 3-clause BSD License with the following copyright notice. Source code, under src/libtheora folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v1.1.1 release.
@@ -462,13 +497,14 @@ libuuid is licensed under the Modified BSD License.
 
 ### libvid.stab
 
-libvid.stab is licensed under the GPL v2.1 or later. Source code is not included in the repository. 
+libvid.stab is licensed under the GPL v2.1 or later. Source code is not included in the repository.
 
 ### libvorbis
 
 libvorbis is licensed under the 3-clause BSD License with the following copyright notice. 
 - In `dev-v1.x` branch, source code under src/libvorbis folder is not modified but configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin. Other than that, all files are from v1.3.5 release.
-- In `dev-v2.x` branch, source code includes v1.3.6 release and again configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
+- In `dev-v2.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
+- In `dev-v3.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
@@ -653,6 +689,29 @@ https://datatracker.ietf.org/ipr/1914/
 Broadcom Corporation:
 https://datatracker.ietf.org/ipr/1526/
 
+### sdl
+
+sdl is licensed under the zlib license with the following copyright notice.
+
+Simple DirectMedia Layer
+Copyright (C) 1997-2018 Sam Lantinga <slouken@libsdl.org>
+  
+This software is provided 'as-is', without any express or implied
+warranty.  In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+  
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required. 
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+3. This notice may not be removed or altered from any source distribution.
+
 ### shine
 
 shine is licensed under the LGPL v2.0. Source code, under src/shine folder, is not modified and includes all files from v3.1.1 release.
@@ -762,6 +821,10 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+### tesseract
+
+tesseract is licensed under the Apache License v2.0.
+
 ### tiff
 
 tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than that, all files are from v4.0.9 release.
@@ -787,6 +850,10 @@ OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
 WHETHER OR NOT ADVISED OF THE POSSIBILITY OF DAMAGE, AND ON ANY THEORY OF
 LIABILITY, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE
 OF THIS SOFTWARE.
+
+### twolame
+
+twolame is licensed under the LGPL v2.1. Source code, under src/twolame folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.3.13 release.
 
 ### wavpack
 
