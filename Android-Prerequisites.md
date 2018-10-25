@@ -5,7 +5,7 @@ autoconf automake libtool pkg-config curl
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
 ```
-cmake gcc gperf texinfo yasm nasm bison autogen
+cmake gcc gperf texinfo yasm nasm bison autogen patch
 ```
 - **cmake v3.9.x or later** required by libwebp and x265
 - **gcc** required by freetype and fribidi
@@ -15,6 +15,7 @@ cmake gcc gperf texinfo yasm nasm bison autogen
 - **nasm** required for x264 on x86 and x86-64 platforms
 - **bison** required for gnutls
 - **autogen** required for libsndfile
+- **patch** required for x265
 
 **3.** Android builds require these additional packages.
 - **Android SDK 5.0 Lollipop (API Level 21)** or later
