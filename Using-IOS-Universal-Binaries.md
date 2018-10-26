@@ -40,16 +40,16 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 
 **9.** (Static binaries only) Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
 
-|        | VideoToolbox<sup>1</sup> | CoreMotion<sup>1</sup> | GameController<sup>1</sup> | libz | libc++ | libbz2 |
+|        | <sup>VideoToolbox<sup>1</sup></sup> | <sup>CoreMotion<sup>1</sup></sup> | <sup>GameController<sup>1</sup></sup> | <sup>libz</sup> | <sup>libc++</sup> | <sup>libbz2</sup> |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
-| audio | x |  |  |  | x |  |
-| full | x | x | x | x | x | x |
-| full-gpl | x | x | x | x | x | x |
-| https | x |  |  | x |  |  |
-| https-gpl | x |  |  | x | x |  |
-| min | x |  |  |  |  |  |
-| min-gpl | x |  |  |  | x |  |
-| video | x |  |  | x | x |  |
+| <sup>min</sup> | x |  |  |  |  |  |
+| <sup>min-gpl</sup> | x |  |  |  | x |  |
+| <sup>https</sup> | x |  |  | x |  |  |
+| <sup>https-gpl</sup> | x |  |  | x | x |  |
+| <sup>audio</sup> | x |  |  |  | x |  |
+| <sup>video</sup> | x |  |  | x | x |  |
+| <sup>full</sup> | x | x | x | x | x | x |
+| <sup>full-gpl</sup> | x | x | x | x | x | x |
 
 <sup>1</sup> - Required by `v3.0` or later. Earlier versions do not require these libraries
 
