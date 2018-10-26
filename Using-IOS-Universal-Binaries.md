@@ -40,7 +40,7 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 
 **9.** (Static binaries only) Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
 
-|        | VideoToolbox | CoreMotion | GameController | libz | libc++ | libbz2 |
+|        | VideoToolbox<sup>1</sup> | CoreMotion<sup>1</sup> | GameController<sup>1</sup> | libz | libc++ | libbz2 |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
 | audio | x |  |  |  | x |  |
 | full | x | x | x | x | x | x |
@@ -50,5 +50,7 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 | min | x |  |  |  |  |  |
 | min-gpl | x |  |  |  | x |  |
 | video | x |  |  | x | x |  |
+
+<sup>1</sup> - Required by `v3.0` or later. Earlier versions do not require these libraries
 
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-universal/9-2.png" width="600">
