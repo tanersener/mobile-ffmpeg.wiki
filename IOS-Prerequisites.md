@@ -8,7 +8,7 @@ autoconf automake libtool pkg-config curl
 cmake gcc gperf texinfo yasm nasm bison autogen patch
 ```
 - **cmake v3.9.x or later** required by libwebp and x265
-- **gcc** required by freetype, fribidi
+- **gcc** required by freetype and fribidi
 - **gperf** required by fontconfig
 - **texinfo** required by gmp on some platforms
 - **yasm** required for libvpx and x265 on some platforms
