@@ -1,8 +1,6 @@
-`arm-v7a-neon` and `arm64-v8a` are the two architectures that support NEON instructions.
+`arm-v7a-neon` and `arm64-v8a` are the two architectures that support NEON instructions on Android.
 
-`arm64-v8a` has its own ABI but `arm-v7a-neon` does not; both `arm-v7a` and `arm-v7a-neon` share the same ABI (`armeabi-v7a`). 
-
-Therefore `armeabi-v7a` builds include both libraries with and without NEON support. 
+`arm64-v8a` architecture has its own ABI but `arm-v7a-neon` does not; both `arm-v7a` and `arm-v7a-neon` share the same ABI (`armeabi-v7a`). This means that `armeabi-v7a` builds include both libraries with and without NEON support. 
 
 `MobileFFmpeg` detects the NEON support at runtime and loads the appropriate architecture for `armeabi-v7a` ABI. This mechanism aims to benefit from NEON optimizations but ABI size of `armeabi-v7a` ABI is bigger when compared with other ABIs.
 
@@ -22,7 +20,7 @@ libswresample.so
 libswscale.so
 ```
 
-To support NEON support on `armeabi-v7a` the following libraries with `-neon` postfix are included for this ABI. Please note that all libraries build/shipped with `MobileFFmpeg` does not support NEON. So only libraries with NEON support are included to decrease the bundle size. 
+To enable NEON support on `armeabi-v7a`, the following libraries with `-neon` postfix are included for this ABI. Please note that only libraries with NEON support are actually included to decrease the bundle size. 
 
 ```
 libavcodec-neon.so
