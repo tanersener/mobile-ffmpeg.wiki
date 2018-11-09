@@ -1,5 +1,10 @@
 All notable changes to this project will be documented in this file.
 
+## [v2.2](https://github.com/tanersener/mobile-ffmpeg/tree/v2.2) - 09-11-2018
+- Includes FFmpeg `v4.0.3`
+- Using new versions of `fontconfig`, `libaom`, `opus`, `x264` and `x265`
+- IOS binaries support `Xcode v7.3.1` or later
+
 ## [v3.0](https://github.com/tanersener/mobile-ffmpeg/tree/v3.0) - 25-10-2018
 - Includes `FFmpeg v4.1-dev-1517` from FFmpeg master tree
 - Adds support for custom delimiter on `execute` API method
