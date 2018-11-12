@@ -1,6 +1,7 @@
 [[Home|Home]]
   -  [[Status]]
   -  [[Versions]]
+  -  [[Releases]]
   -  [[Changelog]]
   -  [[Roadmap]]
   -  [[Project Layout]]
