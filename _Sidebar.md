@@ -14,6 +14,7 @@
      -  [[IOS|IOS]]
         - [[Universal Binaries|Using-IOS-Universal-Binaries]]
         - [[External Library Memory Usage|External-Library-Memory-Usage]]
+     -  [[Camera-Support|Camera Support]]
   -  [[Building]]
      -  [[Logs]]
      -  [[Reconf Option]]
