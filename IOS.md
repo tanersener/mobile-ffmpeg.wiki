@@ -1,6 +1,6 @@
 1. Add MobileFFmpeg pod to your `Podfile`
     ```
-    pod 'mobile-ffmpeg-full', '~> 3.0'
+    pod 'mobile-ffmpeg-full', '~> 3.1'
     ```
 
 2. Execute commands.
@@ -34,12 +34,18 @@
     MediaInformation *mediaInformation = [MobileFFmpeg getMediaInformation:@"<file path or uri>"];
     ```
 
-6. List enabled external libraries.
+6. Record video and audio using IOS camera
+
+    ```
+    [MobileFFmpeg execute: @"-f avfoundation -r 30 -video_size 1280x720 -pixel_format bgr0 -i 0:0 -vcodec h264_videotoolbox -vsync 2 -f h264 -t 00:00:05 %@", recordFilePath];
+    ```
+
+7. List enabled external libraries.
     ```
     NASArray *externalLibraries = [MobileFFmpegConfig getExternalLibraries];
     ```
 
-7. Enable log callback.
+8. Enable log callback.
     ```
     - (void)logCallback: (int)level :(NSString*)message {
         dispatch_async(dispatch_get_main_queue(), ^{
@@ -50,7 +56,7 @@
     [MobileFFmpegConfig setLogDelegate:self];
     ```
 
-8. Enable statistics callback.
+9. Enable statistics callback.
     ```
     - (void)statisticsCallback:(Statistics *)newStatistics {
         dispatch_async(dispatch_get_main_queue(), ^{
@@ -61,12 +67,12 @@
     [MobileFFmpegConfig setStatisticsDelegate:self];
     ```
 
-9. Set log level.
+10. Set log level.
     ```
     [MobileFFmpegConfig setLogLevel:AV_LOG_FATAL];
     ```
 
-10. Register custom fonts directory.
+11. Register custom fonts directory.
     ```
     [MobileFFmpegConfig setFontDirectory:@"<folder with fonts>" with:nil];
     ```
