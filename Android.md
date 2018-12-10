@@ -1,7 +1,7 @@
 1. Add MobileFFmpeg dependency from `jcenter()`
     ```
     dependencies {`
-        implementation 'com.arthenica:mobile-ffmpeg-full:3.0'
+        implementation 'com.arthenica:mobile-ffmpeg-full:3.1'
     }
     ```
 
