@@ -10,8 +10,8 @@
      -  [IOS API](https://tanersener.github.io/mobile-ffmpeg/ios/html)
   -  [[Using]]
      -  [[Packages]]
-     -  [[Android|Android]]
      -  [[Camera Support|Camera-Support]]
+     -  [[Android|Android]]
      -  [[IOS|IOS]]
         - [[Universal Binaries|Using-IOS-Universal-Binaries]]
         - [[External Library Memory Usage|External-Library-Memory-Usage]]
