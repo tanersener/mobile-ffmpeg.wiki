@@ -1,6 +1,6 @@
 By default `IOS` releases are published and used as dynamic frameworks. But top-level build script (`ios.sh`) generates universal binaries too and it is possible to use them if it is not possible to import dynamic frameworks.
 
-[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal) and [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) releases include both static and shared universal IOS binaries for all `Mobile FFmpeg` packages. You can import them to your project using instructions below. 
+[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) and [v3.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.1) releases include universal IOS binaries for all `Mobile FFmpeg` packages. You can import them to your project using instructions below. 
 
 **1.** Choose one of the packages, download `mobile-ffmpeg-<package-name>-universal.zip` from the release and extract it
 
