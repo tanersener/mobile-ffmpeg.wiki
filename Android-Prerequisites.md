@@ -20,4 +20,3 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 **3.** Android builds require these additional packages.
 - **Android SDK 5.0 Lollipop (API Level 21)** or later
 - **Android NDK r17c** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides)
-- **gradle 4.4** or later
