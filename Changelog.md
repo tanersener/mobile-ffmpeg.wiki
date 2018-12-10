@@ -1,5 +1,17 @@
 All notable changes to this project will be documented in this file.
 
+## [v3.1](https://github.com/tanersener/mobile-ffmpeg/tree/v3.1) - 10-12-2018
+- Includes `FFmpeg v4.1-10`
+- Fixes [#47](https://github.com/tanersener/mobile-ffmpeg/issues/47) and [#50](https://github.com/tanersener/mobile-ffmpeg/issues/50)
+- `% 5-10` performance boost on `Android`
+- `% 10-30` performance boost on `IOS`
+- Up to `% 50` less memory usage on `IOS`
+- Adds support for `Android NDK r18b`
+- Removes `gradle` dependency for `Android`, uses `gradle wrapper`
+- New versions of `libaom`, `x264` and `libwebp`
+- IOS binaries support `Xcode v7.3.1` or later
+- Includes Shared Universal Binaries for IOS
+
 ## [v2.2](https://github.com/tanersener/mobile-ffmpeg/tree/v2.2) - 09-11-2018
 - Includes FFmpeg `v4.0.3`
 - Using new versions of `fontconfig`, `libaom`, `opus`, `x264` and `x265`
