@@ -1,6 +1,6 @@
 ### 1. Android
 `MobileFFmpeg` does not support accessing Android camera. 
-- `v2.2` and `v3.0` releases include `video4linux2` support but included implementation fails to detect Android capture devices. 
+- `v2.2`, `v3.0` and `v3.1` releases include `video4linux2` support but included implementation fails to detect Android capture devices. 
 - `android_camera` input device which requires API level 24+ is another option to access Android capture devices. It is not enabled since it supports only `HAL 3.0` devices where there are many vendors which still use `HAL 1.0` implementation.
 
 ### 2. IOS
