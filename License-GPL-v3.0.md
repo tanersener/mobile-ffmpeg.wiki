@@ -5,7 +5,7 @@ If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.
 ffmpeg is licensed under the LGPL v3.0. 
 - In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
 - In `dev-v2.x` branch, source code under src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
-- In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-dev-1517-gc2ac3b8e6a`.
+- In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
 
 ### chromaprint
 
@@ -634,7 +634,7 @@ THE SOFTWARE.
 
 ## nettle
 
-nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from v3.4 release.
+nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from v3.4.1 release.
 
 ### opencore-amr
 
@@ -827,7 +827,7 @@ tesseract is licensed under the Apache License v2.0.
 
 ### tiff
 
-tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than that, all files are from v4.0.9 release.
+tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified and includes all files from v4.0.10 release.
 
 Copyright (c) 1988-1997 Sam Leffler
 Copyright (c) 1991-1997 Silicon Graphics, Inc.
@@ -890,7 +890,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 x264 is licensed under the GPL v3.0. Source code is not included in the repository. 
 - In `dev-v1.x` branch, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180815-2245-stable.tar.bz2). Then top level scripts build x264 library without making any modifications.
 - In `dev-v2.x` branch, source code of `x264 snapshot-20181107-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20181107-2245-stable.tar.bz2).
-- In `dev-v3.x` branch, source code of `x264 snapshot-20181015-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20181015-2245-stable.tar.bz2).
+- In `dev-v3.x` branch, source code of `x264 snapshot-20181208-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20181208-2245-stable.tar.bz2).
 
 ### x265
 
