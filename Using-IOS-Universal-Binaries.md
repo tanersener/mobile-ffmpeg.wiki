@@ -70,7 +70,7 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 <p>
 <br/>
 
-**10.** (Shared binaries only) Select `Build Phases` section and add a `New Run Script Phase` as the last phase. Then put the following line inside the run script
+**10.** (Shared binaries only) Select `Build Phases` section and add a `New Run Script Phase` as the last phase. Use the following line as the script source
 
 ```
 bash "$BUILT_PRODUCTS_DIR/$EXECUTABLE_FOLDER_PATH/strip-frameworks.sh"
