@@ -42,12 +42,12 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 
 |        | <sup>VideoToolbox<sup>1</sup></sup> | <sup>CoreMotion<sup>1</sup></sup> | <sup>GameController<sup>1</sup></sup> | <sup>libz</sup> | <sup>libc++</sup> | <sup>libbz2</sup> |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
-| <sup>min</sup> | x |  |  |  |  |  |
-| <sup>min-gpl</sup> | x |  |  |  | x |  |
-| <sup>https</sup> | x |  |  | x |  |  |
-| <sup>https-gpl</sup> | x |  |  | x | x |  |
-| <sup>audio</sup> | x |  |  |  | x |  |
-| <sup>video</sup> | x |  |  | x | x |  |
+| <sup>min</sup> | x |  |  | x |  | x |
+| <sup>min-gpl</sup> | x |  |  | x | x | x |
+| <sup>https</sup> | x |  |  | x |  | x |
+| <sup>https-gpl</sup> | x |  |  | x | x | x |
+| <sup>audio</sup> | x |  |  | x | x | x |
+| <sup>video</sup> | x |  |  | x | x | x |
 | <sup>full</sup> | x | x | x | x | x | x |
 | <sup>full-gpl</sup> | x | x | x | x | x | x |
 
