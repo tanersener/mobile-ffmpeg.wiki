@@ -1,4 +1,4 @@
-`v1.x` packages are releases from `dev-v1.x` branch.
+`v1.x` packages are releases from [dev-v1.x](https://github.com/tanersener/mobile-ffmpeg/tree/dev-v1.x) branch.
 
 The following table shows which libraries and which versions are included in each release. Both source code releases and prebuilt binaries are created according to this mapping. 
 
