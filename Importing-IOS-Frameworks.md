@@ -22,5 +22,8 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 <p>
 <br/>
 
-**4.** Add `libbz2`, `libc++`, `libz`, `VideoToolbox` system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
-  - `full` and `full-gpl` packages in `v3.x` releases require these two system frameworks additionally: `CoreMotion`, `GameController` 
+**4.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>1</sup>, `VideoToolbox`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+
+<sup>1</sup> - Required by `full` and `full-gpl` packages in `v3.x` releases
+
+<sup>2</sup> - Required by `v3.0` or later
