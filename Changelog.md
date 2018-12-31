@@ -1,5 +1,27 @@
 All notable changes to this project will be documented in this file.
 
+## [v4.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2) - 29-12-2018
+
+First feature release based on FFmpeg v4.2.x.
+
+**Features**
+- Includes FFmpeg v4.2-dev-480
+- Fixes [#18](https://github.com/tanersener/mobile-ffmpeg/issues/18)
+- `arm64e` support for IOS
+- `android_camera` support on Android for HAL 3.0 enabled cameras
+- % ~15 performance boost on IOS arm architectures (*)
+- % ~10 smaller binary size on Android ARM
+- % ~14 smaller binary size on Android x86
+- % ~13 smaller binary size on IOS
+- New versions of `libaom` and `x264`
+- Supports Xcode v10.1/SDK 12.1 or later on IOS
+- Supports Android 7.0 (API level 24) or later on Android
+- Includes Static Universal Binaries for IOS
+- Using static libraries in IOS frameworks
+- Does not support 32 bit IOS architectures (`armv7`, `armv7s` and `i386`) and non-NEON ARMv7 (`arm-v7a`) architecture for Android 
+- `chromaprint`, `sdl` and `tesseract` libraries not included in release packages
+- Disables assembly for `xvidcore` on IOS x86-64 architecture
+
 ## [v3.1](https://github.com/tanersener/mobile-ffmpeg/tree/v3.1) - 10-12-2018
 - Includes `FFmpeg v4.1-10`
 - Fixes [#47](https://github.com/tanersener/mobile-ffmpeg/issues/47) and [#50](https://github.com/tanersener/mobile-ffmpeg/issues/50)
