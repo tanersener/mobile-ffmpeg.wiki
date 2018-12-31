@@ -31,7 +31,7 @@ There are eight different binary packages. Below you can see which external libr
 <td align="center" colspan=8><sup>zlib</sup><br><sup>MediaCodec</sup></td>
 </tr>
 <tr>
-<td align="center"><sup>ios system libraries/frameworks</sup></td>
+<td align="center"><sup>ios system libraries</sup></td>
 <td align="center" colspan=8><sup>zlib</sup><br><sup>AudioToolbox</sup><br><sup>AVFoundation</sup><br><sup>CoreImage</sup><br><sup>VideoToolbox</sup><br><sup>bzip2</sup></td>
 </tr>
 </tbody>
