@@ -1,4 +1,4 @@
-`v2.x` packages are releases from `dev-v2.x` branch.
+`v2.x` packages are releases from [dev-v2.x](https://github.com/tanersener/mobile-ffmpeg/tree/dev-v2.x) branch.
 
 The following table shows which libraries and which versions are included in each release. Both source code releases and prebuilt binaries are created according to this mapping. 
 
