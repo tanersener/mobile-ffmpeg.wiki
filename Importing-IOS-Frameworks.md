@@ -21,24 +21,3 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-frameworks/3.png" width="250">
 <p>
 <br/>
-
-**4.** Go to `Embed Frameworks` section under `Build Phases` tab. Click `Add items` button and add all `mobile-ffmpeg` frameworks.
-
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-frameworks/4.png" width="500">
-<p>
-<br/>
-
-**5.** (Only required to submit your application to `AppStore`) Select `Build Phases` section and add a `New Run Script Phase` as the last phase. Put the following lines inside the run script.
-
-```
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/libswresample.framework/strip-frameworks.sh"
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/libavfilter.framework/strip-frameworks.sh"
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/libavformat.framework/strip-frameworks.sh"
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/libavutil.framework/strip-frameworks.sh"
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/libswscale.framework/strip-frameworks.sh"
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/libavdevice.framework/strip-frameworks.sh"
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/libavcodec.framework/strip-frameworks.sh"
-bash "$BUILT_PRODUCTS_DIR/$FRAMEWORKS_FOLDER_PATH/mobileffmpeg.framework/strip-frameworks.sh"
-```
-
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-frameworks/5.png" width="800">
