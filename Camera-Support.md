@@ -1,5 +1,5 @@
 ### 1. Android
-Since [v4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) it is possible to access built-in camera on Android using android_camera input device. 
+Since [v4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) it is possible to access built-in camera on Android using `android_camera` input device. 
 
 Please note that `android_camera` input device requires API level 24+ and is supported only in `v4.2` main release, `v4.2.LTS` release which built with API 21 does not have this device enabled. 
 
