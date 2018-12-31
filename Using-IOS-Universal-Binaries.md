@@ -1,6 +1,6 @@
 By default `IOS` releases are published and used as static frameworks. But top-level build script (`ios.sh`) generates universal binaries too and it is possible to use them if it is not possible to import frameworks.
 
-[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) and [v3.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.1) releases include universal IOS binaries for all `MobileFFmpeg` packages. You can import them to your project using instructions below. 
+[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0), [v4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) and [v4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.LTS) releases include universal IOS binaries for all `MobileFFmpeg` packages. You can import them to your project using instructions below. 
 
 <br/>
 
@@ -43,7 +43,7 @@ By default `IOS` releases are published and used as static frameworks. But top-l
 <p>
 <br/>
 
-**8.** (Static binaries only) Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
+**8.** Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
 
 |        | <sup>VideoToolbox<sup>1</sup></sup> | <sup>CoreMotion<sup>1</sup></sup> | <sup>GameController<sup>1</sup></sup> | <sup>libz</sup> | <sup>libc++</sup> | <sup>libbz2</sup> |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
