@@ -1,6 +1,6 @@
-By default `IOS` releases are published and used as dynamic frameworks. But top-level build script (`ios.sh`) generates universal binaries too and it is possible to use them if it is not possible to import dynamic frameworks.
+By default `IOS` releases are published and used as static frameworks. But top-level build script (`ios.sh`) generates universal binaries too and it is possible to use them if it is not possible to import frameworks.
 
-[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) and [v3.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.1) releases include universal IOS binaries for all `MobileFFmpeg` packages. Some releases include only `shared` binaries and some include both `shared` and `static` binaries. You can import them to your project using instructions below. 
+[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) and [v3.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.1) releases include universal IOS binaries for all `MobileFFmpeg` packages. You can import them to your project using instructions below. 
 
 <br/>
 
@@ -45,13 +45,7 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 <p>
 <br/>
 
-**8.** Add all shared/static libraries under `mobile-ffmpeg-<package-name>-universal/lib` to `Build Phases` -> `Embed Frameworks` section
-
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/8.png" width="600">
-<p>
-<br/>
-
-**9.** (Static binaries only) Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
+**8.** (Static binaries only) Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
 
 |        | <sup>VideoToolbox<sup>1</sup></sup> | <sup>CoreMotion<sup>1</sup></sup> | <sup>GameController<sup>1</sup></sup> | <sup>libz</sup> | <sup>libc++</sup> | <sup>libbz2</sup> |
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
@@ -69,11 +63,3 @@ By default `IOS` releases are published and used as dynamic frameworks. But top-
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-universal/9-2.png" width="600">
 <p>
 <br/>
-
-**10.** (Shared binaries only) Select `Build Phases` section and add a `New Run Script Phase` as the last phase. Use the following line as the script source
-
-```
-bash "$BUILT_PRODUCTS_DIR/$EXECUTABLE_FOLDER_PATH/strip-frameworks.sh"
-```
-
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-universal/10.png" width="600">
