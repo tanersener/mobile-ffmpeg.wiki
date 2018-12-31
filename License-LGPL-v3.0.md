@@ -439,6 +439,7 @@ libvorbis is licensed under the 3-clause BSD License with the following copyrigh
 - In `dev-v1.x` branch, source code under src/libvorbis folder is not modified but configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin. Other than that, all files are from v1.3.5 release.
 - In `dev-v2.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
 - In `dev-v3.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
+- In `dev-v4.2` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
