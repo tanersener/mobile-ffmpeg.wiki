@@ -1,4 +1,4 @@
-Below you can see memory usage statistics for external libraries, based on commands defined in `IOS` test-app running on `x86-64` IOS Simulator.
+Below you can see memory usage statistics for external libraries, based on commands defined in `IOS` test-app running `MobileFFmpeg v2.1` on `x86-64` IOS Simulator.
 
 #### `video tab`
 No memory leaks for `mpeg4`, `x264`, `xvid`, `vp8`, `vp9`, `aom`, `kvazaar`, `theora` and `hap`. `x265` leaks shown in `x265-leaks` screenshot below
