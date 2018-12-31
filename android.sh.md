@@ -11,7 +11,8 @@ Options:
   -h, --help			display this help and exit
   -V, --version			display version information and exit
   -d, --debug			build with debug information
-  -S, --speed			optimize for speed instead of size
+  -s, --speed			optimize for speed instead of size
+  -l, --lts			build lts packages to support API 21+ devices
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
