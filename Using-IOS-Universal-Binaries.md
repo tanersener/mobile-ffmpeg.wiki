@@ -6,8 +6,6 @@ By default `IOS` releases are published and used as static frameworks. But top-l
 
 **1.** Choose one of the packages, download `mobile-ffmpeg-<package-name>-universal.zip` file from the releases page and extract it. 
 
-:warning: Please note that shared libraries needs `strip-frameworks.sh` script but early shared universal releases don't include this script. So if your package doesn't include it, download [strip-frameworks.sh](https://github.com/tanersener/mobile-ffmpeg/blob/master/tools/release/ios/strip-frameworks.sh) into your `mobile-ffmpeg-<package-name>-universal` folder
-
 <br/>
   
 **2.** Drag & drop extracted `mobile-ffmpeg-<package-name>-universal` folder to your project root in `Xcode`
