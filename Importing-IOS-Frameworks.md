@@ -21,3 +21,5 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-frameworks/3.png" width="250">
 <p>
 <br/>
+
+**4.** Add `libbz2`, `libc++`, `libz`, `VideoToolbox` system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section
