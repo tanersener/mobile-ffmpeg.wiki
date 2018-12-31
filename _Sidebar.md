@@ -10,6 +10,7 @@
      -  [IOS API](https://tanersener.github.io/mobile-ffmpeg/ios/html)
   -  [[Using]]
      -  [[Packages]]
+     -  [[LTS Releases|LTS-Releases]]
      -  [[Camera Support|Camera-Support]]
      -  [[Android|Android]]
         - [[Test Application|Android Test Application]]
