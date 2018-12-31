@@ -1,6 +1,6 @@
 It is possible to use `MobileFFmpeg` in commercial applications but there are licensing conditions that must be met depending on the version used.
 
-First of all, please note that all binaries except `IOS universal static binaries` are `linked dynamically`.
+First of all, please note that `IOS` libraries are static and `Android` libraries are dynamic/shared.
 
 - `Dynamic LGPL libraries` of `MobileFFmpeg` can be used in a commercial applications. In this using scheme, commercial application will have its own license and `MobileFFmpeg` will be licensed under `LGPL`. The most important part of this scheme is, users of commercial application should be able to and allowed to replace `MobileFFmpeg` library with another version. It can be hard to achieve that in `IOS App Store` and `Google Play Store`, so be aware of this situation.
 
