@@ -43,20 +43,11 @@ By default `IOS` releases are published and used as static frameworks. But top-l
 <p>
 <br/>
 
-**8.** Add additional system libraries to `Build Phases` -> `Link Binary With Libraries` section
+**8.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>1</sup>, `VideoToolbox`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
-|        | <sup>VideoToolbox<sup>1</sup></sup> | <sup>CoreMotion<sup>1</sup></sup> | <sup>GameController<sup>1</sup></sup> | <sup>libz</sup> | <sup>libc++</sup> | <sup>libbz2</sup> |
-| :----: | :----: | :----: | :----: | :----: | :----: | :----: |
-| <sup>min</sup> | x |  |  | x |  | x |
-| <sup>min-gpl</sup> | x |  |  | x | x | x |
-| <sup>https</sup> | x |  |  | x |  | x |
-| <sup>https-gpl</sup> | x |  |  | x | x | x |
-| <sup>audio</sup> | x |  |  | x | x | x |
-| <sup>video</sup> | x |  |  | x | x | x |
-| <sup>full</sup> | x | x | x | x | x | x |
-| <sup>full-gpl</sup> | x | x | x | x | x | x |
+<sup>1</sup> - Required by `full` and `full-gpl` packages in `v3.x` releases
 
-<sup>1</sup> - Required by `v3.0` or later. Earlier versions do not require these libraries
+<sup>2</sup> - Required by `v3.0` or later
 
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-universal/9-2.png" width="600">
 <p>
