@@ -31,6 +31,6 @@
 
   `completed 25.10.2018`
 
-- Implement SDL based player
+- Implement SDL based player with ffplay and ffprobe
 
 - Fix argument parsing leaks
