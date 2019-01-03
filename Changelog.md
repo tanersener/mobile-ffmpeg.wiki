@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## [v4.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2) - 29-12-2018
+## [v4.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2) - 03-01-2019
 - Includes `FFmpeg v4.2-dev-480`
 - Fixes [#18](https://github.com/tanersener/mobile-ffmpeg/issues/18)
 - `arm64e` support for IOS
@@ -16,7 +16,7 @@ All notable changes to this project will be documented in this file.
 - `chromaprint`, `sdl` and `tesseract` libraries not included in release packages
 - Disables assembly for `xvidcore` on IOS x86-64 architecture
 
-## [v4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.LTS) - 29-12-2018
+## [v4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.LTS) - 03-01-2019
 `v4.2` customized to support a wider range of devices with the following device specification
 - Android
   - Android 5.0 (API level 21) or later
