@@ -10,13 +10,13 @@ By default `IOS` releases are published and used as static frameworks. But top-l
   
 **2.** Drag & drop extracted `mobile-ffmpeg-<package-name>-universal` folder to your project root in `Xcode`
 
-   <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/2.png" width="300">
+   <img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v4.2/docs/assets/ios-universal/2.png" width="260">
 <p>
 <br/>
  
 **3.** If `mobile-ffmpeg-<package-name>-universal` folder is not copied to your project directory (outside `Xcode`), copy it manually
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/3.png" width="300">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v4.2/docs/assets/ios-universal/3.png" width="280">
 <p>
 <br/>
   
@@ -39,7 +39,7 @@ By default `IOS` releases are published and used as static frameworks. But top-l
 
 **7.** Add all shared/static libraries under `mobile-ffmpeg-<package-name>-universal/lib` to `Build Phases` -> `Link Binary With Libraries` section
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v2.x/docs/assets/ios-universal/7.png" width="600">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v4.2/docs/assets/ios-universal/7.png" width="600">
 <p>
 <br/>
 
@@ -49,6 +49,6 @@ By default `IOS` releases are published and used as static frameworks. But top-l
 
 <sup>2</sup> - Required by `v3.0` or later
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-universal/9-2.png" width="600">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v4.2/docs/assets/ios-frameworks/4.png" width="520">
 <p>
 <br/>
