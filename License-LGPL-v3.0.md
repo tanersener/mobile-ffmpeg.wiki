@@ -6,7 +6,7 @@ ffmpeg is licensed under the LGPL v3.0.
 - In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
 - In `dev-v2.x` branch, source code under src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
-- In `dev-v4.2` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-480-g70c86deb8e`.
+- In `development` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-480-g70c86deb8e`.
 
 ### chromaprint
 
@@ -439,7 +439,7 @@ libvorbis is licensed under the 3-clause BSD License with the following copyrigh
 - In `dev-v1.x` branch, source code under src/libvorbis folder is not modified but configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin. Other than that, all files are from v1.3.5 release.
 - In `dev-v2.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
 - In `dev-v3.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
-- In `dev-v4.2` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
+- In `development` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
