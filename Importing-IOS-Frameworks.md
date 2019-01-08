@@ -12,13 +12,13 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 
 **2.** Extract zip package in a temporary location and copy all frameworks (directories with `.framework` extension) into your project folder.
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-frameworks/2.png" width="400">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v4.2/docs/assets/ios-frameworks/2.png" width="500">
 <p>
 <br/>
 
 **3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`.
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v3.x/docs/assets/ios-frameworks/3.png" width="250">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v4.2/docs/assets/ios-frameworks/3.png" width="250">
 <p>
 <br/>
 
@@ -27,3 +27,5 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 <sup>1</sup> - Required by `full` and `full-gpl` packages in `v3.x` releases
 
 <sup>2</sup> - Required by `v3.0` or later
+
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/dev-v4.2/docs/assets/ios-frameworks/4.png" width="500">
