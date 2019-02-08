@@ -1,4 +1,4 @@
-`v4.2` packages are releases from [dev-v4.2](https://github.com/tanersener/mobile-ffmpeg/tree/dev-v4.2) branch.
+`v4.2.x` packages are releases from [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch.
 
 Refer to [Versions 1.x](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions-1.x) page for `v1.x` packages.
 
