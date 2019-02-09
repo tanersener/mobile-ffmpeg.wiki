@@ -11,6 +11,7 @@
   -  [[Using]]
      -  [[Packages]]
      -  [[LTS Releases|LTS-Releases]]
+     -  [[Pipe Support|Pipe-Support]]
      -  [[Camera Support|Camera-Support]]
      -  [[Android|Android]]
         - [[Test Application|Android Test Application]]
