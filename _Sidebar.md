@@ -14,6 +14,7 @@
      -  [[Pipe Support|Pipe-Support]]
      -  [[Camera Support|Camera-Support]]
      -  [[Android|Android]]
+        - [[ProGuard|ProGuard-Configuration]]
         - [[Test Application|Android Test Application]]
      -  [[IOS|IOS]]
         - [[Frameworks|Importing-IOS-Frameworks]]
