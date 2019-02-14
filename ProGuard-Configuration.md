@@ -8,7 +8,7 @@ Please add the following rule inside your `proguard-rules.pro` file to preserve 
 }
 ```
 
-If this rule is not used, `ProGuard` will obfuscate all `mobile-ffmpeg` methods and your application will fail with the following error on startup.
+If this rule is not used, `ProGuard` will obfuscate all `MobileFFmpeg` methods and your application will fail with the following error on startup.
 
 ```
 I/mobile-ffmpeg: Loading mobile-ffmpeg.
