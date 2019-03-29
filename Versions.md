@@ -37,7 +37,7 @@ Remember that there are different binary packages available for each release and
 | [libvid.stab](http://public.hronopik.de/vid.stab) | v1.1.0 |
 | [libvorbis](https://xiph.org/vorbis) | v1.3.6 |
 | [libvpx](https://www.webmproject.org/code) | v1.7.0 |
-| [libwebp](https://chromium.googlesource.com/webm/libwebp) | v1.0.1 |
+| [libwebp](https://github.com/webmproject/libwebp) | v1.0.1 |
 | [libxml2](http://xmlsoft.org) | v2.9.8 |
 | [nettle](https://www.gnu.org/software/nettle) | v3.4.1 |
 | [opencore-amr](https://sourceforge.net/projects/opencore-amr) | v0.1.5 |
