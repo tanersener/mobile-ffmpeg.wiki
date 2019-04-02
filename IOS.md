@@ -1,6 +1,12 @@
 1. Add MobileFFmpeg pod to your `Podfile`
+
+    1.1 Main Release dependency
     ```
-    pod 'mobile-ffmpeg-full', '~> 4.2'
+    pod 'mobile-ffmpeg-full', '~> 4.2.1'
+    ```
+    1.2 LTS Release dependency
+    ```
+    pod 'mobile-ffmpeg-full', '~> 4.2.LTS'
     ```
 
 2. Execute commands.
