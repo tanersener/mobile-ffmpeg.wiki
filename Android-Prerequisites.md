@@ -1,6 +1,6 @@
 **1.** The following packages are required by the build scripts.
 ```
-autoconf automake libtool pkg-config curl
+autoconf automake libtool pkg-config curl git
 ```
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
@@ -15,8 +15,8 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 - **nasm** required for x264 on x86 and x86-64 platforms
 - **bison** required for gnutls
 - **autogen** required for libsndfile
-- **patch** required for x265 v2.9
+- **patch** required for x265
 
 **3.** Android builds require these additional packages.
 - **Android SDK 5.0 Lollipop (API Level 21)** or later
-- **Android NDK r17c** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides)
+- **Android NDK r19** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides)
