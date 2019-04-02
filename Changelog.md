@@ -1,5 +1,18 @@
 All notable changes to this project will be documented in this file.
 
+## [v4.2.1](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.1) - 02-04-2019
+- Includes `FFmpeg v4.2-dev-1156`
+- Adds [PIPE](https://github.com/tanersener/mobile-ffmpeg/wiki/Pipe-Support) support
+- Fixes 
+[#60](https://github.com/tanersener/mobile-ffmpeg/issues/60), [#72](https://github.com/tanersener/mobile-ffmpeg/issues/72), [#74](https://github.com/tanersener/mobile-ffmpeg/issues/74), [#80](https://github.com/tanersener/mobile-ffmpeg/issues/80), [#82](https://github.com/tanersener/mobile-ffmpeg/issues/82), [#83](https://github.com/tanersener/mobile-ffmpeg/issues/83), [#87](https://github.com/tanersener/mobile-ffmpeg/issues/87), [#88](https://github.com/tanersener/mobile-ffmpeg/issues/88), [#92](https://github.com/tanersener/mobile-ffmpeg/issues/92), [#100](https://github.com/tanersener/mobile-ffmpeg/issues/100), [#104](https://github.com/tanersener/mobile-ffmpeg/issues/104) and [#106](https://github.com/tanersener/mobile-ffmpeg/issues/106)
+- Removes Android app icons from release packages
+- New versions of `freetype`, `leptonica`, `libaom`, `libjpeg-turbo`, `libvpx`, `libwebp`, `libxml2`, `x264` and `x265`
+- Supports Xcode v10.1/SDK 12.1 or later on IOS
+- Supports Android 7.0 (API level 24) or later on Android
+- Includes Static Universal Binaries for IOS
+- sdl version downgraded to `v2.0.8` due to build errors on `Android NDK r19`
+- asm disabled on IOS `i386` architecture
+
 ## [v4.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2) - 03-01-2019
 - Includes `FFmpeg v4.2-dev-480`
 - Fixes [#18](https://github.com/tanersener/mobile-ffmpeg/issues/18)
