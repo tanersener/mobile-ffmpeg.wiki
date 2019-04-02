@@ -1,6 +1,6 @@
 **1.** The following packages are required by the build scripts.
 ```
-autoconf automake libtool pkg-config curl
+autoconf automake libtool pkg-config curl git
 ```
 
 **2.** These optional packages should be installed only if you want to build corresponding external libraries.
@@ -15,7 +15,7 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 - **nasm** required for x264 on x86 and x86-64 platforms
 - **bison** required for gnutls
 - **autogen** required for libsndfile
-- **patch** required for x265 v2.9
+- **patch** required for x265
 
 **3.** IOS builds require these extra packages and tools.
 - **IOS SDK 8.0.x** or later
