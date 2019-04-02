@@ -6,7 +6,7 @@ ffmpeg is licensed under the LGPL v3.0.
 - In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
 - In `dev-v2.x` branch, source code under src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
-- In `development` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-480-g70c86deb8e`.
+- In `development` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1156-g9dece050ef`.
 
 ### chromaprint
 
@@ -831,7 +831,7 @@ x264 is licensed under the GPL v3.0. Source code is not included in the reposito
 - In `dev-v1.x` branch, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20180815-2245-stable.tar.bz2). Then top level scripts build x264 library without making any modifications.
 - In `dev-v2.x` branch, source code of `x264 snapshot-20181107-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20181107-2245-stable.tar.bz2).
 - In `dev-v3.x` branch, source code of `x264 snapshot-20181208-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20181208-2245-stable.tar.bz2).
-- In `development` branch, source code of `x264 snapshot-20181224-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20181224-2245-stable.tar.bz2).
+- In `development` branch, source code of `x264 snapshot-20181224-2245` is used from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/x264-snapshot-20190328-2245-stable.tar.bz2).
 
 
 ### x265
