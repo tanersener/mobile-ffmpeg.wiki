@@ -1,15 +1,8 @@
 1. Add MobileFFmpeg dependency from `jcenter()`
 
-    1.1 Main Release dependency
     ```
     dependencies {
         implementation 'com.arthenica:mobile-ffmpeg-full:4.2.1'
-    }
-    ```
-    1.2 LTS Release dependency
-    ```
-    dependencies {
-        implementation 'com.arthenica:mobile-ffmpeg-full:4.2.LTS'
     }
     ```
 
