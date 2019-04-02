@@ -1,4 +1,4 @@
-`master` includes current stable `v4.2` release based on `FFmpeg v4.2-dev-480`.
+`master` includes current stable `v4.2.1` release based on `FFmpeg v4.2-dev-1156`.
 
 `development` is the current development branch, includes `FFmpeg v4.2-x`.
 
