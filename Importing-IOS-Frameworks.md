@@ -24,7 +24,7 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 
 **4.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>1</sup>, `VideoToolbox`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
-<sup>1</sup> - Required by only `full` and `full-gpl` packages
+<sup>1</sup> - Required by `full` and `full-gpl` packages
 
 <sup>2</sup> - Required by `v3.0` or later
 
