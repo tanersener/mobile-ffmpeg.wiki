@@ -12,7 +12,7 @@
 
       IOS: `(int)executeWithArguments: (NSArray*)arguments`
 
-  2. Or use a different delimiter character in your command call `execute` by specifying it.
+  2. Or use a different delimiter character in your command and call `execute` by specifying it.
   
       Android: `FFmpeg.execute("-i~file1.mp4~-c:v~mpeg4~file2.mp4", "~");`
 
