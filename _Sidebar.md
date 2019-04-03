@@ -25,6 +25,7 @@
         - [[External Library Memory Usage|External-Library-Memory-Usage]]
   -  [[Building]]
      -  [[Logs]]
+     -  [[How to decrease binary size|How-to-decrease-binary-size]]
      -  [[Reconf Option]]
      -  [[Rebuild Option]]
      -  [[Optimize for Speed Option|Speed-Optimization]]
