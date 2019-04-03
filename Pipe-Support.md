@@ -1,4 +1,4 @@
-`mobile-ffmpeg` supports executing only `ffmpeg` commands, starting another process and redirecting its input/output to use inside `ffmpeg` is not possible by default.
+`MobileFFmpeg` supports executing only `ffmpeg` commands, starting another process and redirecting its input/output to use inside `ffmpeg` is not possible by default.
 
 If you try to run something like
 ```
