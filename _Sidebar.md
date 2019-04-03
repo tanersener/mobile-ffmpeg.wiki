@@ -13,6 +13,7 @@
      -  [[LTS Releases|LTS-Releases]]
      -  [[Pipe Support|Pipe-Support]]
      -  [[Camera Support|Camera-Support]]
+     -  [[Tips|Tips]]
      -  [[Android|Android]]
         - [[ProGuard|ProGuard-Configuration]]
         - [[C++ Dependency|Android-cpp-dependency]]
