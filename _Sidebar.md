@@ -15,6 +15,7 @@
      -  [[Camera Support|Camera-Support]]
      -  [[Android|Android]]
         - [[ProGuard|ProGuard-Configuration]]
+        - [[C++ Dependency|Android-cpp-dependency]]
         - [[Test Application|Android Test Application]]
      -  [[IOS|IOS]]
         - [[Frameworks|Importing-IOS-Frameworks]]
