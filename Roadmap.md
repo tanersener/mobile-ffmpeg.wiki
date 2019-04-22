@@ -31,6 +31,10 @@
 
   `completed 25.10.2018`
 
-- Implement SDL based player with ffplay and ffprobe
+- ~~Implement ffprobe ~~
+
+  `won't be implemented. ffprobe and ffmpeg contexes overlap with each other 15.04.2019`
+
+- Implement SDL based player with ffplay
 
 - Fix argument parsing leaks
