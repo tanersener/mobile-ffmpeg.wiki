@@ -31,7 +31,7 @@
 
   `completed 25.10.2018`
 
-- ~~Implement ffprobe ~~
+- ~~Implement ffprobe~~
 
   `won't be implemented. ffprobe and ffmpeg contexes overlap with each other 15.04.2019`
 
