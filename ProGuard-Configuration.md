@@ -1,10 +1,14 @@
-Please add the following rule inside your `proguard-rules.pro` file to preserve necessary method names and prevent linking errors.
+Please add the following rules inside your `proguard-rules.pro` file to preserve necessary method names and prevent linking errors.
 
 ```
 -keep class com.arthenica.mobileffmpeg.Config {
     native <methods>;
     void log(int, byte[]);
     void statistics(int, float, float, long , int, double, double);
+}
+
+-keep class com.arthenica.mobileffmpeg.AbiDetect {
+    native <methods>;
 }
 ```
 
