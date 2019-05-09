@@ -35,3 +35,12 @@
       }
   }
   ```
+
+<br/>
+
+#### 3. Burning Subtitles on Android
+
+`ffmpeg` requires a valid `fontconfig` configuration to render subtitles. Unfortunately, Android does not include a default `fontconfig` configuration. So if yo do not register a font or specify a `fontconfig` configuration under Android, then the burning process will not produce any errors but subtitles won't be burned in your file. 
+
+Please use `Config.setFontDirectory` method to register a font or `Config.setFontconfigConfigurationPath` method to register your own `fontconfig` configuration to overcome this situtation.
+
