@@ -1,6 +1,6 @@
-- Using Space Character In Command String
+#### 1. Using Space Character In Command String
 
-  `execute` method in `MobileFFmpeg` API is overloaded and has an optional delimiter parameter. Delimiter defines how a command string will be split into arguments. When a delimiter is not specified then space character is used as default delimiter. Therefore if you have a space character in one of your command arguments, in filename or in `-filter_complex` block, then your command string will be split into invalid arguments and execution will fail. 
+  `execute` method in `MobileFFmpeg` API is overloaded and has an optional delimiter parameter. Delimiter defines how the command string will be split into arguments. When delimiter is not specified the space character is used as the default delimiter. Based on this, if one or more of your command arguments include a space character, in filename path or in `-filter_complex` block, then your command string will be split into invalid arguments and execution will fail. 
 
   Unfortunately, quotation marks are not supported by `MobileFFmpeg`. You can not use them to define arguments, so they won't help you on fixing this. 
 
@@ -20,7 +20,7 @@
 
 <br/>
 
-- Depending Another Library Containing `libc++_shared.so`
+#### 2. Depending Another Android Library Containing `libc++_shared.so`
 
   `MobileFFmpeg` packages specified in [Android c++ dependency guide](https://github.com/tanersener/mobile-ffmpeg/wiki/Android-cpp-dependency) include `libc++_shared.so` library. If a second library which also includes `libc++_shared.so` is added as a dependency, `gradle` fails with `More than one file was found with OS independent path 'lib/x86/libc++_shared.so'` error message.
 
