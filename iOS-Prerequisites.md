@@ -19,4 +19,5 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 
 **3.** iOS builds require these extra packages and tools.
 - **Xcode 7.3.1** or later
+- **iOS SDK 9.3** or later
 - **Command Line Tools** from [Downloads for Apple Developers](https://developer.apple.com/download/more)
