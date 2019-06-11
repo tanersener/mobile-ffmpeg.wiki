@@ -38,3 +38,5 @@
 - Implement SDL based player with ffplay
 
 - Fix argument parsing leaks
+
+- Allow execution of multiple concurrent commands
