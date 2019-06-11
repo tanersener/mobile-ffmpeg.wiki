@@ -19,4 +19,5 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 
 **3.** tvOS builds require these extra packages and tools.
 - **Xcode 7.3.1** or later
+- **tvOS SDK 9.2** or later
 - **Command Line Tools** from [Downloads for Apple Developers](https://developer.apple.com/download/more)
