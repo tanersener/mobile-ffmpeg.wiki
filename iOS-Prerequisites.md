@@ -17,6 +17,6 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 - **autogen** required for libsndfile
 - **patch** required for x265
 
-**3.** iOS / tvOS builds require these extra packages and tools.
+**3.** iOS builds require these extra packages and tools.
 - **Xcode 7.3.1** or later
 - **Command Line Tools** from [Downloads for Apple Developers](https://developer.apple.com/download/more)
