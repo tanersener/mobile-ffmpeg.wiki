@@ -36,7 +36,7 @@
         -  [[Prerequisites|Android-Prerequisites]]
         -  [[android.sh|android.sh]]
         -  [[NEON|Android-NEON-Support]]
-     -  [[IOS|Building-IOS]]
+     -  [[IOS|Building-iOS]]
         -  [[Prerequisites|IOS-Prerequisites]]
         -  [[ios.sh|ios.sh]]
   -  [[External Libraries|External-Libraries]]
