@@ -76,12 +76,12 @@ Advanced options:
 #### Example Usage
 
 ##### 1. Default build
-`ios.sh` is called without any options. FFmpeg is built for all five platforms without any external library support.
+`ios.sh` is called without any options. FFmpeg is built for all platforms without any external library support.
 
 ![](https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios_default.gif)
 
 ##### 2. Full build
-`ios.sh` is called with `--full` option. FFmpeg is built for all five platforms with all external libraries enabled. Libraries with GPL license are not included in this option.
+`ios.sh` is called with `--full` option. FFmpeg is built for all platforms with all external libraries enabled. Libraries with GPL license are not included in this option.
 
 ![](https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios_full.gif)
 
