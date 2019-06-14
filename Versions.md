@@ -1,4 +1,4 @@
-`v4.2.x` packages are releases from [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch.
+`v4.2.x` packages are released from [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch.
 
 Refer to [Versions 1.x](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions-1.x) page for `v1.x` packages.
 
@@ -8,7 +8,7 @@ Refer to [Versions 3.x](https://github.com/tanersener/mobile-ffmpeg/wiki/Version
 
 The following table shows which libraries and which versions are included in each release. Both source code releases and prebuilt binaries are created according to this mapping. 
 
-Remember that there are different binary packages available for each release and each package includes different set of external libraries, as explained in [Binary Packages](https://github.com/tanersener/mobile-ffmpeg/wiki/Packages) page.
+Remember that there are different binary packages available for each release and each package includes a different set of external libraries, as explained in [Packages](https://github.com/tanersener/mobile-ffmpeg/wiki/Packages) page.
 
 |        | v4.2 | v4.2.1 |
 | :----: | :----: | :----: |
