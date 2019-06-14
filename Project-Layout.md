@@ -38,7 +38,7 @@ Project root includes seven directories, three top level build scripts (`android
   - NDK build files under `jni` folder
   - Android test application in `test-app` folder
 
-- `build` directory includes all scripts called by top-level build scripts. Android specific scripts start with `android-` prefix and iOS/tvOS specific scripts start with either `ios-` prefix or `tvos-` prefix. The other three files, prefixed with `main-`, are responsible of building an architecture for each platform.
+- `build` directory includes all scripts called by top-level build scripts. Android specific scripts start with `android-` prefix and iOS / tvOS specific scripts start with either `ios-` prefix or `tvos-` prefix. The other three files, prefixed with `main-`, are responsible of building an architecture for each platform.
 
 - `docs` folder contains documentation files and digital assets.
 
