@@ -47,6 +47,7 @@ Libraries:
   --enable-libwebp		build with libwebp [no]
   --enable-libxml2		build with libxml2 [no]
   --enable-opencore-amr		build with opencore-amr [no]
+  --enable-openh264             build with openh264 [no]
   --enable-opus			build with opus [no]
   --enable-sdl			build with sdl [no]
   --enable-shine		build with shine [no]
