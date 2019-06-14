@@ -47,6 +47,8 @@ make[2]: *** [fc-cache] Error 1
 
 - `libaom` support is experimental and `libaom` is crashing frequently in Android test-app.
 
+- `openh264` is built without `-DHAVE_NEON` flag on `arm-v7a-neon` architecture. `-DHAVE_NEON` flag causes undefined symbol errors for `WelsCopy8x8_neon`.
+
 ### IOS
 - `autoreconf` receives the following error if `gettext` path is not correctly set by `Homebrew`.
 ```
