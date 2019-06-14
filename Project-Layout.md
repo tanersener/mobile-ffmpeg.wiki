@@ -40,9 +40,9 @@ Project root includes seven directories, three top level build scripts (`android
 
 - `build` directory includes all scripts called by top-level build scripts. Android specific scripts start with `android-` prefix and iOS/tvOS specific scripts start with either `ios-` prefix or `tvos-` prefix. The other three files, prefixed with `main-`, are responsible of building an architecture for each platform.
 
-- `docs` folder contains documentation files.
+- `docs` folder contains documentation files and digital assets.
 
-- `ios` directory contains files necessary to build MobileFFmpeg iOS/tvOS library. These files are;
+- `ios` directory contains files necessary to build MobileFFmpeg iOS / tvOS library. These files are;
 
   - Configuration files required by `Autotools`
   - Documentation configuration file for `doxygen`
