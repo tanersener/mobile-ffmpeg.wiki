@@ -6,7 +6,7 @@ ffmpeg is licensed under the LGPL v3.0.
 - In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
 - In `dev-v2.x` branch, source code under src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
-- In `development` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1156-g9dece050ef`.
+- In `development` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1720-gc9c1711f49`.
 
 ### chromaprint
 
@@ -579,6 +579,34 @@ nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is
 ### opencore-amr
 
 opencore-amr is licensed under the Apache License v2.0.
+
+### openh264
+
+openh264 source code is licensed under the 2-clause BSD License with the following copyright notice but this license does not cover the MPEG LA licensing fees. If you build MobileFFmpeg with openh264 and distribute that library, then you are subject to pay MPEG LA licensing fees. Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
+
+Copyright (c) 2013, Cisco Systems
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice, this
+  list of conditions and the following disclaimer in the documentation and/or
+  other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### opus
 
