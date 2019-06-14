@@ -6,7 +6,7 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 
 <br/>
 
-**1.** Download an `IOS framework` package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page. `IOS framework` releases are files ending with `ios-framework` postfix, e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`.
+**1.** Download an `iOS framework` package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page. `iOS framework` releases are files ending with `ios-framework` postfix, e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`.
 
 <br/>
 
