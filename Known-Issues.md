@@ -49,7 +49,7 @@ make[2]: *** [fc-cache] Error 1
 
 - `openh264` is built without `-DHAVE_NEON` flag on `arm-v7a-neon` architecture. `-DHAVE_NEON` flag causes undefined symbol errors for `WelsCopy8x8_neon`.
 
-### IOS
+### iOS / tvOS
 - `autoreconf` receives the following error if `gettext` path is not correctly set by `Homebrew`.
 ```
 Can't exec "autopoint": No such file or directory at /usr/local/Cellar/autoconf/2.69/share/autoconf/Autom4te/FileUtils.pm line 345.
