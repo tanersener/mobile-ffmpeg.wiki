@@ -38,7 +38,7 @@ Runtime.getRuntime().exec(new String[]{"sh", "-c", "cat <image path> > " + pipe1
 
 Please note that `ffmpeg` will block the execution of your command in step #3 until some data is available in your pipe. So if you don't have a step #4, thread executing step #3 will wait indefinitely.
 
-### IOS
-It is possible to implement the same example on IOS. `registerNewFFmpegPipe` method is available inside the `MobileFFmpegConfig` class. Steps #1, #2 and #3 can be repeated easily. But pushing data to your pipe is more difficult on IOS. IOS doesn't allow initiating another process. So you have to push data manually by opening pipe with `NSFileHandle` and call `writeData`. 
+### iOS / tvOS
+It is possible to implement the same example on iOS and tvOS. `registerNewFFmpegPipe` method is available inside the `MobileFFmpegConfig` class. Steps #1, #2 and #3 can be repeated easily. But pushing data to your pipe is more difficult on iOS and tvOS. Initiating another process is not allowed on these platforms. So you have to push data manually by opening pipe with `NSFileHandle` and call `writeData`. 
 
 Test applications on [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch includes a PIPE tab which demonstrates an example scenario similar to the one used in this page.
