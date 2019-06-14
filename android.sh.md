@@ -13,6 +13,7 @@ Options:
   -d, --debug			build with debug information
   -s, --speed			optimize for speed instead of size
   -l, --lts			build lts packages to support API 21+ devices
+  -f, --force                   ignore warnings
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
@@ -46,6 +47,7 @@ Libraries:
   --enable-libwebp		build with libwebp [no]
   --enable-libxml2		build with libxml2 [no]
   --enable-opencore-amr		build with opencore-amr [no]
+  --enable-openh264             build with openh264 [no]
   --enable-opus			build with opus [no]
   --enable-sdl			build with sdl [no]
   --enable-shine		build with shine [no]
