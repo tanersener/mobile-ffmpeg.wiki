@@ -20,4 +20,4 @@ All external libraries and supplementary packages support this option except lib
 
 * Libraries built with `CMake` are not affected by this issue. There are eight libraries built with `CMake`: `chromaprint`, `libaom`, `libjpeg-turbo` (since `v2.1`), `libvid.stab`, `libwebp`, `snappy`, `soxr` and `x265`.
 
-* Some of the libraries does not come with necessary input files to run `autoreconf`. For them `autoreconf` fails with `autoreconf: 'configure.ac' or 'configure.in' is required` or a similar message. They are `ffmpeg`, `freetype`, `libvpx` and `x264`.
+* Some of the libraries does not come with necessary input files to run `autoreconf`. For them `autoreconf` fails with `autoreconf: 'configure.ac' or 'configure.in' is required` or a similar message. They are `ffmpeg`, `freetype`, `libvpx`, `openh264` and `x264`.
