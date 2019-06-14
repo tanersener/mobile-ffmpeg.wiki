@@ -1,4 +1,4 @@
-By default, top level build scripts (`android.sh`, `ios.sh`) build `FFmpeg` optimized for size. With the release of `v3.0`, `--speed` flag is introduced by build scripts to build `FFmpeg` optimized for speed. 
+By default, top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`) build `FFmpeg` optimized for size. With the release of `v3.0`, `--speed` flag is introduced by build scripts to build `FFmpeg` optimized for speed. 
 
 This flag enables build optimizations that increase the speed of `FFmpeg` operations. Unfortunately these optimizations also cause library size to increase too much. 
 
