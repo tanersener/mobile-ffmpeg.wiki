@@ -577,7 +577,7 @@ opencore-amr is licensed under the Apache License v2.0.
 
 ### openh264
 
-openh264 source code is licensed under the 2-clause BSD License with the following copyright notice but this license does not cover the `MPEG LA` licensing fees. If you build `mobile-ffmpeg` with `openh264` and distribute that library, then you are subject to pay `MPEG LA` licensing fees. Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
+openh264 source code is licensed under the 2-clause BSD License with the following copyright notice but this license does not cover the MPEG LA licensing fees. If you build MobileFFmpeg with openh264 and distribute that library, then you are subject to pay MPEG LA licensing fees. Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
 
 Copyright (c) 2013, Cisco Systems
 All rights reserved.
