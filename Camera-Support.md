@@ -11,8 +11,8 @@ Additionally `devices with deprecated camera HAL 1.0 implementations (camera dev
 
 - Refer to [android_camera input device documentation](https://www.ffmpeg.org/ffmpeg-devices.html#android_005fcamera) for all available options of android_camera input device.
 
-### 2. IOS
-Since [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) it is possible to access built-in camera and microphone on IOS using AVFoundation input device. 
+### 2. iOS / tvOS
+Since [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0) it is possible to access built-in camera and microphone on iOS and tvOS using AVFoundation input device. 
 
 - Before capturing a device, first you need to define and provide the following keys in your application's `Info.plist` file.
 
