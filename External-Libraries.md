@@ -1,11 +1,11 @@
-This project contains source code of FFmpeg and the following external libraries. MobileFFmpeg top level build scripts (`android.sh`, `ios.sh`) compile these libraries based on build options. 
+This project contains source code of FFmpeg and the following external libraries. MobileFFmpeg top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`) compile these libraries based on build options. 
 
 Additionally, there are libraries with GPL license which are also supported by the top level build scripts. Their source code is not included in the repository and downloaded when enabled. If any of them is enabled, MobileFFmpeg is subject to the GPL v3.0 license.
 
 ### External Libraries
 
 These libraries are supported by FFmpeg and needs to be compiled before FFmpeg when enabled.
-Below you can find the list of external libraries included and dependencies between them. Their versions are explained in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
+Below you can find the list of external libraries included and dependencies between them. Their versions can be found in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
 
 - chromaprint
 - fontconfig
@@ -34,6 +34,7 @@ Below you can find the list of external libraries included and dependencies betw
 - libxml2
     - depends libiconv
 - opencore-amr
+- openh264
 - opus
 - sdl
 - shine
