@@ -1,6 +1,6 @@
-By default `IOS` releases are published and used as static frameworks. But top-level build script (`ios.sh`) generates universal binaries too and it is possible to use them if it is not possible to import frameworks.
+By default `iOS` and `tvOS` releases are published and used as static frameworks. But top-level build scripts for these platforms (`ios.sh` and `tvos.sh`) generate universal binaries too and it is possible to use them if it is not possible to import frameworks.
 
-[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0), [v4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.LTS), [v4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) and [v4.2.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.1) releases include universal IOS binaries for all `MobileFFmpeg` packages. You can import them to your project using instructions below. 
+[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0), [v4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.LTS), [v4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) and [v4.2.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.1) releases include universal iOS binaries for all `MobileFFmpeg` packages. You can import them to your project using instructions below. 
 
 <br/>
 
