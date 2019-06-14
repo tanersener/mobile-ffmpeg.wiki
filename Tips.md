@@ -10,13 +10,13 @@
 
       Android: `int execute(String[] arguments)`
 
-      IOS: `(int)executeWithArguments: (NSArray*)arguments`
+      iOS / tvOS: `(int)executeWithArguments: (NSArray*)arguments`
 
   2. Or use a different delimiter character in your command string and call `execute` by specifying it.
   
       Android: `FFmpeg.execute("-i~file1.mp4~-c:v~mpeg4~file2.mp4", "~");`
 
-      IOS: `[MobileFFmpeg execute: @"-i~file1.mp4~-c:v~mpeg4~file2.mp4", @"~"];`
+      iOS / tvOS: `[MobileFFmpeg execute: @"-i~file1.mp4~-c:v~mpeg4~file2.mp4", @"~"];`
 
 <br/>
 
