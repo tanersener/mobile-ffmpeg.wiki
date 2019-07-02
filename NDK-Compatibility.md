@@ -4,6 +4,8 @@ The following table shows each `MobileFFmpeg` release and which NDK release is u
 
 |  MobileFFmpeg | Android NDK |
 | :----: | :----: |
+| 4.2.2 | r20 |
+| 4.2.2.LTS | r20 |
 | [4.2.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.1) | r19 |
 | [4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) | r17c |
 | [4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.LTS) | r17c |
