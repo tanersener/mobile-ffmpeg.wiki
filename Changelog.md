@@ -11,7 +11,6 @@ All notable changes to this project will be documented in this file.
 - Supports Android 7.0 (API level 24) or later on Android
 - Includes Static Universal Binaries for IOS
 - sdl version downgraded to `v2.0.8` due to build errors on `Android NDK r19`
-- asm disabled on IOS `i386` architecture
 
 ## [v4.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2) - 03-01-2019
 - Includes `FFmpeg v4.2-dev-480`
