@@ -26,6 +26,7 @@
         - [[Universal Binaries|Using-iOS-Universal-Binaries]]
         - [[Test Application|iOS Test Application]]
         - [[External Library Memory Usage|External-Library-Memory-Usage]]
+        - [[Xcode Compatibility|Xcode-Compatibility]]
   -  [[Building]]
      -  [[Logs]]
      -  [[Decreasing Binary Size|How-to-decrease-binary-size]]
