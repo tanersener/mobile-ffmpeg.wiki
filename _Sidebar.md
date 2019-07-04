@@ -40,7 +40,7 @@
      -  [[Android|Building-Android]]
         -  [[Prerequisites|Android-Prerequisites]]
         -  [[android.sh|android.sh]]
-        -  [[NEON|Android-NEON-Support]]
+        -  [[NEON Support|Android-NEON-Support]]
      -  [[iOS|Building-iOS]]
         -  [[Prerequisites|iOS-Prerequisites]]
         -  [[ios.sh|ios.sh]]
