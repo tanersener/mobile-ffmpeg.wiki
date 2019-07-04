@@ -2,7 +2,7 @@ Top-level build scripts print only the progress of the build. Actual log lines a
 
 On some occasions, if the details inside `build.log` are not enough to understand the root cause of the failure, you will need to look inside configuration log file (`config.log`) of the library compiled at that moment; which will have a path like `src/LIBRARY/config.log`. For `ffmpeg` this file is located under the `src/ffmpeg/ffbuild` folder.
 
-Please note that it is possible to use `grep` to follow `build.log` file content. For example the following line discards compilation/build logs and tails only the build steps.
+Please note that it is possible to follow build progress from `build.log` using `grep`. For example the following line discards compilation/build logs and tails only the build steps.
 ```
 tail -f build.log | grep INFO
 
