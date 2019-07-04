@@ -1,11 +1,11 @@
-This project contains source code of FFmpeg and the following external libraries. MobileFFmpeg top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`) compile these libraries based on build options. 
+This project contains source code of FFmpeg and the following external libraries. MobileFFmpeg top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`) compile these libraries according to the build options provided.
 
 Additionally, there are libraries with GPL license which are also supported by the top level build scripts. Their source code is not included in the repository and downloaded when enabled. If any of them is enabled, MobileFFmpeg is subject to the GPL v3.0 license.
 
 ### External Libraries
 
 These libraries are supported by FFmpeg and needs to be compiled before FFmpeg when enabled.
-Below you can find the list of external libraries included and dependencies between them. Their versions can be found in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
+Below you can see the list of external libraries included and dependencies between them. Their versions can be found in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
 
 - chromaprint
 - fontconfig
@@ -58,7 +58,7 @@ These libraries are supported by FFmpeg and requires `--enable-gpl` option to be
 
 ### Supplementary Packages
 
-Supplementary packages are libraries required to compile external libraries. Please note that when top level scripts build an external library, its supplementary packages are built first before the external library itself.
+Supplementary packages are libraries required to compile external libraries. When top level scripts build an external library, its supplementary packages are built first before the external library itself.
 
 - expat
 - giflib
@@ -79,4 +79,4 @@ Supplementary packages are libraries required to compile external libraries. Ple
 Since `v1.1`, `fontconfig` and `libass` depends on `expat` instead of `libxml2`.
 
 ### libjpeg-turbo
-In `v2.x` releases `libjpeg` is replaced with `libjpeg-turbo`, `libwebp` and `tiff` libraries both depends on it. `libjpeg-turbo` is a `libjpeg` fork which uses SIMD instructions to accelerate JPEG operations.
+Starting from `v2.x`, `libjpeg` is replaced with `libjpeg-turbo`, `libwebp` and `tiff` libraries both depends on it. `libjpeg-turbo` is a `libjpeg` fork which uses SIMD instructions to accelerate JPEG operations.
