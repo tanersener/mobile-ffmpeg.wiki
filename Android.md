@@ -1,8 +1,8 @@
-1. Add MobileFFmpeg dependency from `jcenter()`
+1. Add MobileFFmpeg dependency to your `build.gradle` in `mobile-ffmpeg-<package name>` format
 
     ```
     dependencies {
-        implementation 'com.arthenica:mobile-ffmpeg-full:4.2.1'
+        implementation 'com.arthenica:mobile-ffmpeg-min:4.2.2'
     }
     ```
 
