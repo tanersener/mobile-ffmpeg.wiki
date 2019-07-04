@@ -1,8 +1,8 @@
 Starting from `v4.2`, MobileFFmpeg `Main` releases dropped support for non-NEON devices using ARMv7 (arm-v7a) architecture.
 
-But `LTS` releases still support them. In those releases `arm-v7a` and `arm-v7a-neon` share the same ABI `armeabi-v7a`. MobileFFmpeg detects the NEON support at runtime and loads the appropriate architecture for `armeabi-v7a` ABI. This mechanism aims to benefit from NEON optimizations, but size of `armeabi-v7a` ABI is bigger than other ABIs.
+But `LTS` releases still support them. In those releases, `arm-v7a` and `arm-v7a-neon` architectures share the same ABI `armeabi-v7a`. MobileFFmpeg detects the NEON support at runtime and loads the appropriate architecture for `armeabi-v7a`. This mechanism aims to benefit from NEON optimizations, but the size of `armeabi-v7a` ABI is bigger than other ABIs since two architectures are included in the same ABI.
 
-Since `v2.1` the following .so files are packaged for each ABI. Please note that `libc++_shared.so` is included only if `openh264`, `snappy`, `tesseract` or `x265` is enabled.
+Since `v2.1` the following .so files are packaged for each ABI.
 
 ```
 libavcodec.so
@@ -10,7 +10,7 @@ libavdevice.so
 libavfilter.so
 libavformat.so
 libavutil.so
-libc++_shared.so
+libc++_shared.so            # included only if openh264, snappy, tesseract or x265 is enabled
 libcpufeatures.so
 libmobileffmpeg-abidetect.so
 libmobileffmpeg.so
