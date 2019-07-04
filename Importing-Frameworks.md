@@ -1,4 +1,4 @@
-There are two options to use `mobile-ffmpeg` frameworks in a project. 
+There are two options to use `mobile-ffmpeg` frameworks in an iOS / tvOS project. 
 
 The first and official way is to use `Cocoapods`. Adding `mobile-ffmpeg` dependency to the project `Podfile` and running `pod install` is enough to complete the installation. `Cocoapods` will download necessary libraries and update project files for you.
 
