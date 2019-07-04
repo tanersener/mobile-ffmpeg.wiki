@@ -8,7 +8,7 @@ Remember that there are different binary packages available for each release and
 |        | v2.0 | v2.1 | v2.2 |
 | :----: | :----: | :----: | :----: |
 | [FFmpeg](https://www.ffmpeg.org) | v4.0.1 | **v4.0.2** | **v4.0.3** |
-| [chromaprint](https://acoustid.org/chromaprint) | - | v1.4.3 | v1.4.3 |
+| [chromaprint](https://acoustid.org/chromaprint) | - | **v1.4.3** | v1.4.3 |
 | [expat](https://libexpat.github.io) | v2.2.5 | v2.2.6 | v2.2.6 |
 | [fontconfig](https://www.fontconfig.org) | v2.13.0 | v2.13.0 | **v2.13.1** |
 | [freetype](https://www.freetype.org) | v2.9 | **v2.9.1** | v2.9.1 |
