@@ -1,12 +1,14 @@
-There are two options to use `mobile-ffmpeg` frameworks in an iOS / tvOS project. 
+The recommended way to install `mobile-ffmpeg` in an iOS / tvOS project is to use `Cocoapods`. Adding `mobile-ffmpeg` dependency to the project's `Podfile` and running `pod install` is enough to complete the installation. `Cocoapods` will download necessary libraries and update project files for you.
 
-The first and official way is to use `Cocoapods`. Adding `mobile-ffmpeg` dependency to the project `Podfile` and running `pod install` is enough to complete the installation. `Cocoapods` will download necessary libraries and update project files for you.
-
-If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your project, then you can install `IOS` frameworks yourself by applying the following steps.
+If `Cocoapods` is not available or you don't want to use `Cocoapods` on your project, you can install `iOS / tvOS` frameworks using instructions below.
 
 <br/>
 
-**1.** Download an `iOS framework` package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page. `iOS framework` releases are files ending with `ios-framework` postfix, e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`.
+**1.** Download an `iOS framework` package or a `tvOS framework` package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page. 
+
+`iOS framework` releases are files ending with `ios-framework` postfix, e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`
+
+`tvOS framework` releases are files ending with `tvos-framework` postfix, e.g., `mobile-ffmpeg-video-4.2.2-tvos-framework.zip`
 
 <br/>
 
@@ -22,10 +24,12 @@ If `Cocoapods` is not available or it is not possible to use `Cocoapods` on your
 <p>
 <br/>
 
-**4.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>1</sup>, `VideoToolbox`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+**4.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
-<sup>1</sup> - Required by `full` and `full-gpl` packages
+<sup>1</sup> - Required by `full` and `full-gpl` packages on iOS
 
-<sup>2</sup> - Required by `v3.0` or later
+<sup>2</sup> - Required by `full` and `full-gpl` packages
+
+<sup>3</sup> - Required by `v3.0` or later, except `tvOS` LTS releases
 
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios-frameworks/4.png" width="500">
