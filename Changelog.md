@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 - Includes `FFmpeg v4.2-dev-1824`
 - Adds `tvOS` support
 - New `getSupportedCameraIds` API method on Android
+- Includes `proguard-rules.pro` configuration file in Android archives
+- Creates `module.modulemap` for iOS / tvOS frameworks
 - Fixes 
 [#113](https://github.com/tanersener/mobile-ffmpeg/issues/113), 
 [#122](https://github.com/tanersener/mobile-ffmpeg/issues/122), 
