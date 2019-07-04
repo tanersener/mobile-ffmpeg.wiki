@@ -23,7 +23,7 @@
         - [[API Level|API-Level]]
         - [[NDK Compatibility|NDK-Compatibility]]
      -  [[iOS|IOS]]
-        - [[Frameworks|Importing-iOS-Frameworks]]
+        - [[Frameworks|Importing-Frameworks]]
         - [[Universal Binaries|Using-iOS-Universal-Binaries]]
         - [[Test Application|iOS Test Application]]
         - [[External Library Memory Usage|External-Library-Memory-Usage]]
