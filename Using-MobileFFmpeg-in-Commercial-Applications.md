@@ -8,4 +8,6 @@ First of all, please note that `iOS` and `tvOS` libraries are static and `Androi
 
 - When `GPL libraries` are used, either dynamic or static, commercial application will be licensed under `GPL`, all conditions defined by `GPL` must be met. This means `you must make the source code available to the users of your commercial application as described in the GPL, and they must be allowed to redistribute and modify it as described in the GPL`.
 
-- If `MobileFFmpeg` is built with `openh264` library and your commercial application distributes that library, then you are subject to pay `MPEG LA` licensing fees. Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
+#### Openh264
+
+If `MobileFFmpeg` is built with `openh264` library and your commercial application distributes that library, then you are subject to pay `MPEG LA` licensing fees. Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
