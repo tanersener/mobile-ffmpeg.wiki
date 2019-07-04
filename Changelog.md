@@ -4,11 +4,14 @@ All notable changes to this project will be documented in this file.
 - Includes `FFmpeg v4.2-dev-1824`
 - Adds `tvOS` support
 - New `getSupportedCameraIds` API method on Android
-- Implements new features in 
+- Fixes 
 [#113](https://github.com/tanersener/mobile-ffmpeg/issues/113), 
+[#122](https://github.com/tanersener/mobile-ffmpeg/issues/122), 
 [#123](https://github.com/tanersener/mobile-ffmpeg/issues/123), 
+[#126](https://github.com/tanersener/mobile-ffmpeg/issues/126), 
 [#128](https://github.com/tanersener/mobile-ffmpeg/issues/128), 
-[#145](https://github.com/tanersener/mobile-ffmpeg/issues/145)
+[#141](https://github.com/tanersener/mobile-ffmpeg/issues/141), 
+[#145](https://github.com/tanersener/mobile-ffmpeg/issues/145),
 [#149](https://github.com/tanersener/mobile-ffmpeg/issues/149)
 [#151](https://github.com/tanersener/mobile-ffmpeg/issues/151), 
 [#152](https://github.com/tanersener/mobile-ffmpeg/issues/152), 
@@ -17,11 +20,6 @@ All notable changes to this project will be documented in this file.
 [#160](https://github.com/tanersener/mobile-ffmpeg/issues/160), 
 [#166](https://github.com/tanersener/mobile-ffmpeg/issues/166) and 
 [#169](https://github.com/tanersener/mobile-ffmpeg/issues/169)
-- Fixes bugs in issues 
-[#122](https://github.com/tanersener/mobile-ffmpeg/issues/122), 
-[#126](https://github.com/tanersener/mobile-ffmpeg/issues/126) and 
-[#141](https://github.com/tanersener/mobile-ffmpeg/issues/141)
-
 - Adds `OpenH264` support
 - New versions of `expat`, `fontconfig`, `freetype`, `gnutls`, `libaom`, `libiconv`, `libpng`, `nettle`, `opus` and `x264`
 - Supports Android 7.0 (API level 24) or later
@@ -31,7 +29,6 @@ All notable changes to this project will be documented in this file.
 - Supports tvOS SDK 10.2 or later
     - Includes `arm64` and `x86-64` architectures
 - Includes Static Universal Binaries for iOS and tvOS
-
 
 ## [v4.2.2.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.2.LTS) - 03-07-2019
 Long Term Support packages for MobileFFmpeg `v4.2.2`. Supports the following device specifications.
