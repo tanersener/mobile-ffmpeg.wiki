@@ -41,4 +41,4 @@ Please note that `ffmpeg` will block the execution of your command in step #3 un
 ### iOS / tvOS
 It is possible to implement the same example on iOS and tvOS. `registerNewFFmpegPipe` method is available inside the `MobileFFmpegConfig` class. Steps #1, #2 and #3 can be repeated easily. But pushing data to your pipe is more difficult on iOS and tvOS. Initiating another process is not allowed on these platforms. So you have to push data manually by opening pipe with `NSFileHandle` and call `writeData`. 
 
-ps: All test applications include a PIPE tab which demonstrates an example scenario similar to the one used in this page.
+ps: All test applications in this repository include a PIPE tab which demonstrates an example scenario similar to the one used in this page.
