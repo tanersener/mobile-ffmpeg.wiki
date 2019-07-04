@@ -1,4 +1,6 @@
-Please add the following rules inside your `proguard-rules.pro` file to preserve necessary method names and prevent linking errors.
+`MobileFFmpeg` archives (.aar files) include their own `proguard-rules.pro` configuration file inside since `v4.2.2`. You don't have to do anything to enable ProGuard on them.
+
+On older versions, please add the following rules inside your application's `proguard-rules.pro` file to preserve necessary method names and prevent linking errors.
 
 ```
 -keep class com.arthenica.mobileffmpeg.Config {
