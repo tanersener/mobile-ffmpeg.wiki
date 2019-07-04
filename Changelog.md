@@ -1,5 +1,50 @@
 All notable changes to this project will be documented in this file.
 
+## [v4.2.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.2) - 03-07-2019
+- Includes `FFmpeg v4.2-dev-1824`
+- Adds `tvOS` support
+- New `getSupportedCameraIds` API method on Android
+- Implements new features in 
+[#113](https://github.com/tanersener/mobile-ffmpeg/issues/113), 
+[#123](https://github.com/tanersener/mobile-ffmpeg/issues/123), 
+[#128](https://github.com/tanersener/mobile-ffmpeg/issues/128), 
+[#145](https://github.com/tanersener/mobile-ffmpeg/issues/145)
+[#149](https://github.com/tanersener/mobile-ffmpeg/issues/149)
+[#151](https://github.com/tanersener/mobile-ffmpeg/issues/151), 
+[#152](https://github.com/tanersener/mobile-ffmpeg/issues/152), 
+[#154](https://github.com/tanersener/mobile-ffmpeg/issues/154), 
+[#159](https://github.com/tanersener/mobile-ffmpeg/issues/159), 
+[#160](https://github.com/tanersener/mobile-ffmpeg/issues/160), 
+[#166](https://github.com/tanersener/mobile-ffmpeg/issues/166) and 
+[#169](https://github.com/tanersener/mobile-ffmpeg/issues/169)
+- Fixes bugs in issues 
+[#122](https://github.com/tanersener/mobile-ffmpeg/issues/122), 
+[#126](https://github.com/tanersener/mobile-ffmpeg/issues/126) and 
+[#141](https://github.com/tanersener/mobile-ffmpeg/issues/141)
+
+- Adds `OpenH264` support
+- New versions of `expat`, `fontconfig`, `freetype`, `gnutls`, `libaom`, `libiconv`, `libpng`, `nettle`, `opus` and `x264`
+- Supports Android 7.0 (API level 24) or later
+    - Includes `arm-v7a-neon`, `arm64-v8a`, `x86` and `x86-64` architectures
+- Supports iOS SDK 12.1 or later
+    - Includes `arm64`, `arm64e` and `x86-64` architectures
+- Supports tvOS SDK 10.2 or later
+    - Includes `arm64` and `x86-64` architectures
+- Includes Static Universal Binaries for iOS and tvOS
+
+
+## [v4.2.2.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.2.LTS) - 03-07-2019
+Long Term Support packages for MobileFFmpeg `v4.2.2`. Supports the following device specifications.
+- Android
+  - Android 4.1 (API level 16) or later
+  - `arm-v7a`, `arm-v7a-neon`, `arm64-v8a`, `x86` and `x86-64` architectures
+- iOS
+  - Xcode v7.3.1 / iOS SDK 9.3 or later
+  - `armv7`, `arm64`, `i386` and `x86-64` architectures
+- tvOS
+  - Xcode v7.3.1 / tvOS SDK 9.2 or later
+  - `arm64` and `x86-64` architectures
+
 ## [v4.2.1](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.1) - 02-04-2019
 - Includes `FFmpeg v4.2-dev-1156`
 - Adds [PIPE](https://github.com/tanersener/mobile-ffmpeg/wiki/Pipe-Support) support
@@ -29,7 +74,7 @@ All notable changes to this project will be documented in this file.
 - Disables assembly for `xvidcore` on IOS x86-64 architecture
 
 ## [v4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.LTS) - 03-01-2019
-`v4.2` customized to support a wider range of devices with the following device specification
+Long Term Support packages for MobileFFmpeg `v4.2`. Supports the following device specifications.
 - Android
   - Android 5.0 (API level 21) or later
   - `arm-v7a`, `arm-v7a-neon`, `arm64-v8a`, `x86`, `x86-64` architectures
