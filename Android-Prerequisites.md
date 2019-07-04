@@ -18,5 +18,5 @@ cmake gcc gperf texinfo yasm nasm bison autogen patch
 - **patch** required for x265
 
 **3.** Android builds require these additional packages.
-- **Android SDK 5.0 Lollipop (API Level 21)** or later
-- **Android NDK r19** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides)
+- **Android SDK 4.1 Jelly Bean (API Level 16)** or later
+- **Android NDK r20** or later with LLDB and CMake as shown in [Android NDK Guide](https://developer.android.com/ndk/guides)
