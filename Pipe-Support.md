@@ -11,7 +11,7 @@ Unable to find a suitable output format for 'cat'
 
 However please note that `pipe:` protocol, or reading input from another `pipe` is still supported. You can still use the output of another process inside your `ffmpeg` command. What you need to do is to create a `named pipe` and feed it with your data. 
 
-To help you do that a new API method called `registerNewFFmpegPipe` is introduced for the next main release `v4.2.1` (not released yet but available in the [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch). You can create a new pipe with this method and use the pipe as a regular argument in your commands.
+To help you do that a new API method called `registerNewFFmpegPipe` is introduced in `v4.2.1`. You can create a new pipe with this method and use the pipe as a regular argument in your commands.
 
 ### Android
 In order to do that on Android:
@@ -41,4 +41,4 @@ Please note that `ffmpeg` will block the execution of your command in step #3 un
 ### iOS / tvOS
 It is possible to implement the same example on iOS and tvOS. `registerNewFFmpegPipe` method is available inside the `MobileFFmpegConfig` class. Steps #1, #2 and #3 can be repeated easily. But pushing data to your pipe is more difficult on iOS and tvOS. Initiating another process is not allowed on these platforms. So you have to push data manually by opening pipe with `NSFileHandle` and call `writeData`. 
 
-Test applications on [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch includes a PIPE tab which demonstrates an example scenario similar to the one used in this page.
+All test applications include a PIPE tab which demonstrates an example scenario similar to the one used in this page.
