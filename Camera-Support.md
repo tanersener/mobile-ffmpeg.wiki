@@ -1,11 +1,11 @@
 ### 1. Android
 Since [v4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) it is possible to access built-in camera on Android using `android_camera` input device. 
 
-Please note that `android_camera` input device requires API level 24 and is only supported by `Main` releases, `LTS` releases which are built with API 21 or 16 do not have this device enabled. 
+However, `android_camera` input device requires API level 24 and is only supported by `Main` releases, `LTS` releases which are built with API 21 or 16 do not have this device enabled. 
 
 Additionally `devices with deprecated camera HAL 1.0 implementations (camera devices that have the LEGACY hardware level) are not supported` by [Android NDK Native API](https://developer.android.com/ndk/guides/stable_apis#camera), consequently they are not supported by `MobileFFmpeg` as well.
 
-- List available input devices by running this command
+- List available input devices using `getSupportedCameraIds` API method
 
   `Config.getSupportedCameraIds(this);`
 
