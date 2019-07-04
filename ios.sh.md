@@ -1,6 +1,6 @@
-``ios.sh`` builds FFmpeg and MobileFFmpeg for IOS platform. 
+``ios.sh`` builds FFmpeg and MobileFFmpeg for iOS platform. 
 
-By default six architectures (armv7, armv7s, arm64, arm64e, i386 and x86_64) are built without any external libraries enabled. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends universal fat binaries and IOS frameworks are created with enabled architectures inside.
+By default six architectures (armv7, armv7s, arm64, arm64e, i386 and x86_64) are built without any external libraries enabled. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends universal fat binaries and iOS frameworks are created with enabled architectures inside.
 
 Options can be used to disable architectures and/or enable external libraries.
 
@@ -9,7 +9,7 @@ Usage: ``./ios.sh [OPTION]...``
 ```
 Options:
   -h, --help			display this help and exit
-  -V, --version			display version information and exit
+  -v, --version			display version information and exit
   -d, --debug			build with debug information
   -s, --speed			optimize for speed instead of size
   -l, --lts			build lts packages to support sdk 9.3+ devices, does not include arm64e architecture
