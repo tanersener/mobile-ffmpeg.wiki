@@ -1,6 +1,6 @@
 #### 1. Using Space Character In Command String
 
-  `execute` method in `MobileFFmpeg` API is overloaded and has an optional delimiter parameter. Delimiter defines how the command string will be split into arguments. When delimiter is not specified the space character is used as the default delimiter. Based on this, if one or more of your command arguments include a space character, in filename path or in `-filter_complex` block, then your command string will be split into invalid arguments and execution will fail. 
+  `execute` method in `MobileFFmpeg` API is overloaded and has an optional delimiter parameter. Delimiter defines how the command string will be split into arguments. When delimiter is not specified the space character is used as the default delimiter. In that case, if one or more of your command arguments include a space character, in filename path or in `-filter_complex` block, then your command string will be split into invalid arguments and execution will fail. 
 
   Unfortunately, quotation marks are not supported by `MobileFFmpeg`. You can not use them to define arguments, so they won't help you on fixing this. 
 
