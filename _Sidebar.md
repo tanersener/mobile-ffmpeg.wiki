@@ -24,7 +24,7 @@
         - [[NDK Compatibility|NDK-Compatibility]]
      -  [[iOS|IOS]]
         - [[Frameworks|Importing-Frameworks]]
-        - [[Universal Binaries|Using-iOS-Universal-Binaries]]
+        - [[Universal Binaries|Using-Universal-Binaries]]
         - [[Test Application|iOS Test Application]]
         - [[External Library Memory Usage|External-Library-Memory-Usage]]
         - [[Xcode Compatibility|Xcode-Compatibility]]
