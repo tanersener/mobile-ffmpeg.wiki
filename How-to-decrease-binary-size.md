@@ -7,7 +7,7 @@ The size of `MobileFFmpeg` binaries is determined by the following two factors:
 
 Sometimes, not enabling unused external libraries is not enough and you may need to decrease binary size further. You can achieve that by modifying FFmpeg components enabled.
 
-Two files, [android-ffmpeg.sh](https://github.com/tanersener/mobile-ffmpeg/blob/master/build/android-ffmpeg.sh) for Android and [ios-ffmpeg.sh](https://github.com/tanersener/mobile-ffmpeg/blob/master/build/ios-ffmpeg.sh) for both iOS and tvOS, under the `build` folder specifies which `FFmpeg` components are enabled for each platform. Current versions of these scripts do not modify default components and only disable features/devices not available on mobile platforms.
+Two files, [android-ffmpeg.sh](https://github.com/tanersener/mobile-ffmpeg/blob/master/build/android-ffmpeg.sh) for Android and [ios-ffmpeg.sh](https://github.com/tanersener/mobile-ffmpeg/blob/master/build/ios-ffmpeg.sh) for both iOS and tvOS, under the `build` folder defines which `FFmpeg` components are enabled for each platform. Current versions of these scripts do not modify default components and only disable features/devices not available on mobile platforms.
 
 `configure` line located in the lower part of the files is responsible of enabling/disabling `FFmpeg` components.
 ```
@@ -26,7 +26,7 @@ Enabling/disabling a component can be done by appending options to `configure` l
 
 In order to build the smallest possible binary, you need to disable all `FFmpeg` components and enable only required ones.
 
-For example, if you are using `MobileFFmpeg` to read JPEG files and create an mpeg4 video, you can use the following options to disable unused `FFmpeg` components and enable only necessary ones.
+For example, if you are using `MobileFFmpeg` to read JPEG files and create an mpeg4 video, you can use the following options to disable all `FFmpeg` components and enable only necessary ones.
 
 ```
     --disable-everything \
@@ -36,4 +36,3 @@ For example, if you are using `MobileFFmpeg` to read JPEG files and create an mp
     --enable-protocol=file \
     --enable-encoder=mpeg4 \
 ```
-
