@@ -15,6 +15,7 @@
      -  [[Pipe Support|Pipe-Support]]
      -  [[Camera Support|Camera-Support]]
      -  [[Tips|Tips]]
+     -  [[GPL Licensed Filters|GPL-Licensed-Filters]]
      -  [[Android|Android]]
         - [[ProGuard|ProGuard-Configuration]]
         - [[C++ Dependency|Android-cpp-dependency]]
