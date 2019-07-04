@@ -9,7 +9,7 @@ Usage: ``./tvos.sh [OPTION]...``
 ```
 Options:
   -h, --help			display this help and exit
-  -V, --version			display version information and exit
+  -v, --version			display version information and exit
   -d, --debug			build with debug information
   -s, --speed			optimize for speed instead of size
   -l, --lts			build lts packages to support sdk 9.2+ devices
