@@ -4,11 +4,11 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 
 <br/>
 
-**1.** Download an `iOS framework` package or a `tvOS framework` package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page. 
+**1.** Download an iOS framework package or a tvOS framework package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page. 
 
-`iOS framework` releases are files ending with `ios-framework` postfix, e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`
+  - iOS framework releases are files ending with `ios-framework` postfix, e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`
 
-`tvOS framework` releases are files ending with `tvos-framework` postfix, e.g., `mobile-ffmpeg-video-4.2.2-tvos-framework.zip`
+  - tvOS framework releases are files ending with `tvos-framework` postfix, e.g., `mobile-ffmpeg-video-4.2.2-tvos-framework.zip`
 
 <br/>
 
@@ -30,6 +30,6 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 
 <sup>2</sup> - Required by `full` and `full-gpl` packages
 
-<sup>3</sup> - Required by `v3.0` or later, except `tvOS` LTS releases
+<sup>3</sup> - Required by `v3.0` or later, except tvOS LTS releases
 
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios-frameworks/4.png" width="500">
