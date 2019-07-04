@@ -3,10 +3,10 @@ By default MobileFFmpeg is licensed under the LGPL v3.0 with the following excep
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
-- In `dev-v2.x` branch, source code under src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
-- In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
-- In `development` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1720-gc9c1711f49`.
+- On `development` and `master` branches, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1824-g231d0c819f`.
+- On `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
+- On `dev-v2.x` branch, source code under src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
+- On `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
 
 ### chromaprint
 
@@ -131,7 +131,7 @@ gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not m
 
 ### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.5.19 release.
+gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.8 release.
 
 ### kvazaar
 
@@ -218,7 +218,7 @@ libass is licensed under the ISC License.
 
 ### libiconv
 
-libiconv is licensed under the LGPL v2.0. Source code, under src/libiconv folder, is not modified and includes all files from v1.15 release.
+libiconv is licensed under the LGPL v2.0. Source code, under src/libiconv folder, is not modified and includes all files from v1.16 release.
 
 ### libilbc
 
@@ -361,7 +361,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### libpng
 
 libpng is licensed under the Libpng License version 2 with the following copyright notice.
- * Copyright (c) 1995-2018 The PNG Reference Library Authors.
+ * Copyright (c) 1995-2019 The PNG Reference Library Authors.
  * Copyright (c) 2018 Cosmin Truta.
  * Copyright (c) 2000-2002, 2004, 2006-2018 Glenn Randers-Pehrson.
  * Copyright (c) 1996-1997 Andreas Dilger.
@@ -569,7 +569,7 @@ THE SOFTWARE.
 
 ## nettle
 
-nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from v3.4.1 release.
+nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from v3.5.1 release.
 
 ### opencore-amr
 
