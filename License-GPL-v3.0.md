@@ -3,11 +3,41 @@ If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- In `dev-v1.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
-- In `dev-v2.x` branch, source code under src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
-- In `dev-v3.x` branch, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
-- In `development` and `master` branches, source code under src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1824-g231d0c819f`.
+- On `development` and `master` branches, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1824-g231d0c819f`.
+- On `dev-v3.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
+- On `dev-v2.x` branch, source code under the src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
+- On `dev-v1.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
 
+### android
+
+Starting from `v4.2.2.LTS`, LTS releases use source code of `posix_memalign`, `log2` and `log2f` functions from android. Source code of these functions is provided with the following notice.
+
+Copyright (C) 2008 The Android Open Source Project
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+ * Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+ * Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in
+   the documentation and/or other materials provided with the
+   distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS
+OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED
+AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+SUCH DAMAGE.
+ 
 ### chromaprint
 
 chromaprint is licensed under the MIT license, but includes some parts of the ffmpeg library, which is licensed under the LGPL 2.1 license.
@@ -441,10 +471,10 @@ libvid.stab is licensed under the GPL v2.1 or later. Source code is not included
 ### libvorbis
 
 libvorbis is licensed under the 3-clause BSD License with the following copyright notice. 
-- In `dev-v1.x` branch, source code under src/libvorbis folder is not modified but configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin. Other than that, all files are from v1.3.5 release.
-- In `dev-v2.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
-- In `dev-v3.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
-- In `development` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for Darwin.
+- On `development` and `master` branches, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
+- On `dev-v3.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
+- On `dev-v2.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
+- On `dev-v1.x` branch, source code includes v1.3.5 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
 
 Copyright (c) 2002-2015 Xiph.org Foundation
 
@@ -856,11 +886,10 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### x264
 
 x264 is licensed under the GPL v3.0. Source code is not included in the repository. 
-- In `dev-v1.x` branch, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). Then top level scripts build x264 library without making any modifications.
-- In `dev-v2.x` branch, source code of `x264 snapshot-20181107-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
-- In `dev-v3.x` branch, source code of `x264 snapshot-20181208-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
-- In `development` and `master` branches, source code of `x264 snapshot-20190701-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
-
+- On `development` and `master` branches, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20190701-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). Then top level scripts build x264 library without making any modifications.
+- On `dev-v3.x` branch, source code of `x264 snapshot-20181208-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
+- On `dev-v2.x` branch, source code of `x264 snapshot-20181107-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
+- On `dev-v1.x` branch, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). 
 
 ### x265
 
