@@ -2,6 +2,4 @@ Published binaries are available at [Github](https://github.com/tanersener/mobil
 
 Unpublished development builds can be found under the [development-snapshot](https://www.dropbox.com/sh/frzg32yjzyucmob/AADX81RhiVfk9o7Vo2J8jlH2a) directory.
 
-Refer to [Using iOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/wiki/Using-iOS-Universal-Binaries) guide to import iOS / tvOS universal binaries released at [Github](https://github.com/tanersener/mobile-ffmpeg/releases).
-
-There are eight different binary packages created and named according to external libraries included. Please refer to [Packages](https://github.com/tanersener/mobile-ffmpeg/wiki/Packages) page for the details.
+There are eight different `mobile-ffmpeg` packages. Below you can see which system libraries and external libraries are enabled in each of them. Please remember that some parts of `FFmpeg` are licensed under the `GPL` and only `GPL` licensed `mobile-ffmpeg` packages include them.
