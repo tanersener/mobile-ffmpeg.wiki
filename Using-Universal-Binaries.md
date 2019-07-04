@@ -1,10 +1,12 @@
-By default `iOS` and `tvOS` releases are published and used as static frameworks. But top-level build scripts for these platforms (`ios.sh` and `tvos.sh`) generate universal binaries too and it is possible to use them if it is not possible to import frameworks.
-
-[v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal), [v3.0](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v3.0), [v4.2.LTS](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.LTS), [v4.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2) and [v4.2.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.2.1) releases include universal iOS binaries for all `MobileFFmpeg` packages. You can import them to your project using instructions below. 
+Starting from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal) release, `MobileFFmpeg` releases publish iOS / tvOS universal binaries of all packages. You can import them into your project using instructions below. 
 
 <br/>
 
-**1.** Choose one of the packages, download `mobile-ffmpeg-<package-name>-universal.zip` file from the releases page and extract it. 
+**1.** Download an iOS universal binary package or a tvOS universal binary package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page and extract it.
+
+  - iOS universal binary packages are files ending with `ios-static-universal` postfix, e.g., `mobile-ffmpeg-min-4.2.2-ios-static-universal.zip`
+
+  - tvOS universal binary packages are files ending with `tvos-static-universal` postfix, e.g., `mobile-ffmpeg-video-4.2.2-tvos-framework.zip`
 
 <br/>
   
@@ -43,12 +45,14 @@ By default `iOS` and `tvOS` releases are published and used as static frameworks
 <p>
 <br/>
 
-**8.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>1</sup>, `VideoToolbox`<sup>2</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+**8.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
-<sup>1</sup> - Required by `full` and `full-gpl` packages
+<sup>1</sup> - Required by `full` and `full-gpl` packages on iOS
 
-<sup>2</sup> - Required by `v3.0` or later
+<sup>2</sup> - Required by `full` and `full-gpl` packages
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios-frameworks/4.png" width="520">
+<sup>3</sup> - Required by `v3.0` or later, except tvOS LTS releases
+
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios-frameworks/4.png" width="500">
 <p>
 <br/>
