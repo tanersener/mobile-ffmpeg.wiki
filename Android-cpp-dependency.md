@@ -2,5 +2,5 @@ As explained in [official Android c++ support guide](https://developer.android.c
 
 `MobileFFmpeg` includes four external libraries which depend on `libc++`. These libraries are `openh264`, `snappy`, `tesseract` and `x265`. When either of these four is enabled during compilation, `libc++_shared.so` library is added into `mobile-ffmpeg.aar` archive created.
 
-Additionally, `MobileFFmpeg` release packages that include these libraries (`video`, `full` and all `gpl` licensed packages) contain `libc++_shared.so` library inside.
+Additionally, `MobileFFmpeg` release packages that include these libraries (`video`, `full` and all `gpl` licensed packages) contain `libc++_shared.so` library as well.
 
