@@ -55,7 +55,7 @@ Project root includes seven directories, three top level build scripts (`android
 
 - `tvos` directory contains `tvOS` test applications in `test-app` folder
 
-- A temporary folder named `.tmp` is created at the beginning of compilation to download `gas-preprocessor.pl` and sources of GPL libraries.
+- A temporary folder named `.tmp` is created at the beginning of compilation to download `gas-preprocessor.pl` and the source code of GPL licensed libraries.
 
 - After the compilation, all compiled objects (libraries, universal binaries, frameworks, android archives, etc.) are generated under `prebuilt` directory.
 
