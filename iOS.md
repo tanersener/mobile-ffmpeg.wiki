@@ -1,7 +1,6 @@
-1. Add MobileFFmpeg pod to your `Podfile`
-
+1. Add MobileFFmpeg dependency to your `Podfile` in `mobile-ffmpeg-<package name>` format
     ```
-    pod 'mobile-ffmpeg-full', '~> 4.2.1'
+    pod 'mobile-ffmpeg-min', '~> 4.2.2'
     ```
 
 2. Execute commands.
@@ -35,7 +34,7 @@
     MediaInformation *mediaInformation = [MobileFFmpeg getMediaInformation:@"<file path or uri>"];
     ```
 
-6. Record video and audio using IOS camera.
+6. Record video and audio using iOS camera.
 
     ```
     [MobileFFmpeg execute: @"-f avfoundation -r 30 -video_size 1280x720 -pixel_format bgr0 -i 0:0 -vcodec h264_videotoolbox -vsync 2 -f h264 -t 00:00:05 %@", recordFilePath];
