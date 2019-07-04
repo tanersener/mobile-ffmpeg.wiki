@@ -2,13 +2,13 @@ Starting from `v4.2`, `MobileFFmpeg` binaries are published in two different var
 
 - Main releases include complete functionality of the library and support the latest SDK/API features.
 
-- LTS releases are customized to support a wide range of devices. They are built using older API/SDK versions, so some features are not available for them.
+- LTS releases are customized to support a wider range of devices. They are built using older API/SDK versions, so some features are not available on them.
 
 This table shows the differences between two variants.
 
 |        | Main Release | LTS Release |
 | :----: | :----: | :----: |
-| Android API Level | 24 | 21 | 
+| Android API Level | 24 | 16 | 
 | Android Camera Access | Yes | - |
 | Android Architectures | arm-v7a-neon<br/>arm64-v8a<br/>x86<br/>x86-64</br> | arm-v7a<br/>arm-v7a-neon<br/>arm64-v8a<br/>x86<br/>x86-64</br> |
 | Xcode Support | 10.1 | 7.3.1 |
