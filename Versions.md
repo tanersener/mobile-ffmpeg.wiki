@@ -21,7 +21,7 @@ Remember that there are different binary packages available for each release and
 | [giflib](https://sourceforge.net/projects/giflib) | v5.1.4 | v5.1.4 | v5.1.4 | v5.1.4 |
 | [gmp](https://gmplib.org) | v6.1.2 | v6.1.2 | v6.1.2 | v6.1.2 |
 | [gnutls](https://www.gnutls.org) | v3.5.19 | v3.5.19 | **v3.6.8** | v3.6.8 |
-| [kvazaar](https://github.com/ultravideo/kvazaar) | v1.2.0 | v1.2.0 | v1.2.0 | v1.2.0 |
+| [kvazaar](https://github.com/ultravideo/kvazaar) | v1.2.0 | v1.2.0 | v1.2.0 | **v1.3.0** |
 | [lame](http://lame.sourceforge.net) | v3.100 | v3.100 | v3.100 | v3.100 |
 | [leptonica](http://www.leptonica.com) | **v1.77.0** | **v1.78.0** | v1.78.0 | v1.78.0 |
 | [libaom](https://aomedia.googlesource.com/aom) | **v1.0.0-1053** | **v1.0.0-1544** | **v1.0.0-2018** | v1.0.0-2018 |
@@ -41,7 +41,7 @@ Remember that there are different binary packages available for each release and
 | [libxml2](http://xmlsoft.org) | v2.9.8 | **v2.9.9** | v2.9.9 | v2.9.9 |
 | [nettle](https://www.gnu.org/software/nettle) | v3.4.1 | v3.4.1 | **v3.5.1** | v3.5.1 |
 | [opencore-amr](https://sourceforge.net/projects/opencore-amr) | v0.1.5 | v0.1.5 | v0.1.5 | v0.1.5 |
-| [openh264](https://github.com/cisco/openh264) | - | - | **v1.8.0** | v1.8.0 |
+| [openh264](https://github.com/cisco/openh264) | - | - | **v1.8.0** | **v2.0.0** |
 | [opus](http://opus-codec.org) | v1.3 | v1.3 | **v1.3.1** | v1.3.1 |
 | [sdl](https://www.libsdl.org) | **v2.0.9** | **v2.0.8** | v2.0.8 | v2.0.8 |
 | [shine](https://github.com/toots/shine) | v3.1.1 | v3.1.1 | v3.1.1 | v3.1.1 |
@@ -53,5 +53,5 @@ Remember that there are different binary packages available for each release and
 | [twolame](http://www.twolame.org) | v0.3.13 | v0.3.13 | v0.3.13 | v0.3.13 |
 | [wavpack](http://www.wavpack.com) | v5.1.0 | v5.1.0 | v5.1.0 | v5.1.0 |
 | [x264](https://www.videolan.org/developers/x264.html) | **v20181224-2245-stable** | **v20190328-2245-stable** | **v20190701-2245-stable** | v20190701-2245-stable |
-| [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | v3.0 |
+| [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | **v3.1.1** |
 | [xvidcore](https://labs.xvid.com/source/) | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 |
