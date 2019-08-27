@@ -43,3 +43,16 @@
 `ffmpeg` requires a valid `fontconfig` configuration to render subtitles. Unfortunately, Android does not include a default `fontconfig` configuration. So if you do not register a font or specify a `fontconfig` configuration under Android, then the burning process will not produce any errors but subtitles won't be burned in your file. 
 
 You can overcome this situation by registering a font using `Config.setFontDirectory` method or specifying your own `fontconfig` configuration using `Config.setFontconfigConfigurationPath` method.
+
+#### 4. drawtext filter on Android
+
+`ffmpeg` requires a valid `fontconfig` configuration to render text while using `drawtext` filter. As described in [#3](https://github.com/tanersener/mobile-ffmpeg/wiki/Tips#3-burning-subtitles-on-android), Android does not include a default `fontconfig` configuration. So, if you do not register a font or specify a `fontconfig` configuration under Android, then `drawtext` filter will fail with the following error.
+
+```
+Cannot find a valid font for the family Sans
+Error initializing filter 'drawtext'
+Error reinitializing filters!
+Failed to inject frame into filter network: No such file or directory
+```
+
+You can overcome this situation by registering a font using `Config.setFontDirectory` method or specifying your own `fontconfig` configuration using `Config.setFontconfigConfigurationPath` method.
