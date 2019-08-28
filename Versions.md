@@ -12,7 +12,7 @@ Remember that there are different binary packages available for each release and
 
 |        | v4.2 | v4.2.1 | v4.2.2 | development |
 | :----: | :----: | :----: | :----: | :----: |
-| [FFmpeg](https://www.ffmpeg.org) | **v4.2-dev-480** | **v4.2-dev-1156** | **v4.2-dev-1824** | v4.2-dev-1824 |
+| [FFmpeg](https://www.ffmpeg.org) | **v4.2-dev-480** | **v4.2-dev-1156** | **v4.2-dev-1824** | **v4.3-dev-300** |
 | [chromaprint](https://acoustid.org/chromaprint) | v1.4.3 | v1.4.3 | v1.4.3 | v1.4.3 |
 | [expat](https://libexpat.github.io) | v2.2.6 | v2.2.6 | **v2.2.7** | v2.2.7 |
 | [fontconfig](https://www.fontconfig.org) | v2.13.1 | v2.13.1 | **v2.13.91** | v2.13.91 |
