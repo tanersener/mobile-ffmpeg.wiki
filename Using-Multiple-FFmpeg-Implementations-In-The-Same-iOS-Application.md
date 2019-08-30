@@ -1,4 +1,4 @@
-`FFmpeg` inside `MobileFFmpeg` is packaged as a separate set of frameworks/libraries. This layout allows you to use `FFmpeg` alone without `MobileFFmpeg`.
+On `iOS / tvOS`, `FFmpeg` inside `MobileFFmpeg` is packaged as a separate set of frameworks/libraries. This layout allows you to use `FFmpeg` alone without `MobileFFmpeg`.
 
 Below you can see the contents of `mobile-ffmpeg-min` package published in Cocoapods. As you can see, there are 8 different frameworks inside the package. `mobileffmpeg.framework` belongs to `MobileFFmpeg` and the other 7 frameworks belong to `FFmpeg`. 
 
