@@ -8,8 +8,6 @@ In `build/android-ffmpeg.sh`
 
 **3.** Change `--enable-shared` line to `--disable-shared`
 
-In `build/android-common.sh`
-
-**4.** Replace all occurrences of `libc++_shared` with `libc++_static`
-
 After applying these changes, `android.sh` will create `ffmpeg` and `ffprobe` binaries under the `prebuilt/android-<arch>/ffmpeg/bin` path.
+
+Please note that `snappy`, `tesseract` and `x265` libraries need to be linked with a c++ library and scripts are configured to use `libc++_shared.so`. So if you enable them, you need to copy `libc++_shared.so` as well.
