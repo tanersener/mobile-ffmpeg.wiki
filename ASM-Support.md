@@ -11,7 +11,6 @@ Below you can see the libraries and architectures that do not support asm. Other
 
 ### iOS / tvOS
 - `gmp`: Enabling assembly on `armv7`, `armv7s`, `arm64` and `arm64e` architectures causes `configure` to fail with `configure: error: cannot determine how to define a 32-bit word`.
-- `gnutls`: Library can not be built on `arm64` and `arm64e` architectures with asm enabled (compiling assembly files fail).
 - `libjpeg-turbo`: Build fails on `i386` architecture with `error: symbol '.no_avx2' undefined` error.
 - `xvidcore`: Build fails for `i386` architecture when asm is enabled. `ffmpeg` crashes when asm is enabled on `x86-64` architecture.
 - `x265`: Assembly compilation fails for `arm64` and `arm64e` architectures.
