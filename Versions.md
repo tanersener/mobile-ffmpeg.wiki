@@ -14,13 +14,13 @@ Remember that there are different binary packages available for each release and
 | :----: | :----: | :----: | :----: | :----: |
 | [FFmpeg](https://www.ffmpeg.org) | **v4.2-dev-480** | **v4.2-dev-1156** | **v4.2-dev-1824** | **v4.3-dev-300** |
 | [chromaprint](https://acoustid.org/chromaprint) | v1.4.3 | v1.4.3 | v1.4.3 | v1.4.3 |
-| [expat](https://libexpat.github.io) | v2.2.6 | v2.2.6 | **v2.2.7** | **v2.2.8** |
-| [fontconfig](https://www.fontconfig.org) | v2.13.1 | v2.13.1 | **v2.13.91** | v2.13.91 |
+| [expat](https://libexpat.github.io) | v2.2.6 | v2.2.6 | **v2.2.7** | **v2.2.9** |
+| [fontconfig](https://www.fontconfig.org) | v2.13.1 | v2.13.1 | **v2.13.91** | **v2.13.92** |
 | [freetype](https://www.freetype.org) | v2.9.1 | **v2.10.0** | **v2.10.1** | v2.10.1 |
-| [fribidi](https://github.com/fribidi/fribidi) | v1.0.5 | v1.0.5 | v1.0.5 | v1.0.5 |
+| [fribidi](https://github.com/fribidi/fribidi) | v1.0.5 | v1.0.5 | v1.0.5 | **v1.0.7** |
 | [giflib](https://sourceforge.net/projects/giflib) | v5.1.4 | v5.1.4 | v5.1.4 | v5.1.4 |
 | [gmp](https://gmplib.org) | v6.1.2 | v6.1.2 | v6.1.2 | v6.1.2 |
-| [gnutls](https://www.gnutls.org) | v3.5.19 | v3.5.19 | **v3.6.8** | **v3.6.9** |
+| [gnutls](https://www.gnutls.org) | v3.5.19 | v3.5.19 | **v3.6.8** | **v3.6.10** |
 | [kvazaar](https://github.com/ultravideo/kvazaar) | v1.2.0 | v1.2.0 | v1.2.0 | **v1.3.0** |
 | [lame](http://lame.sourceforge.net) | v3.100 | v3.100 | v3.100 | v3.100 |
 | [leptonica](http://www.leptonica.com) | **v1.77.0** | **v1.78.0** | v1.78.0 | v1.78.0 |
@@ -37,7 +37,7 @@ Remember that there are different binary packages available for each release and
 | [libvid.stab](http://public.hronopik.de/vid.stab) | v1.1.0 | v1.1.0 | v1.1.0 | v1.1.0 |
 | [libvorbis](https://xiph.org/vorbis) | v1.3.6 | v1.3.6 | v1.3.6 | v1.3.6 |
 | [libvpx](https://www.webmproject.org/code) | v1.7.0 | **v1.8.0** | v1.8.0 | **v1.8.1** |
-| [libwebp](https://github.com/webmproject/libwebp) | v1.0.1 | **v1.0.2** | v1.0.2 | v1.0.2 |
+| [libwebp](https://github.com/webmproject/libwebp) | v1.0.1 | **v1.0.2** | v1.0.2 | **v1.0.3** |
 | [libxml2](http://xmlsoft.org) | v2.9.8 | **v2.9.9** | v2.9.9 | v2.9.9 |
 | [nettle](https://www.gnu.org/software/nettle) | v3.4.1 | v3.4.1 | **v3.5.1** | v3.5.1 |
 | [opencore-amr](https://sourceforge.net/projects/opencore-amr) | v0.1.5 | v0.1.5 | v0.1.5 | v0.1.5 |
@@ -50,8 +50,8 @@ Remember that there are different binary packages available for each release and
 | [speex](https://www.speex.org) | v1.2.0 | v1.2.0 | v1.2.0 | v1.2.0 |
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | v3.05.02 | v3.05.02 | v3.05.02 | v3.05.02 |
 | [tiff](http://www.libtiff.org) | v4.0.10 | v4.0.10 | v4.0.10 | v4.0.10 |
-| [twolame](http://www.twolame.org) | v0.3.13 | v0.3.13 | v0.3.13 | v0.3.13 |
+| [twolame](http://www.twolame.org) | v0.3.13 | v0.3.13 | v0.3.13 | **v0.4** |
 | [wavpack](http://www.wavpack.com) | v5.1.0 | v5.1.0 | v5.1.0 | v5.1.0 |
 | [x264](https://www.videolan.org/developers/x264.html) | **v20181224-2245-stable** | **v20190328-2245-stable** | **v20190701-2245-stable** | v20190701-2245-stable |
-| [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | **v3.1.2** |
+| [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | **v3.2** |
 | [xvidcore](https://labs.xvid.com/source/) | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 |
