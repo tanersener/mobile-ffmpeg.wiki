@@ -12,7 +12,7 @@ Remember that there are different binary packages available for each release and
 
 |        | v4.2 | v4.2.1 | v4.2.2 | development |
 | :----: | :----: | :----: | :----: | :----: |
-| [FFmpeg](https://www.ffmpeg.org) | **v4.2-dev-480** | **v4.2-dev-1156** | **v4.2-dev-1824** | **v4.3-dev-300** |
+| [FFmpeg](https://www.ffmpeg.org) | **v4.2-dev-480** | **v4.2-dev-1156** | **v4.2-dev-1824** | **v4.3-dev-1181** |
 | [chromaprint](https://acoustid.org/chromaprint) | v1.4.3 | v1.4.3 | v1.4.3 | v1.4.3 |
 | [expat](https://libexpat.github.io) | v2.2.6 | v2.2.6 | **v2.2.7** | **v2.2.9** |
 | [fontconfig](https://www.fontconfig.org) | v2.13.1 | v2.13.1 | **v2.13.91** | **v2.13.92** |
@@ -24,7 +24,7 @@ Remember that there are different binary packages available for each release and
 | [kvazaar](https://github.com/ultravideo/kvazaar) | v1.2.0 | v1.2.0 | v1.2.0 | **v1.3.0** |
 | [lame](http://lame.sourceforge.net) | v3.100 | v3.100 | v3.100 | v3.100 |
 | [leptonica](http://www.leptonica.com) | **v1.77.0** | **v1.78.0** | v1.78.0 | v1.78.0 |
-| [libaom](https://aomedia.googlesource.com/aom) | **v1.0.0-1053** | **v1.0.0-1544** | **v1.0.0-2018** | v1.0.0-2018 |
+| [libaom](https://aomedia.googlesource.com/aom) | **v1.0.0-1053** | **v1.0.0-1544** | **v1.0.0-2018** | **v1.0.0-2567** |
 | [libass](https://github.com/libass/libass) | v0.14.0 | v0.14.0 | v0.14.0 | v0.14.0 |
 | [libiconv](https://www.gnu.org/software/libiconv) | v1.15 | v1.15 | **v1.16** | v1.16 |
 | [libilbc](https://github.com/TimothyGu/libilbc) | v2.0.2 | v2.0.2 | v2.0.2 | v2.0.2 |
@@ -52,6 +52,6 @@ Remember that there are different binary packages available for each release and
 | [tiff](http://www.libtiff.org) | v4.0.10 | v4.0.10 | v4.0.10 | v4.0.10 |
 | [twolame](http://www.twolame.org) | v0.3.13 | v0.3.13 | v0.3.13 | **v0.4** |
 | [wavpack](http://www.wavpack.com) | v5.1.0 | v5.1.0 | v5.1.0 | v5.1.0 |
-| [x264](https://www.videolan.org/developers/x264.html) | **v20181224-2245-stable** | **v20190328-2245-stable** | **v20190701-2245-stable** | v20190701-2245-stable |
+| [x264](https://www.videolan.org/developers/x264.html) | **v20181224-2245-stable** | **v20190328-2245-stable** | **v20190701-2245-stable** | **v20191024-2245-stable** |
 | [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | **v3.2** |
 | [xvidcore](https://labs.xvid.com/source/) | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 |
