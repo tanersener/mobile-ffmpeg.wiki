@@ -24,7 +24,7 @@ Remember that there are different binary packages available for each release and
 | [kvazaar](https://github.com/ultravideo/kvazaar) | v1.2.0 | v1.2.0 | v1.2.0 | **v1.3.0** |
 | [lame](http://lame.sourceforge.net) | v3.100 | v3.100 | v3.100 | v3.100 |
 | [leptonica](http://www.leptonica.com) | **v1.77.0** | **v1.78.0** | v1.78.0 | v1.78.0 |
-| [libaom](https://aomedia.googlesource.com/aom) | **v1.0.0-1053** | **v1.0.0-1544** | **v1.0.0-2018** | **v1.0.0-2567** |
+| [libaom](https://aomedia.googlesource.com/aom) | **v1.0.0-dev-1053** | **v1.0.0-dev-1544** | **v1.0.0-dev-2018** | **v1.0.0-dev-2567** |
 | [libass](https://github.com/libass/libass) | v0.14.0 | v0.14.0 | v0.14.0 | v0.14.0 |
 | [libiconv](https://www.gnu.org/software/libiconv) | v1.15 | v1.15 | **v1.16** | v1.16 |
 | [libilbc](https://github.com/TimothyGu/libilbc) | v2.0.2 | v2.0.2 | v2.0.2 | v2.0.2 |
