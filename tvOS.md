@@ -1,6 +1,6 @@
 1. Add MobileFFmpeg dependency to your `Podfile` in `mobile-ffmpeg-tv-<package name>` format
     ```
-    pod 'mobile-ffmpeg-tv-full', '~> 4.2.2'
+    pod 'mobile-ffmpeg-tv-full', '~> 4.3'
     ```
 
 2. Execute commands.
