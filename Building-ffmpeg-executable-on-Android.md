@@ -10,4 +10,4 @@ In `build/android-ffmpeg.sh`
 
 After applying these changes, `android.sh` will create `ffmpeg` and `ffprobe` binaries under the `prebuilt/android-<arch>/ffmpeg/bin` path.
 
-Please note that `snappy`, `tesseract` and `x265` libraries need to be linked with a c++ library and scripts are configured to use `libc++_shared.so`. So if you enable them, you need to copy `libc++_shared.so` as well.
+Please note that `openh264`, `snappy`, `tesseract` and `x265` libraries need to be linked with a c++ library and scripts are configured to use `libc++_shared.so`. So if you enable them, you need to copy `libc++_shared.so` as well.
