@@ -1,5 +1,22 @@
 All notable changes to this project will be documented in this file.
 
+## [v4.3](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3) - 27-10-2019
+- Includes `FFmpeg v4.3-dev-1181`
+- Supports single and double quotes in default `execute` method
+- Updates `getLastCommandOutput` implementation
+- Removes Android app theme from release packages
+- Fixes 
+[#187](https://github.com/tanersener/mobile-ffmpeg/issues/187), 
+[#190](https://github.com/tanersener/mobile-ffmpeg/issues/190), 
+[#206](https://github.com/tanersener/mobile-ffmpeg/issues/206), 
+[#211](https://github.com/tanersener/mobile-ffmpeg/issues/211), 
+[#255](https://github.com/tanersener/mobile-ffmpeg/issues/255) and 
+[#259](https://github.com/tanersener/mobile-ffmpeg/issues/259)
+- New versions of `fontconfig`, `fribidi`, `gnutls`, `kvazaar`, `libaom`, `libjpeg-turbo`, `libvpx`, `libwebp`, `twolame`, `x264` and `x265`
+- Supports Xcode v10.1/SDK 12.1 or later on IOS
+- Supports Android 7.0 (API level 24) or later on Android
+- Includes Static Universal Binaries for IOS
+
 ## [v4.2.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.2.2) - 03-07-2019
 - Includes `FFmpeg v4.2-dev-1824`
 - Adds `tvOS` support
