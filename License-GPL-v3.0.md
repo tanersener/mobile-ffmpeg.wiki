@@ -3,7 +3,7 @@ If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- On `development` and `master` branches, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.2-dev-1824-g231d0c819f`.
+- On `development` and `master` branches, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.3-dev-1181-g6f2a3958cf`.
 - On `dev-v3.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
 - On `dev-v2.x` branch, source code under the src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - On `dev-v1.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
@@ -130,7 +130,7 @@ freetype is licensed under BSD like FreeType License.
 
 ### fribidi
 
-fribidi is licensed under the LGPL v2.1. Source code under src/fribidi folder is not modified and includes all files from v1.0.5 release.
+fribidi is licensed under the LGPL v2.1. Source code under src/fribidi folder is not modified and includes all files from v1.0.7 release.
 
 ### giflib
 
@@ -161,11 +161,11 @@ gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not m
 
 ### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.8 release.
+gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.10 release.
 
 ### kvazaar
 
-kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to `rt library`. Other than that, all files are from v1.2.0 release.
+kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to `rt library`. Other than that, all files are from v1.3.0 release.
 
 Copyright to the code is held by the following parties:
 2012-2015              Tampere University of Technology
@@ -851,7 +851,7 @@ OF THIS SOFTWARE.
 
 ### twolame
 
-twolame is licensed under the LGPL v2.1. Source code, under src/twolame folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.3.13 release.
+twolame is licensed under the LGPL v2.1. Source code, under src/twolame folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.4 release.
 
 ### wavpack
 
@@ -886,7 +886,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### x264
 
 x264 is licensed under the GPL v3.0. Source code is not included in the repository. 
-- On `development` and `master` branches, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20190701-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). Then top level scripts build x264 library without making any modifications.
+- On `development` and `master` branches, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20191024-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). Then top level scripts build x264 library without making any modifications.
 - On `dev-v3.x` branch, source code of `x264 snapshot-20181208-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
 - On `dev-v2.x` branch, source code of `x264 snapshot-20181107-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
 - On `dev-v1.x` branch, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). 
