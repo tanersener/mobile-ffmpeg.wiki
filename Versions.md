@@ -38,7 +38,7 @@ Remember that there are different binary packages available for each release and
 | [libvorbis](https://xiph.org/vorbis) | v1.3.6 | v1.3.6 | v1.3.6 | v1.3.6 | v1.3.6 |
 | [libvpx](https://www.webmproject.org/code) | v1.7.0 | **v1.8.0** | v1.8.0 | **v1.8.1** | v1.8.1 |
 | [libwebp](https://github.com/webmproject/libwebp) | v1.0.1 | **v1.0.2** | v1.0.2 | **v1.0.3** | v1.0.3 |
-| [libxml2](http://xmlsoft.org) | v2.9.8 | **v2.9.9** | v2.9.9 | v2.9.9 | v2.9.9 |
+| [libxml2](http://xmlsoft.org) | v2.9.8 | **v2.9.9** | v2.9.9 | v2.9.9 | **v2.9.10** |
 | [nettle](https://www.gnu.org/software/nettle) | v3.4.1 | v3.4.1 | **v3.5.1** | v3.5.1 | v3.5.1 |
 | [opencore-amr](https://sourceforge.net/projects/opencore-amr) | v0.1.5 | v0.1.5 | v0.1.5 | v0.1.5 | v0.1.5 |
 | [openh264](https://github.com/cisco/openh264) | - | - | **v1.8.0** | **v2.0.0** | v2.0.0 |
@@ -53,5 +53,5 @@ Remember that there are different binary packages available for each release and
 | [twolame](http://www.twolame.org) | v0.3.13 | v0.3.13 | v0.3.13 | **v0.4** | v0.4 |
 | [wavpack](http://www.wavpack.com) | v5.1.0 | v5.1.0 | v5.1.0 | v5.1.0 | v5.1.0 |
 | [x264](https://www.videolan.org/developers/x264.html) | **v20181224-2245-stable** | **v20190328-2245-stable** | **v20190701-2245-stable** | **v20191024-2245-stable** | v20191024-2245-stable |
-| [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | **v3.2** | v3.2 |
+| [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | **v3.2** | **v3.2.1** |
 | [xvidcore](https://labs.xvid.com/source/) | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 |
