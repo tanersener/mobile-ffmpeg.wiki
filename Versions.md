@@ -12,15 +12,15 @@ Remember that there are different binary packages available for each release and
 
 |        | v4.2 | v4.2.1 | v4.2.2 | v4.3 | development |
 | :----: | :----: | :----: | :----: | :----: | :----: |
-| [FFmpeg](https://www.ffmpeg.org) | **v4.2-dev-480** | **v4.2-dev-1156** | **v4.2-dev-1824** | **v4.3-dev-1181** | v4.3-dev-1181 |
+| [FFmpeg](https://www.ffmpeg.org) | **v4.2-dev-480** | **v4.2-dev-1156** | **v4.2-dev-1824** | **v4.3-dev-1181** | **v4.3-dev-1687** |
 | [chromaprint](https://acoustid.org/chromaprint) | v1.4.3 | v1.4.3 | v1.4.3 | v1.4.3 | v1.4.3 |
 | [expat](https://libexpat.github.io) | v2.2.6 | v2.2.6 | **v2.2.7** | **v2.2.9** | v2.2.9 |
 | [fontconfig](https://www.fontconfig.org) | v2.13.1 | v2.13.1 | **v2.13.91** | **v2.13.92** | v2.13.92 |
 | [freetype](https://www.freetype.org) | v2.9.1 | **v2.10.0** | **v2.10.1** | v2.10.1 | v2.10.1 |
-| [fribidi](https://github.com/fribidi/fribidi) | v1.0.5 | v1.0.5 | v1.0.5 | **v1.0.7** | v1.0.7 |
+| [fribidi](https://github.com/fribidi/fribidi) | v1.0.5 | v1.0.5 | v1.0.5 | **v1.0.7** | **v1.0.8** |
 | [giflib](https://sourceforge.net/projects/giflib) | v5.1.4 | v5.1.4 | v5.1.4 | v5.1.4 | v5.1.4 |
 | [gmp](https://gmplib.org) | v6.1.2 | v6.1.2 | v6.1.2 | v6.1.2 | v6.1.2 |
-| [gnutls](https://www.gnutls.org) | v3.5.19 | v3.5.19 | **v3.6.8** | **v3.6.10** | v3.6.10 |
+| [gnutls](https://www.gnutls.org) | v3.5.19 | v3.5.19 | **v3.6.8** | **v3.6.10** | **v3.6.11.1** |
 | [kvazaar](https://github.com/ultravideo/kvazaar) | v1.2.0 | v1.2.0 | v1.2.0 | **v1.3.0** | v1.3.0 |
 | [lame](http://lame.sourceforge.net) | v3.100 | v3.100 | v3.100 | v3.100 | v3.100 |
 | [leptonica](http://www.leptonica.com) | **v1.77.0** | **v1.78.0** | v1.78.0 | v1.78.0 | v1.78.0 |
@@ -49,9 +49,9 @@ Remember that there are different binary packages available for each release and
 | [soxr](https://sourceforge.net/projects/soxr) | v0.1.3 | v0.1.3 | v0.1.3 | v0.1.3 | v0.1.3 |
 | [speex](https://www.speex.org) | v1.2.0 | v1.2.0 | v1.2.0 | v1.2.0 | v1.2.0 |
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | v3.05.02 | v3.05.02 | v3.05.02 | v3.05.02 | v3.05.02 |
-| [tiff](http://www.libtiff.org) | v4.0.10 | v4.0.10 | v4.0.10 | v4.0.10 | v4.0.10 |
+| [tiff](http://www.libtiff.org) | v4.0.10 | v4.0.10 | v4.0.10 | v4.0.10 | **v4.1.0** |
 | [twolame](http://www.twolame.org) | v0.3.13 | v0.3.13 | v0.3.13 | **v0.4** | v0.4 |
 | [wavpack](http://www.wavpack.com) | v5.1.0 | v5.1.0 | v5.1.0 | v5.1.0 | v5.1.0 |
 | [x264](https://www.videolan.org/developers/x264.html) | **v20181224-2245-stable** | **v20190328-2245-stable** | **v20190701-2245-stable** | **v20191024-2245-stable** | v20191024-2245-stable |
 | [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | v2.9 | **v3.0** | v3.0 | **v3.2** | **v3.2.1** |
-| [xvidcore](https://labs.xvid.com/source/) | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 |
+| [xvidcore](https://labs.xvid.com/source/) | v1.3.5 | v1.3.5 | v1.3.5 | v1.3.5 | **v1.3.6** |
