@@ -1,1 +1,1 @@
-Copyright (c) 2018-2019 MobileFFmpeg
+Copyright (c) 2018-2020 MobileFFmpeg
