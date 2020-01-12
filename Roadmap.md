@@ -31,12 +31,14 @@
 
   `completed 25.10.2018`
 
-- ~~Implement ffprobe~~
+- ~~Implement FFprobe~~
 
-  `won't be implemented. ffprobe and ffmpeg contexes overlap with each other 15.04.2019`
+  `completed 13.01.2020`
+
+- ~~Allow execution of multiple concurrent commands~~
+
+  `completed 13.01.2020`
 
 - Implement SDL based player with ffplay
 
 - Fix argument parsing leaks
-
-- Allow execution of multiple concurrent commands
