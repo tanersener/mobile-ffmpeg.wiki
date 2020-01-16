@@ -23,7 +23,6 @@ Below you can see the list of external libraries included and dependencies betwe
 - libass
     - depends freetype, fribidi, fontconfig, libiconv, libuuid, expat
 - libiconv
-  - Since `v4.3.1`, libiconv external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libiconv` system library
 - libilbc
 - libtheora
     - depends libogg, libvorbis
@@ -81,3 +80,6 @@ Since `v1.1`, `fontconfig` and `libass` depends on `expat` instead of `libxml2`.
 
 ### libjpeg-turbo
 Starting from `v2.x`, `libjpeg` is replaced with `libjpeg-turbo`, `libwebp` and `tiff` libraries both depends on it. `libjpeg-turbo` is a `libjpeg` fork which uses SIMD instructions to accelerate JPEG operations.
+
+### libiconv 
+Since `v4.3.1`, libiconv external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libiconv` system library
