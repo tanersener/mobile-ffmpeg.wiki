@@ -3,7 +3,7 @@ If MobileFFmpeg is built using `--enable-gpl` flag, it is subject to the GPL v3.
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- On `development` and `master` branches, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.3-dev-1181-g6f2a3958cf`.
+- On `development` and `master` branches, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.3-dev-1944-g94cdf82d53`.
 - On `dev-v3.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
 - On `dev-v2.x` branch, source code under the src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - On `dev-v1.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
@@ -130,7 +130,7 @@ freetype is licensed under BSD like FreeType License.
 
 ### fribidi
 
-fribidi is licensed under the LGPL v2.1. Source code under src/fribidi folder is not modified and includes all files from v1.0.7 release.
+fribidi is licensed under the LGPL v2.1. Source code under src/fribidi folder is not modified and includes all files from v1.0.8 release.
 
 ### giflib
 
@@ -161,7 +161,7 @@ gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not m
 
 ### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.10 release.
+gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.11.1 release.
 
 ### kvazaar
 
@@ -825,7 +825,7 @@ tesseract is licensed under the Apache License v2.0.
 
 ### tiff
 
-tiff is licensed under the following BSD like license. Source code, under src/tiff folder, is not modified and includes all files from v4.0.10 release.
+tiff is licensed under the following BSD like license. Source code, under src/tiff folder,  and includes all files from v4.1.0 release.
 
 Copyright (c) 1988-1997 Sam Leffler
 Copyright (c) 1991-1997 Silicon Graphics, Inc.
@@ -886,7 +886,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### x264
 
 x264 is licensed under the GPL v3.0. Source code is not included in the repository. 
-- On `development` and `master` branches, when library is enabled with `--enable-x264` flag, source code of `x264 snapshot-20191024-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). Then top level scripts build x264 library without making any modifications.
+- On `development` and `master` branches, when library is enabled with `--enable-x264` flag, source code of `x264` is downloaded from the latest tested commit at [x264 stable branch](https://code.videolan.org/videolan/x264/commit/1771b556ee45207f8711744ccbd5d42a3949b14c). Then top level scripts build x264 library without making any modifications.
 - On `dev-v3.x` branch, source code of `x264 snapshot-20181208-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
 - On `dev-v2.x` branch, source code of `x264 snapshot-20181107-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
 - On `dev-v1.x` branch, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). 
@@ -898,4 +898,4 @@ When library is enabled with `--enable-x265` flag, source code of `x265` is down
 
 ### xvid
 
-xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.5` is downloaded from [www.xvid.com](https://downloads.xvid.com/downloads/xvidcore-1.3.5.tar.gz). `configure` script distributed with `v1.3.5` release can not enable asm when `-fembed-bitcode` is provided for Darwin. To overcome this problem `-Wl,-read_only_relocs,suppress` and `-flat_namespace` flags are removed from `configure` script. Other than that `xvidcore` is built without making any modifications.
+xvid is licensed under the GPL v3.0. Source code is not included in the repository. When library is enabled with `--enable-xvidcore` flag source code of `xvidcore v1.3.7` is downloaded from [www.xvid.com](https://downloads.xvid.com/downloads/xvidcore-1.3.7.tar.gz). `configure` script distributed with `v1.3.7` release can not enable asm when `-fembed-bitcode` is provided for Darwin. To overcome this problem `-Wl,-read_only_relocs,suppress` and `-flat_namespace` flags are removed from `configure` script. Other than that `xvidcore` is built without making any modifications.
