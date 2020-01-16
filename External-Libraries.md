@@ -23,6 +23,7 @@ Below you can see the list of external libraries included and dependencies betwe
 - libass
     - depends freetype, fribidi, fontconfig, libiconv, libuuid, expat
 - libiconv
+  - Since `v4.3.1`, libiconv external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libiconv` system library
 - libilbc
 - libtheora
     - depends libogg, libvorbis
