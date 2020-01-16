@@ -1,4 +1,4 @@
-`master` includes the source code of the latest published release `v4.3`.
+`master` includes source code of the latest published release `v4.3.1`.
 
 `development` is the current development branch, includes the source code of `FFmpeg v4.3-x` based releases.
 
