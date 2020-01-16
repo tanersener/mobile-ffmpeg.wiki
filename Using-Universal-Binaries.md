@@ -45,7 +45,7 @@ Starting from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobi
 <p>
 <br/>
 
-**8.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+**8.** Add `libbz2`, `libc++`, `libiconv`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
 <sup>1</sup> - Required by `full` and `full-gpl` packages on iOS
 
@@ -53,6 +53,6 @@ Starting from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobi
 
 <sup>3</sup> - Required by `v3.0` or later, except tvOS LTS releases
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios-frameworks/4.png" width="500">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/development/docs/assets/ios-frameworks/4.png" width="500">
 <p>
 <br/>
