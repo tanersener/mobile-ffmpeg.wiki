@@ -24,7 +24,7 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 <p>
 <br/>
 
-**4.** Add `libbz2`, `libc++`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+**4.** Add `libbz2`, `libc++`, `libiconv`, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
 <sup>1</sup> - Required by `full` and `full-gpl` packages on iOS
 
@@ -32,4 +32,4 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 
 <sup>3</sup> - Required by `v3.0` or later, except tvOS LTS releases
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios-frameworks/4.png" width="500">
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/development/docs/assets/ios-frameworks/4.png" width="500">
