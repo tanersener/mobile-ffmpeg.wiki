@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 - Includes `FFmpeg v4.3-dev-1944`
 - Introduces `FFprobe` support
 - Adds concurrent execution support
+- Updates `getMediaInformation` implementation. New version uses `FFprobe` instead of `FFmpeg`
+- Improves `ffmpeg` log redirection. Logs previously printed to stderr are redirected using `AV_LOG_STDERR` log level
 - `iOS`/`tvOS` releases started to use `iconv` system library instead of `iconv` external library
 - Fixes
 [#182](https://github.com/tanersener/mobile-ffmpeg/issues/182), 
