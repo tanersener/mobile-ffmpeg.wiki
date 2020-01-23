@@ -1,8 +1,8 @@
-Current versions of build scripts do not create `ffmpeg` and `ffprobe` binaries but it is possible to generate them by applying the following changes. 
+Current versions of build scripts do not create `ffmpeg` and `ffprobe` binaries but it is possible to generate them by applying the following changes. Please note that `ffplay` can not be built.
 
 In `build/android-ffmpeg.sh`
 
-**1.** Delete `    --disable-programs` line
+**1.** Change `--disable-programs` line to `--disable-ffplay`
 
 **2.** Change `--disable-static` line to `--enable-static`
 
