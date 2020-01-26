@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## [v4.3.1](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.1) - 13-01-2020
+## [v4.3.1](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.1) - 25-01-2020
 - Includes `FFmpeg v4.3-dev-1944`
 - Introduces `FFprobe` support
 - Adds concurrent execution support
@@ -17,7 +17,7 @@ All notable changes to this project will be documented in this file.
 - Supports Android 7.0 (API level 24) or later on Android
 - Includes Static Universal Binaries for iOS
 
-## [v4.3.1.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.1.LTS) - 13-01-2020
+## [v4.3.1.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.1.LTS) - 25-01-2020
 Long Term Support packages for MobileFFmpeg `v4.3.1`. Supports the following device specifications.
 - Android
   - Android 4.1 (API level 16) or later
