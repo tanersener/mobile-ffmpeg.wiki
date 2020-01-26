@@ -3,7 +3,7 @@ By default MobileFFmpeg is licensed under the LGPL v3.0 with the following excep
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- On `development` and `master` branches, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.3-dev-1944-g94cdf82d53`.
+- On `development` and `master` branches, source code under the src/ffmpeg folder includes all files from `FFmpeg` master tree tagged with `n4.3-dev-1944-g94cdf82d53` except [ffmpeg commit bd831912712e32b8e78d409bfa7ea7e668ce4b42](https://git.ffmpeg.org/gitweb/ffmpeg.git/commit/bd831912712e32b8e78d409bfa7ea7e668ce4b42), which causes [#328](https://github.com/tanersener/mobile-ffmpeg/issues/328).
 - On `dev-v3.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
 - On `dev-v2.x` branch, source code under the src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - On `dev-v1.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
