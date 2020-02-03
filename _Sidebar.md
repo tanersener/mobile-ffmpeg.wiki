@@ -20,6 +20,7 @@
      -  [[Android|Android]]
         - [[ProGuard|ProGuard-Configuration]]
         - [[C++ Dependency|Android-cpp-dependency]]
+        - [[Storage Access Framework|Storage-Access-Framework]]
         - [[Test Application|Android Test Application]]
         - [[API Level|API-Level]]
         - [[NDK Compatibility|NDK-Compatibility]]
