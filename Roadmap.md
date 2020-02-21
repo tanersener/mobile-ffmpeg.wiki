@@ -39,6 +39,10 @@
 
   `completed 13.01.2020`
 
+- Support Mac Catalyst
+
+- Support iPadOs
+
 - Implement SDL based player with ffplay
 
 - Fix argument parsing leaks
