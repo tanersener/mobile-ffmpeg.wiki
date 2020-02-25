@@ -54,6 +54,7 @@
      -  [[iOS|Building-iOS]]
         -  [[Prerequisites|iOS-Prerequisites]]
         -  [[ios.sh|ios.sh]]
+        -  [[Mac Catalyst|Mac-Catalyst]]
      -  [[tvOS|Building-tvOS]]
         -  [[Prerequisites|tvOS-Prerequisites]]
         -  [[tvos.sh|tvos.sh]]
