@@ -2,7 +2,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
 - Adds `Mac Catalyst` support for `iOS`
-- Uses system `libuuid` library on `iOS`
+- Uses system `libuuid` library on `iOS`/`tvOS`
 
 ## [v4.3.1](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.1) - 25-01-2020
 - Includes `FFmpeg v4.3-dev-1944`
