@@ -33,6 +33,7 @@ Remember that there are different binary packages available for each release and
 | [libjpeg-turbo](https://libjpeg-turbo.org) | **v2.0.3** | **v2.0.4** | v2.0.4 |
 | [libogg](https://xiph.org/ogg) | **v1.3.4** | v1.3.4 | v1.3.4 |
 | [libpng](https://libpng.sourceforge.io) | v1.6.37 | v1.6.37 | v1.6.37 |
+| [libsamplerate](http://www.mega-nerd.com/SRC) | - | - | **v0.1.9** |
 | [libsndfile](http://www.mega-nerd.com/libsndfile) | v1.0.28 | v1.0.28 | v1.0.28 |
 | [libtheora](https://www.theora.org) | v1.1.1 | v1.1.1 | v1.1.1 |
 | [libuuid](https://sourceforge.net/projects/libuuid) | v1.0.3 | v1.0.3 | v1.0.3 |
@@ -45,6 +46,7 @@ Remember that there are different binary packages available for each release and
 | [opencore-amr](https://sourceforge.net/projects/opencore-amr) | v0.1.5 | v0.1.5 | v0.1.5 |
 | [openh264](https://github.com/cisco/openh264) | **v2.0.0** | v2.0.0 | v2.0.0 |
 | [opus](http://opus-codec.org) | v1.3.1 | v1.3.1 | v1.3.1 |
+| [rubberband](https://breakfastquay.com/rubberband) | - | - | **v1.8.2** |
 | [sdl](https://www.libsdl.org) | v2.0.8 | v2.0.8 | v2.0.8 |
 | [shine](https://github.com/toots/shine) | v3.1.1 | v3.1.1 | v3.1.1 |
 | [snappy](https://github.com/google/snappy) | v1.1.7 | v1.1.7 | v1.1.7 |
