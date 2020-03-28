@@ -1,8 +1,9 @@
 All notable changes to this project will be documented in this file.
 
 ## [Development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
-- Adds `Mac Catalyst` support for `iOS`
-- Uses system `libuuid` library on `iOS`/`tvOS`
+- `ios.sh` updated to build `xcframework` packages with `arm64`, `x86-64` and `x86-64-mac-catalyst` architectures inside by default. `framework` packages and `universal` libraries are still supported by the scripts but are created only when `--lts` flag is used.
+- Adds `Mac Catalyst` support with new `x86-64-mac-catalyst` architecture for `iOS`.
+- Uses system `libuuid` library instead of external `libuuid` library on `iOS`/`tvOS`
 - Introduces support for `rubberband` external library and `libsamplerate` supplementary library
 
 ## [v4.3.1](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.1) - 25-01-2020
