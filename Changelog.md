@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 - Disables `ffmpeg` workaround for issue [#328](https://github.com/tanersener/mobile-ffmpeg/issues/328) on Android
 - Enables building of neon assemblies for `openh264` on Android `arm-v7a-neon` architecture
 - Adds support for `libwebp_anim` encoder 
+- Enables video4linux2 devices on `Android` to support external usb cameras
 - Adds `--xcframework` option in `ios.sh` to create `xcframework` bundles
 - Adds `Mac Catalyst` support with new `x86-64-mac-catalyst` architecture for `iOS`
 - Uses system `libuuid` library instead of external `libuuid` library on `iOS`/`tvOS`
