@@ -1,8 +1,12 @@
 All notable changes to this project will be documented in this file.
 
 ## [Development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
-- Added `--xcframework` option in `ios.sh` to create `xcframework` bundles.
-- Adds `Mac Catalyst` support with new `x86-64-mac-catalyst` architecture for `iOS`.
+- Fixes issue [#360](https://github.com/tanersener/mobile-ffmpeg/issues/360)
+- Disables `ffmpeg` workaround for issue [#328](https://github.com/tanersener/mobile-ffmpeg/issues/328) on Android
+- Enables building of neon assemblies for `openh264` on Android `arm-v7a-neon` architecture
+- Adds support for `libwebp_anim` encoder 
+- Adds `--xcframework` option in `ios.sh` to create `xcframework` bundles
+- Adds `Mac Catalyst` support with new `x86-64-mac-catalyst` architecture for `iOS`
 - Uses system `libuuid` library instead of external `libuuid` library on `iOS`/`tvOS`
 - Introduces support for `rubberband` external library and `libsamplerate` supplementary library
 
