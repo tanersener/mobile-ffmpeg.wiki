@@ -1,6 +1,7 @@
 All notable changes to this project will be documented in this file.
 
 ## [Development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
+- Includes `FFmpeg v4.3-dev-2955`
 - Fixes issue [#360](https://github.com/tanersener/mobile-ffmpeg/issues/360)
 - Disables `ffmpeg` workaround for issue [#328](https://github.com/tanersener/mobile-ffmpeg/issues/328) on Android
 - Enables building of neon assemblies for `openh264` on Android `arm-v7a-neon` architecture
@@ -10,6 +11,7 @@ All notable changes to this project will be documented in this file.
 - Adds `Mac Catalyst` support with new `x86-64-mac-catalyst` architecture for `iOS`
 - Uses system `libuuid` library instead of external `libuuid` library on `iOS`/`tvOS`
 - Introduces support for `rubberband` external library and `libsamplerate` supplementary library
+- New versions of `fribidi`, `gmp`, `gnutls`, `openh264`, `snappy`, `x264` and `x265`
 
 ## [v4.3.1](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.1) - 25-01-2020
 - Includes `FFmpeg v4.3-dev-1944`
