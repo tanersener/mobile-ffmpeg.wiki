@@ -1,10 +1,10 @@
-``tvos.sh`` builds FFmpeg and MobileFFmpeg for tvOS platform. 
+`tvos.sh` builds FFmpeg and MobileFFmpeg for tvOS platform. 
 
-By default two architectures (arm64 and x86_64) are built without any external libraries enabled. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends universal fat binaries and tvOS frameworks are created with enabled architectures inside.
+By default two architectures (arm64 and x86-64) are built without any external libraries enabled. Options can be used to disable architectures and/or enable external libraries. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends, framework bundles and universal fat binaries are created under the prebuilt folder.
 
 Options can be used to disable architectures and/or enable external libraries.
 
-Usage: ``./tvos.sh [OPTION]...``
+Usage: `./tvos.sh [OPTION]...`
 
 ```
 Options:
@@ -13,7 +13,7 @@ Options:
   -d, --debug			build with debug information
   -s, --speed			optimize for speed instead of size
   -l, --lts			build lts packages to support sdk 9.2+ devices
-  -f, --force			ignore warnings
+  -f, --force			ignore warnings and build with given options
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
@@ -60,6 +60,7 @@ Libraries:
 
 GPL libraries:
   --enable-libvidstab		build with libvidstab [no]
+  --enable-rubberband		build with rubber band [no]
   --enable-x264			build with x264 [no]
   --enable-x265			build with x265 [no]
   --enable-xvidcore		build with xvidcore [no]
