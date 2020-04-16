@@ -39,7 +39,9 @@
 
   `completed 13.01.2020`
 
-- Support Mac Catalyst
+- ~~Support Mac Catalyst~~
+
+  `completed 15.04.2020`
 
 - Support iPadOs
 
