@@ -1,7 +1,7 @@
 1. Add MobileFFmpeg dependency to your `Podfile` in `mobile-ffmpeg-tvos-<package name>` format
 
     ```
-    pod 'mobile-ffmpeg-tvos-full', '~> 4.3.1'
+    pod 'mobile-ffmpeg-tvos-full', '~> 4.3.2'
     ```
 
 2. Execute FFmpeg commands.
