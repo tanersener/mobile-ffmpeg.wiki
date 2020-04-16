@@ -4,6 +4,7 @@ The following table shows each `MobileFFmpeg` release and which Xcode release is
 
 |  MobileFFmpeg | Xcode | Minimum iOS SDK | Minimum tvOS SDK |
 | :----: | :----: | :----: | :----: |
+| [4.3.2](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.3.2) | 11.4 | 12.1 | 12.1 |
 | [4.3.1](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.3.1) | 11.3.1 | 12.1 | 12.1 |
 | [4.3.1.LTS](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.3.1.LTS) | 11.3.1 | 12.1 | 12.1 |
 | [4.3](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v4.3) | 10.2.1 | 12.1 | 12.1 |
