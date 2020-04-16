@@ -1,7 +1,7 @@
 1. Add MobileFFmpeg dependency to your `build.gradle` in `mobile-ffmpeg-<package name>` format
     ```
     dependencies {
-        implementation 'com.arthenica:mobile-ffmpeg-full:4.3.1'
+        implementation 'com.arthenica:mobile-ffmpeg-full:4.3.2'
     }
     ```
 
