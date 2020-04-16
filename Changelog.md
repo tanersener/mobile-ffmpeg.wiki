@@ -1,6 +1,6 @@
 All notable changes to this project will be documented in this file.
 
-## [Development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
+## [v4.3.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.2) - 15-04-2020
 - Includes `FFmpeg v4.3-dev-2955`
 - Fixes issue [#360](https://github.com/tanersener/mobile-ffmpeg/issues/360)
 - Disables `ffmpeg` workaround for issue [#328](https://github.com/tanersener/mobile-ffmpeg/issues/328) on Android
