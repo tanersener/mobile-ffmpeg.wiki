@@ -1,10 +1,10 @@
-``ios.sh`` builds FFmpeg and MobileFFmpeg for iOS platform. 
+`ios.sh` builds FFmpeg and MobileFFmpeg for iOS platform. 
 
-By default six architectures (armv7, armv7s, arm64, arm64e, i386 and x86_64) are built without any external libraries enabled. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends universal fat binaries and iOS frameworks are created with enabled architectures inside.
+By default seven architectures (armv7, armv7s, arm64, arm64e, i386, x86-64 and x86-64-mac-catalyst) are built without any external libraries enabled. Options can be used to disable architectures and/or enable external libraries. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends, library bundles are created under the prebuilt folder. By default framework bundles and universal fat binaries are created. If `--xcframework` option is provided then `xcframework` bundles are created.
 
 Options can be used to disable architectures and/or enable external libraries.
 
-Usage: ``./ios.sh [OPTION]...``
+Usage: `./ios.sh [OPTION]...`
 
 ```
 Options:
@@ -12,8 +12,9 @@ Options:
   -v, --version			display version information and exit
   -d, --debug			build with debug information
   -s, --speed			optimize for speed instead of size
-  -l, --lts			build lts packages to support sdk 9.3+ devices, does not include arm64e architecture
-  -f, --force			ignore warnings
+  -l, --lts			build lts packages to support sdk 9.3+ devices
+  -x, --xcframework		build xcframework bundles instead of framework bundles and universal libraries
+  -f, --force			ignore warnings and build with given options
 
 Licensing options:
   --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
@@ -25,6 +26,7 @@ Platforms:
   --disable-arm64e		do not build arm64e platform [yes]
   --disable-i386		do not build i386 platform [yes]
   --disable-x86-64		do not build x86-64 platform [yes]
+  --disable-x86-64-mac-catalyst	do not build x86-64-mac-catalyst platform [yes]
 
 Libraries:
   --full			enables all non-GPL external libraries
@@ -65,6 +67,7 @@ Libraries:
 
 GPL libraries:
   --enable-libvidstab		build with libvidstab [no]
+  --enable-rubberband		build with rubber band [no]
   --enable-x264			build with x264 [no]
   --enable-x265			build with x265 [no]
   --enable-xvidcore		build with xvidcore [no]
