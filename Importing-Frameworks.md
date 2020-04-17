@@ -6,7 +6,7 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 
 **1.** Download an iOS framework package or a tvOS framework package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page. 
 
-  - iOS framework releases are files ending with `ios-framework` postfix, e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`
+  - iOS framework releases are files ending with `ios-framework` postfix (or `ios-xcframework` for `Main` releases), e.g., `mobile-ffmpeg-min-3.1-ios-framework.zip`
 
   - tvOS framework releases are files ending with `tvos-framework` postfix, e.g., `mobile-ffmpeg-video-4.2.2-tvos-framework.zip`
 
@@ -24,7 +24,7 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 <p>
 <br/>
 
-**4.** Add `libbz2`, `libc++`, `libiconv`<sup>4</sup>, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+**4.** Add `libbz2`, `libc++`, `libiconv`<sup>4</sup>, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup>, `Accelerate`<sup>5</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
 <sup>1</sup> - Required by `full` and `full-gpl` packages on iOS
 
@@ -34,4 +34,6 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 
 <sup>4</sup> - Required by `v4.3.1` or later
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/development/docs/assets/ios-frameworks/4.png" width="500">
+<sup>5</sup> - Required when `rubberband` is enabled
+
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/development/docs/assets/ios-frameworks/4.png" width="400">
