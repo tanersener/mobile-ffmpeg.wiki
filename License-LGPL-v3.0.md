@@ -1,4 +1,4 @@
-By default MobileFFmpeg is licensed under the LGPL v3.0 with the following exceptions and notices.
+By default, `MobileFFmpeg` is licensed under the LGPL v3.0 with the following exceptions and notices.
 
 ## ffmpeg
 
