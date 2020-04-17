@@ -1,5 +1,4 @@
-Starting from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal) release, `MobileFFmpeg` releases publish iOS / tvOS universal binaries of all packages. You can import them into your project using instructions below. 
-
+Starting from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobile-ffmpeg/releases/tag/v2.1.1.universal) release, `MobileFFmpeg` releases publish iOS / tvOS universal binaries of all packages. You can import them into your project using instructions below. Note that, starting from `v4.3.2` `iOS` Main releases do not include universal binaries in order to support `Mac Catalyst`.
 <br/>
 
 **1.** Download an iOS universal binary package or a tvOS universal binary package from [Releases](https://github.com/tanersener/mobile-ffmpeg/releases) page and extract it.
@@ -45,7 +44,7 @@ Starting from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobi
 <p>
 <br/>
 
-**8.** Add `libbz2`, `libc++`, `libiconv`<sup>4</sup>, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
+**8.** Add `libbz2`, `libc++`, `libiconv`<sup>4</sup>, `libz`, `CoreMotion`<sup>1</sup>, `GameController`<sup>2</sup>, `VideoToolbox`<sup>3</sup>, `Accelerate`<sup>5</sup> system libraries/frameworks to `Build Phases` -> `Link Binary With Libraries` section.
 
 <sup>1</sup> - Required by `full` and `full-gpl` packages on iOS
 
@@ -55,6 +54,8 @@ Starting from [v2.1.1 IOS Universal Binaries](https://github.com/tanersener/mobi
 
 <sup>4</sup> - Required by `v4.3.1` or later
 
-<img src="https://github.com/tanersener/mobile-ffmpeg/blob/development/docs/assets/ios-frameworks/4.png" width="500">
+<sup>5</sup> - Required when `rubberband` is enabled
+
+<img src="https://github.com/tanersener/mobile-ffmpeg/blob/development/docs/assets/ios-frameworks/4.png" width="400">
 <p>
 <br/>
