@@ -1,4 +1,4 @@
-If `MobileFFmpeg` is built using the optional `--enable-gpl` flag or prebuilt binaries with -gpl postfix are used, then `MobileFFmpeg` is subject to the GPL v3.0 with the following copyright notices.
+If `MobileFFmpeg` is built using the optional `--enable-gpl` flag then it is subject to the GPL v3.0 with the following copyright notices.
 
 ## ffmpeg
 
@@ -495,7 +495,7 @@ libuuid is licensed under the Modified BSD License.
 
 ### libvid.stab
 
-libvid.stab is licensed under the GPL v2.1 or later. Source code is not included in the repository.
+libvid.stab is licensed under the GPL v2.1 or later. Source code is not included in the repository and downloaded from [vid.stab web page](http://public.hronopik.de/vid.stab/) when enabled.
 
 ### libvorbis
 
@@ -715,6 +715,10 @@ https://datatracker.ietf.org/ipr/1914/
 
 Broadcom Corporation:
 https://datatracker.ietf.org/ipr/1526/
+
+### rubberband
+
+Rubber Band is licensed under the GPL v2.0 or later. Source code is not included in the repository and downloaded from [Rubber Band web page](https://breakfastquay.com/rubberband/) when enabled.
 
 ### sdl
 
