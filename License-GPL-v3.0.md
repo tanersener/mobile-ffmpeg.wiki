@@ -1,4 +1,4 @@
-If `MobileFFmpeg` is built using the optional `--enable-gpl` flag or prebuilt binaries with -gpl postfix are used, then it is subject to the GPL v3.0 with the following copyright notices.
+If `MobileFFmpeg` is built using the optional `--enable-gpl` flag or prebuilt binaries with -gpl postfix are used, then `MobileFFmpeg` is subject to the GPL v3.0 with the following copyright notices.
 
 ## ffmpeg
 
