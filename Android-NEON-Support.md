@@ -10,7 +10,7 @@ libavdevice.so
 libavfilter.so
 libavformat.so
 libavutil.so
-libc++_shared.so    # included only if openh264, snappy, tesseract or x265 is enabled
+libc++_shared.so    # included only if openh264, rubberband, snappy, tesseract or x265 is enabled
 libcpufeatures.so
 libmobileffmpeg-abidetect.so
 libmobileffmpeg.so
