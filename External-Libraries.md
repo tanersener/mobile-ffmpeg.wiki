@@ -51,6 +51,8 @@ Below you can see the list of external libraries included and dependencies betwe
 
 These libraries are supported by FFmpeg and requires `--enable-gpl` option to be set explicitly.
 
+- rubberband
+    - depends libsamplerate
 - libvid.stab
 - x264
 - x265
@@ -69,6 +71,7 @@ Supplementary packages are libraries required to compile external libraries. Whe
 - libogg
 - libpng
 - libsndfile
+- libsamplerate
 - libuuid
 - nettle
     - depends gmp
@@ -82,4 +85,7 @@ Since `v1.1`, `fontconfig` and `libass` depends on `expat` instead of `libxml2`.
 Starting from `v2.x`, `libjpeg` is replaced with `libjpeg-turbo`, `libwebp` and `tiff` libraries both depends on it. `libjpeg-turbo` is a `libjpeg` fork which uses SIMD instructions to accelerate JPEG operations.
 
 ### libiconv 
-Since `v4.3.1`, libiconv external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libiconv` system library
+Since `v4.3.1`, libiconv external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libiconv` system library.
+
+### libuuid 
+Since `v4.3.2`, libuuid external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libuuid` system library.
