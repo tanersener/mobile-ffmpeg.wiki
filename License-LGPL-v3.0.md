@@ -3,7 +3,7 @@ By default MobileFFmpeg is licensed under the LGPL v3.0 with the following excep
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- On `development` and `master` branches, source code under the src/ffmpeg folder includes all files from `FFmpeg` master tree tagged with `n4.3-dev-1944-g94cdf82d53` except [ffmpeg commit bd831912712e32b8e78d409bfa7ea7e668ce4b42](https://git.ffmpeg.org/gitweb/ffmpeg.git/commit/bd831912712e32b8e78d409bfa7ea7e668ce4b42), which causes [#328](https://github.com/tanersener/mobile-ffmpeg/issues/328).
+- On `development` and `master` branches, source code under the src/ffmpeg folder includes all files from `FFmpeg` master tree tagged with `n4.3-dev-2955-g19a16330f4`.
 - On `dev-v3.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
 - On `dev-v2.x` branch, source code under the src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - On `dev-v1.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
@@ -130,7 +130,7 @@ freetype is licensed under BSD like FreeType License.
 
 ### fribidi
 
-fribidi is licensed under the LGPL v2.1. Source code under src/fribidi folder is not modified and includes all files from v1.0.8 release.
+fribidi is licensed under the LGPL v2.1. Source code under src/fribidi folder is not modified and includes all files from v1.0.9 release.
 
 ### giflib
 
@@ -157,11 +157,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 
 ### gmp
 
-gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not modified and includes all files from v6.1.2 release.
+gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not modified and includes all files from v6.2.0 release.
 
 ### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.11.1 release.
+gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.13 release.
 
 ### kvazaar
 
@@ -421,6 +421,36 @@ subject to the following restrictions:
 
  3. This Copyright notice may not be removed or altered from any
     source or altered source distribution.
+
+### libsamplerate
+
+libsamplerate is licensed under the BSD 2-clause license with the following copyright notice. Source code, under src/libsamplerate folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.1.9 release.
+
+Copyright (c) 2012-2016, Erik de Castro Lopo <erikd@mega-nerd.com>
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED
+TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED
+TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### libsndfile
 
