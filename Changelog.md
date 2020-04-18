@@ -2,7 +2,7 @@ All notable changes to this project will be documented in this file.
 
 ## [v4.3.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.2) - 15-04-2020
 - Includes `FFmpeg v4.3-dev-2955`
-- Fixes issue [#360](https://github.com/tanersener/mobile-ffmpeg/issues/360)
+- Fixes [#360](https://github.com/tanersener/mobile-ffmpeg/issues/360), [#367](https://github.com/tanersener/mobile-ffmpeg/issues/367)
 - Disables `ffmpeg` workaround for issue [#328](https://github.com/tanersener/mobile-ffmpeg/issues/328) on Android
 - Enables building of neon assemblies for `openh264` on Android `arm-v7a-neon` architecture
 - Adds support for `libwebp_anim` encoder 
