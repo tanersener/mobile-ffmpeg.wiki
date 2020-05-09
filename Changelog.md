@@ -1,5 +1,10 @@
 All notable changes to this project will be documented in this file.
 
+## [development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
+- Updates `getMediaInformation` implementation to use JSON parsing which comes with more flexible `MediaInformation` and `StreamInformation` classes
+- Adds `getMediaInformationFromCommand` API method to extract media information from a custom `ffprobe` command
+- Fixes [#417](https://github.com/tanersener/mobile-ffmpeg/issues/417)
+
 ## [v4.3.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.2) - 15-04-2020
 - Includes `FFmpeg v4.3-dev-2955`
 - Fixes [#360](https://github.com/tanersener/mobile-ffmpeg/issues/360), [#367](https://github.com/tanersener/mobile-ffmpeg/issues/367)
