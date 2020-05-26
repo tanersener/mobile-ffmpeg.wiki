@@ -96,7 +96,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ### fontconfig
 
-fontconfig is licensed with the following open-source license.
+fontconfig is licensed under the MIT License with the following copyright notice.
 
 Copyright © 2000,2001,2002,2003,2004,2006,2007 Keith Packard
 Copyright © 2005 Patrick Lam
