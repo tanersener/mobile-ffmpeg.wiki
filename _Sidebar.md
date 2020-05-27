@@ -60,6 +60,7 @@
         -  [[tvos.sh|tvos.sh]]
   -  [[External Libraries|External-Libraries]]
   -  [[License|License]]
+        -  [[Summary|License-Summary]]
         -  [[LGPL v3.0|License-LGPL-v3.0]]
         -  [[GPL v3.0|License-GPL-v3.0]]
         -  [[Using MobileFFmpeg in Commercial Applications|Using-MobileFFmpeg-in-Commercial-Applications]]
