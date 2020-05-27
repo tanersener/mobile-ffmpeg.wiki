@@ -1,6 +1,7 @@
 All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
+- Uses `Google` `cpu_features` library instead of `NDK`'s deprecated `cpufeatures` library on `Android`
 - Adds support for `vo-amrwbenc` external library
 - Removes log line limit on `Android`
 - Updates `getMediaInformation` implementation to use JSON parsing which comes with more flexible `MediaInformation` and `StreamInformation` classes
