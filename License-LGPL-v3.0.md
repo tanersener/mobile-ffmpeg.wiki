@@ -10,7 +10,7 @@ ffmpeg is licensed under the LGPL v3.0.
 
 ### android
 
-Starting from `v4.2.2.LTS`, LTS releases use source code of `posix_memalign`, `log2` and `log2f` functions from android. Source code of these functions is provided with the following notice.
+Starting from `v4.2.2.LTS`, LTS releases use source code of `posix_memalign`, `log2` and `log2f` functions from `Android`. Source code of these functions is provided under the `FreeBSD License` with the following notice.
 
 Copyright (C) 2008 The Android Open Source Project
 All rights reserved.
@@ -130,7 +130,7 @@ freetype is licensed under BSD like FreeType License.
 
 ### fribidi
 
-fribidi is licensed under the LGPL v2.1. Source code under src/fribidi folder is not modified and includes all files from v1.0.9 release.
+fribidi is licensed under the LGPL v2.1 or later. Source code under src/fribidi folder is not modified and includes all files from v1.0.9 release.
 
 ### giflib
 
@@ -161,7 +161,7 @@ gmp is licensed under the LGPL v3.0. Source code, under src/gmp folder, is not m
 
 ### gnutls
 
-gnutls is licensed under the LGPL v2.1. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.13 release.
+gnutls is licensed under the LGPL v2.1 or later. Source code, under src/gnutls folder, is not modified and includes all files from v3.6.13 release.
 
 ### kvazaar
 
@@ -454,7 +454,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ### libsndfile
 
-libsndfile is licensed under the LGPL v2.1. Source code, under src/libsndfile folder, is not modified and includes all files from v1.0.28 release.
+libsndfile is licensed under the LGPL v2.1 or later. Source code, under src/libsndfile folder, is not modified and includes all files from v1.0.28 release.
 
 ### libtheora
 
@@ -800,7 +800,7 @@ Some of the benchmark data in testdata/ is licensed differently:
 
 ### soxr
 
-soxr is licensed under the LGPL v2.1.
+soxr is licensed under the LGPL v2.1 or later.
 
 Source code, under src/soxr folder, is not modified and includes all files from v0.1.3 release.
 
@@ -876,7 +876,7 @@ OF THIS SOFTWARE.
 
 ### twolame
 
-twolame is licensed under the LGPL v2.1. Source code, under src/twolame folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.4 release.
+twolame is licensed under the LGPL v2.1 or later. Source code, under src/twolame folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.4 release.
 
 ### wavpack
 
