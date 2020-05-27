@@ -3,6 +3,7 @@
 | [FFmpeg](https://www.ffmpeg.org) | LGPL v3.0 |
 | [android lts support](https://source.android.com) | FreeBSD License |
 | [chromaprint](https://acoustid.org/chromaprint) | MIT license |
+| [cpu_features](https://github.com/google/cpu_features) | Apache License v2.0 |
 | [expat](https://libexpat.github.io) | MIT license |
 | [fontconfig](https://www.fontconfig.org) | MIT license |
 | [freetype](https://www.freetype.org) | FreeType License | 
