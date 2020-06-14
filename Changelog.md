@@ -9,7 +9,11 @@ All notable changes to this project will be documented in this file.
 - Fixes [#331](https://github.com/tanersener/mobile-ffmpeg/issues/331), 
 [#381](https://github.com/tanersener/mobile-ffmpeg/issues/381), 
 [#394](https://github.com/tanersener/mobile-ffmpeg/issues/394), 
-[#417](https://github.com/tanersener/mobile-ffmpeg/issues/417) and [#418](https://github.com/tanersener/mobile-ffmpeg/issues/418)
+[#417](https://github.com/tanersener/mobile-ffmpeg/issues/417),
+[#418](https://github.com/tanersener/mobile-ffmpeg/issues/418),
+[#438](https://github.com/tanersener/mobile-ffmpeg/issues/438),
+[#443](https://github.com/tanersener/mobile-ffmpeg/issues/443),
+[#446](https://github.com/tanersener/mobile-ffmpeg/issues/446) and [#447](https://github.com/tanersener/mobile-ffmpeg/issues/447)
 
 ## [v4.3.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.2) - 15-04-2020
 - Includes `FFmpeg v4.3-dev-2955`
