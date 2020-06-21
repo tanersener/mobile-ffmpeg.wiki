@@ -2,7 +2,6 @@
   -  [[Status]]
   -  [[Versions]]
   -  [[Changelog]]
-  -  [[Roadmap]]
   -  [[Project Layout]]
   -  [[API]]
      -  [Android API](https://tanersener.github.io/mobile-ffmpeg/android/javadoc)
