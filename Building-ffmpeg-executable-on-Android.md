@@ -32,6 +32,6 @@ ffmpeg: ok
 mobile-ffmpeg: failed
 ```
 
-Please note that `openh264`, `rubberband`, `snappy`, `tesseract` and `x265` libraries need to be linked with a c++ library and scripts are configured to use `libc++_shared.so`. So if you enable them, you need to have `libc++_shared.so` in the same directory with `ffmpeg` and/or `ffprobe`.
+Please note that `openh264`, `rubberband`, `snappy`, `tesseract` and `x265` libraries need to be linked with a c++ library and scripts are configured to use `libc++_shared.so`. So, if you enable them, you need to add `libc++_shared.so` into your application as well. `libc++_shared.so` must be in the same directory with `ffmpeg`/`ffprobe` or `LD_LIRBRARY_PATH` environment variable must be set with the path of the directory that includes `libc++_shared.so`.
 
 `libc++_shared.so` can be found under the `${ANDROID_NDK_ROOT}/sources/cxx-stl/llvm-libc++/libs/<arch>` folder.
