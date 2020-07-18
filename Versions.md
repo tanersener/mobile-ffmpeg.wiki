@@ -16,6 +16,7 @@ Remember that there are different binary packages available for each release and
 | :----: | :----: | :----: | :----: | :----: |
 | [FFmpeg](https://www.ffmpeg.org) | **v4.3-dev-1181** | **v4.3-dev-1944** | **v4.3-dev-2955** | v4.3-dev-2955 |
 | [chromaprint](https://acoustid.org/chromaprint) | v1.4.3 | v1.4.3 | v1.4.3 | v1.4.3 |
+| [cpu-features](https://github.com/google/cpu_features) | - | - | - | **v0.4.1.1** |
 | [expat](https://libexpat.github.io) | **v2.2.9** | v2.2.9 | v2.2.9 | v2.2.9 |
 | [fontconfig](https://www.fontconfig.org) | **v2.13.92** | v2.13.92 | v2.13.92 | v2.13.92 |
 | [freetype](https://www.freetype.org) | v2.10.1 | v2.10.1 | v2.10.1 | v2.10.1 |
@@ -44,7 +45,7 @@ Remember that there are different binary packages available for each release and
 | [libxml2](http://xmlsoft.org) | v2.9.9 | **v2.9.10** | v2.9.10 | v2.9.10 |
 | [nettle](https://www.gnu.org/software/nettle) | v3.5.1 | v3.5.1 | v3.5.1 | v3.5.1 |
 | [opencore-amr](https://sourceforge.net/projects/opencore-amr) | v0.1.5 | v0.1.5 | v0.1.5 | v0.1.5 |
-| [openh264](https://github.com/cisco/openh264) | **v2.0.0** | v2.0.0 | **v2.1.0** | v2.1.0 |
+| [openh264](https://github.com/cisco/openh264) | **v2.0.0** | v2.0.0 | **v2.1.0** | **v2.1.1** |
 | [opus](http://opus-codec.org) | v1.3.1 | v1.3.1 | v1.3.1 | v1.3.1 |
 | [rubberband](https://breakfastquay.com/rubberband) | - | - | **v1.8.2** | v1.8.2 |
 | [sdl](https://www.libsdl.org) | v2.0.8 | v2.0.8 | v2.0.8 | v2.0.8 |
