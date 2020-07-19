@@ -21,7 +21,7 @@ Remember that there are different binary packages available for each release and
 | [cpu-features](https://github.com/google/cpu_features) | **v0.4.1.1** |
 | [expat](https://libexpat.github.io) | v2.2.9 |
 | [fontconfig](https://www.fontconfig.org) | v2.13.92 |
-| [freetype](https://www.freetype.org) | v2.10.1 |
+| [freetype](https://www.freetype.org) | **v2.10.2** |
 | [fribidi](https://github.com/fribidi/fribidi) | v1.0.9 |
 | [giflib](https://sourceforge.net/projects/giflib) | v5.1.4 |
 | [gmp](https://gmplib.org) | v6.2.0 |
