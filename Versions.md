@@ -1,4 +1,4 @@
-`v4.3.x` packages are released from the [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch.
+`v4.4.x` packages are released from the [development](https://github.com/tanersener/mobile-ffmpeg/tree/development) branch.
 
 Refer to [Versions 1.x](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions-1.x) page for `v1.x` packages.
 
