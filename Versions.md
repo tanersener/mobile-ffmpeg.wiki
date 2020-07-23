@@ -58,6 +58,7 @@ Remember that there are different binary packages available for each release and
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | v3.05.02 |
 | [tiff](http://www.libtiff.org) | v4.1.0 |
 | [twolame](http://www.twolame.org) | v0.4 |
+| [vo-amrwbenc](https://sourceforge.net/projects/opencore-amr) | **v0.1.3** |
 | [wavpack](http://www.wavpack.com) | **v5.3.0** |
 | [x264](https://www.videolan.org/developers/x264.html) | **v20200630-stable** |
 | [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | **v3.4** |
