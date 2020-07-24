@@ -92,4 +92,4 @@ Since `v4.3.1`, libiconv external library is only used on `Android` platform. `i
 Since `v4.3.2`, libuuid external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libuuid` system library.
 
 ### vo-amrwbenc
-Starting from `v4.4.LTS` and `v4.4`, libopencore-amrwb which provides an amr-wb decoder is replaced with vo-amrwbenc external library.
+Starting from `v4.4.LTS` and `v4.4`, libopencore-amrwb which provides an amr-wb decoder is replaced with vo-amrwbenc external library. vo-amrwbenc includes VisualOn AMR-WB encoder.
