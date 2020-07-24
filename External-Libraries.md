@@ -4,7 +4,7 @@ Additionally, there are libraries with GPL license which are also supported by t
 
 ### External Libraries
 
-These libraries are supported by `FFmpeg` and needs to be compiled before `FFmpeg` when enabled.
+These libraries are supported by `FFmpeg` and needs to be compiled before `FFmpeg`, when enabled.
 Below you can see the list of external libraries included and dependencies between them. Their versions can be found in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
 
 - chromaprint
@@ -45,6 +45,7 @@ Below you can see the list of external libraries included and dependencies betwe
     - depends leptonica
 - twolame
     - depends libsndfile
+- vo-amrwbenc
 - wavpack
 
 ### External Libraries with GPL License
@@ -89,3 +90,6 @@ Since `v4.3.1`, libiconv external library is only used on `Android` platform. `i
 
 ### libuuid 
 Since `v4.3.2`, libuuid external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libuuid` system library.
+
+### vo-amrwbenc
+Starting from `v4.4.LTS`/`v4.4`, libopencore-amrwb which provides an amr-wb decoder is replaced with vo-amrwbenc external library.
