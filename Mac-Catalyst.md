@@ -1,6 +1,6 @@
 Starting from `v4.3.2`, `MobileFFmpeg` build scripts support building `Mac Catalyst` architecture. Build scripts use `x86-64-mac-catalyst` architecture name for `Mac Catalyst`.
 
-It is recommended to use `--xcframework` option to build `MobileFFmpeg` with `MacCatalyst` support. `--xcframework` option builds `MobileFFmpeg` as a `xcframework` bundle in which both `x86-64` and `x86-64-mac-catalyst` can co-exist.
+Older iOS `framework` format can not store `x86-64` and `x86-64-mac-catalyst` in the same bundle. Therefore `--xcframework` option must be provided to build `MobileFFmpeg` with `MacCatalyst` support. `--xcframework` option builds `MobileFFmpeg` as an `xcframework` bundle where both architectures can co-exist.
 
 ```
 ./ios.sh --xcframework
