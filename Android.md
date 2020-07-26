@@ -1,11 +1,11 @@
-1. Add MobileFFmpeg dependency to your `build.gradle` in `mobile-ffmpeg-<package name>` format
+1. Add MobileFFmpeg dependency to your `build.gradle` in `mobile-ffmpeg-<package name>` format.
     ```
     dependencies {
-        implementation 'com.arthenica:mobile-ffmpeg-full:4.3.2'
+        implementation 'com.arthenica:mobile-ffmpeg-full:4.4'
     }
     ```
 
-2. Execute FFmpeg commands.
+2. Execute synchronous FFmpeg commands.
     ```
     import com.arthenica.mobileffmpeg.Config;
     import com.arthenica.mobileffmpeg.FFmpeg;
@@ -22,7 +22,27 @@
     }
     ```
 
-3. Execute FFprobe commands.
+3. Execute asynchronous FFmpeg commands.
+    ```
+    import com.arthenica.mobileffmpeg.Config;
+    import com.arthenica.mobileffmpeg.FFmpeg;
+
+    long executionId = FFmpeg.executeAsync("-i file1.mp4 -c:v mpeg4 file2.mp4", new ExecuteCallback() {
+
+        @Override
+        public void apply(final long executionId, final int returnCode) {
+            if (rc == RETURN_CODE_SUCCESS) {
+                Log.i(Config.TAG, "Async command execution completed successfully.");
+            } else if (rc == RETURN_CODE_CANCEL) {
+                Log.i(Config.TAG, "Async command execution cancelled by user.");
+            } else {
+                Log.i(Config.TAG, String.format("Async command execution failed with rc=%d.", rc));
+            }
+        }
+    });
+    ```
+
+4. Execute FFprobe commands.
     ```
     import com.arthenica.mobileffmpeg.Config;
     import com.arthenica.mobileffmpeg.FFprobe;
@@ -37,7 +57,7 @@
     }
     ```
 
-4. Check execution output later.
+5. Check execution output later.
     ```
     int rc = Config.getLastReturnCode();
  
@@ -51,24 +71,24 @@
     }
     ```
 
-5. Stop an ongoing FFmpeg operation.
-    ```
-    FFmpeg.cancel();
-    ```
+6. Stop ongoing FFmpeg operations.
+    - Stop all executions
+        ```
+        FFmpeg.cancel();
+        ```
+    - Stop a specific execution
+        ```
+        FFmpeg.cancel(executionId);
+        ```
 
-6. Get media information for a file.
+7. Get media information for a file.
     ```
     MediaInformation info = FFprobe.getMediaInformation("<file path or uri>");
     ```
 
-7. Record video using Android camera.
+8. Record video using Android camera.
     ```
     FFmpeg.execute("-f android_camera -i 0:0 -r 30 -pixel_format bgr0 -t 00:00:05 <record file path>");
-    ```
-
-8. List enabled external libraries.
-    ```
-    List<String> externalLibraries = Config.getExternalLibraries();
     ```
 
 9. Enable log callback.
@@ -88,13 +108,26 @@
         }
     });
     ```
+11. Ignore the handling of a signal.
+    ```
+    Config.ignoreSignal(Signal.SIGXCPU);
+    ```
 
-11. Set log level.
+12. List ongoing executions.
+    ```
+    final List<FFmpegExecution> ffmpegExecutions = FFmpeg.listExecutions();
+    for (int i = 0; i < ffmpegExecutions.size(); i++) {
+        FFmpegExecution execution = ffmpegExecutions.get(i);
+        Log.d(TAG, String.format("Execution %d = id:%d, startTime:%s, command:%s.", i, execution.getExecutionId(), execution.getStartTime(), execution.getCommand()));
+    }
+    ```
+
+13. Set default log level.
     ```
     Config.setLogLevel(Level.AV_LOG_FATAL);
     ```
 
-12. Register custom fonts directory.
+14. Register custom fonts directory.
     ```
     Config.setFontDirectory(this, "<folder with fonts>", Collections.EMPTY_MAP);
     ```
