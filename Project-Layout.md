@@ -38,7 +38,11 @@ Project root includes seven directories, three top level build scripts (`android
   - NDK build files under `jni` folder
   - Android test application in `test-app` folder
 
-- `build` directory includes all scripts called by top-level build scripts. Android specific scripts start with `android-` prefix and iOS / tvOS specific scripts start with either `ios-` prefix or `tvos-` prefix. The other three files, prefixed with `main-`, are responsible of building an architecture for each platform.
+- `build` directory includes all scripts called by top-level build scripts. 
+  - Android specific scripts start with `android-` prefix
+  - iOS / tvOS specific scripts start with either `ios-` prefix or `tvos-` prefix
+  - Files prefixed with `main-` are responsible of building an architecture for each platform
+  - `arch-common.sh` file includes common functions used by all platforms
 
 - `docs` folder contains documentation files and digital assets.
 
@@ -49,13 +53,20 @@ Project root includes seven directories, three top level build scripts (`android
   - Source files stored inside `src` folder
   - iOS test applications in `test-app` folder
 
-- `src` directory includes source code of `FFmpeg` and all external libraries without GPL license.
+- `src` directory includes source code of all external libraries except the ones listed below.
+  - `ffmpeg`
+  - `cpu-features`
+  - `libvid.stab`
+  - `rubberband`
+  - `x264`
+  - `x265`
+  - `xvidcore `
 
-- `tools` directory includes utility scripts which are invoked manually. 
+- `tools` directory includes patch files and release scripts.
 
-- `tvos` directory contains `tvOS` test applications in `test-app` folder
+- `tvos` directory contains `tvOS` test applications in `test-app` folder.
 
-- A temporary folder named `.tmp` is created at the beginning of compilation to download `gas-preprocessor.pl` and the source code of GPL licensed libraries.
+- A temporary folder named `.tmp` is created at the beginning of compilation to download `gas-preprocessor.pl` and the source code of external libraries.
 
 - After the compilation, all compiled objects (libraries, universal binaries, frameworks, xcframeworks, android archives, etc.) are generated under `prebuilt` directory.
 
