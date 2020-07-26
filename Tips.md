@@ -46,9 +46,9 @@ Since `v4.3`, overloaded `execute` method with delimiter parameter is deprecated
 
 #### 3. Burning Subtitles on Android
 
-`ffmpeg` requires a valid `fontconfig` configuration to render subtitles. Unfortunately, Android does not include a default `fontconfig` configuration. So if you do not register a font or specify a `fontconfig` configuration under Android, then the burning process will not produce any errors but subtitles won't be burned in your file. 
+`ffmpeg` requires a valid `fontconfig` configuration to render subtitles. Unfortunately, Android does not include a default `fontconfig` configuration. Therefore, if you do not register a font or specify a `fontconfig` configuration under Android, then burning process will not produce any errors but subtitles won't be burned into your file. 
 
-You can overcome this situation by registering a font using `Config.setFontDirectory` method or specifying your own `fontconfig` configuration using `Config.setFontconfigConfigurationPath` method.
+You can overcome this behaviour by registering a font using `Config.setFontDirectory` method or specifying your own `fontconfig` configuration using `Config.setFontconfigConfigurationPath` method.
 
 #### 4. drawtext filter on Android
 
@@ -61,4 +61,4 @@ Error reinitializing filters!
 Failed to inject frame into filter network: No such file or directory
 ```
 
-You can overcome this situation by registering a font using `Config.setFontDirectory` method or specifying your own `fontconfig` configuration using `Config.setFontconfigConfigurationPath` method.
+You can resolve this error by registering a font using `Config.setFontDirectory` method or specifying your own `fontconfig` configuration using `Config.setFontconfigConfigurationPath` method.
