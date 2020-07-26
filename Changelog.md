@@ -1,19 +1,54 @@
 All notable changes to this project will be documented in this file.
 
 ## [development](https://github.com/tanersener/mobile-ffmpeg/tree/development)
+
+## [v4.4](https://github.com/tanersener/mobile-ffmpeg/tree/v4.4) - 25-07-2020
+- Includes `FFmpeg v4.4-dev-416`
+- Adds async API methods to support executing `FFmpeg` commands asynchronously
+  - Generates a new execution id for async executions, synchronous executions uses the id 0
+  - Ability to list all ongoing executions
+  - Cancel a specific async execution
+  - Log and statistics callbacks/delegates updated to include execution id
+- Applies execution specific log levels concept. All executions have their own log level, this log level is isolated from other concurrent executions
+- Introduces `Config.ignoreSignal()` API method to disable handling of signals. This is necessary to ignore `SIGXCPU` signal on Unity and other platforms that use Mono framework
 - Uses `Google` `cpu_features` library instead of `NDK`'s deprecated `cpufeatures` library on `Android`
-- Adds support for `vo-amrwbenc` external library
-- Removes log line limit on `Android`
-- Updates `getMediaInformation` implementation to use JSON parsing which comes with more flexible `MediaInformation` and `StreamInformation` classes
-- Adds `getMediaInformationFromCommand` API method to extract media information from a custom `ffprobe` command
-- Fixes [#331](https://github.com/tanersener/mobile-ffmpeg/issues/331), 
+- Updates `FFprobe.getMediaInformation()` implementation to use JSON parsing, which comes with more flexible `MediaInformation` and `StreamInformation` classes
+- Adds `FFprobe.getMediaInformationFromCommand()` API method to extract media information from a custom `ffprobe` command
+- Removes internal log line limit on `Android`
+- Adds an API method on `Android` to allow setting environment variables, `Config.setEnvironmentVariable()`
+- Does not store `ffmpeg` and `cpu-features` source code under the repository, downloads them before the build
+- Removes `avfoundation` device in `iOS` LTS releases
+- Removes `coreimage` references in `iOS/tvOS` build scripts and documentation, it is not supported under `iOS/tvOS`
+- New versions of `chromaprint`, `freetype`, `kvazaar`, `libjpeg-turbo`, `libvorbis`, `nettle`, `openh264`, `wavpack`, `x264` and `x265`
+- Adds support for encoding `amr-wb` via `vo-amrwbenc` external library 
+  - `libopencore-amrwb` library dropped, since `ffmpeg` already includes a native `amr-wb` decoder
+- Fixes 
+[#214](https://github.com/tanersener/mobile-ffmpeg/issues/214), 
+[#258](https://github.com/tanersener/mobile-ffmpeg/issues/258), 
+[#331](https://github.com/tanersener/mobile-ffmpeg/issues/331), 
 [#381](https://github.com/tanersener/mobile-ffmpeg/issues/381), 
 [#394](https://github.com/tanersener/mobile-ffmpeg/issues/394), 
 [#417](https://github.com/tanersener/mobile-ffmpeg/issues/417),
 [#418](https://github.com/tanersener/mobile-ffmpeg/issues/418),
 [#438](https://github.com/tanersener/mobile-ffmpeg/issues/438),
 [#443](https://github.com/tanersener/mobile-ffmpeg/issues/443),
-[#446](https://github.com/tanersener/mobile-ffmpeg/issues/446) and [#447](https://github.com/tanersener/mobile-ffmpeg/issues/447)
+[#446](https://github.com/tanersener/mobile-ffmpeg/issues/446),
+[#447](https://github.com/tanersener/mobile-ffmpeg/issues/447),
+[#462](https://github.com/tanersener/mobile-ffmpeg/issues/462), 
+[#466](https://github.com/tanersener/mobile-ffmpeg/issues/466) and 
+[#480](https://github.com/tanersener/mobile-ffmpeg/issues/480)
+
+## [v4.4.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.4.LTS) - 24-07-2020
+Long Term Support packages for MobileFFmpeg `v4.4`. Supports the following device specifications.
+- Android
+  - Android 4.1 (API level 16) or later
+  - `arm-v7a`, `arm-v7a-neon`, `arm64-v8a`, `x86` and `x86-64` architectures
+- iOS
+  - Xcode v7.3.1 / iOS SDK 9.3 or later
+  - `armv7`, `arm64`, `i386` and `x86-64` architectures
+- tvOS
+  - Xcode v7.3.1 / tvOS SDK 9.2 or later
+  - `arm64` and `x86-64` architectures
 
 ## [v4.3.2](https://github.com/tanersener/mobile-ffmpeg/tree/v4.3.2) - 15-04-2020
 - Includes `FFmpeg v4.3-dev-2955`
