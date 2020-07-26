@@ -14,10 +14,12 @@ If you want to use these filters you need to install one of the GPL licensed pac
 - `geq`
 - `histeq`
 - `hqdn3d`
-- `interlace`
 - `kerndeint`
+- `lensfun`
 - `mcdeint`
 - `mpdecimate`
+- `mptestsrc`
+- `nnedi`
 - `owdenoise`
 - `perspective`
 - `phase`
@@ -26,9 +28,11 @@ If you want to use these filters you need to install one of the GPL licensed pac
 - `pullup`
 - `repeatfields`
 - `sab`
+- `signature`
 - `smartblur`
 - `spp`
 - `stereo3d`
 - `super2xsai`
 - `tinterlace`
 - `uspp`
+- `vaguedenoiser`
