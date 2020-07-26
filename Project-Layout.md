@@ -1,4 +1,4 @@
-Files in this project are organized according to the following layout.
+Files in this project are organized according to the layout below.
 ```
 mobile-ffmpeg/
 ├── LICENSE.LGPLv3
@@ -29,9 +29,8 @@ mobile-ffmpeg/
 └── .tmp/
 ```
 
-Project root includes seven directories, three top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`), two LICENSE files and the README.md markdown file.
-- `android` folder contains files necessary to build `MobileFFmpeg` Android library. These are;
-
+Project root includes seven directories, three top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`), two LICENSE files and the README.md file.
+- `android` folder contains files necessary to build `MobileFFmpeg` Android library. These files are;
   - Configuration files required by `gradle`
   - Documentation configuration file for `doxygen`
   - Source files stored inside `app` folder
@@ -46,10 +45,9 @@ Project root includes seven directories, three top level build scripts (`android
 
 - `docs` folder contains documentation files and digital assets.
 
-- `ios` directory contains files necessary to build `MobileFFmpeg` iOS / tvOS library. These files are;
-
+- `ios` directory contains files necessary to build `MobileFFmpeg` iOS / tvOS library. They are;
   - Configuration files required by `Autotools`
-  - Documentation configuration file for `doxygen`
+  - Documentation configuration for `doxygen`
   - Source files stored inside `src` folder
   - iOS test applications in `test-app` folder
 
@@ -69,7 +67,6 @@ Project root includes seven directories, three top level build scripts (`android
 - A temporary folder named `.tmp` is created at the beginning of compilation to download `gas-preprocessor.pl` and the source code of external libraries.
 
 - After the compilation, all compiled objects (libraries, universal binaries, frameworks, xcframeworks, android archives, etc.) are generated under `prebuilt` directory.
-
   - `Android` archive (.aar file) is located under the `android-aar` folder
   - `iOS` frameworks are located under the `ios-framework` folder
   - `iOS` xcframeworks are located under the `ios-xcframework` folder
