@@ -4,10 +4,16 @@
 
   - Please note that `Main` releases support API Level 24 and `LTS` releases support API Level 16.
 
-- Patch the `mobile-ffmpeg-<package>-<version>.aar` file using an editor like `mc` or by extracting the `.aar` file into a directory and creating it again.
+- Patch `mobile-ffmpeg-<package>-<version>.aar` file if necessary. The latest `mobile-ffmpeg` releases are already patched but to use older versions you need to perform the following steps.
 
   - Delete `res` folder inside the `.aar` file
   - Delete `android:theme="@style/AppTheme"` attribute from the `AndroidManifest.xml` inside the `.aar` file
+
+- Disable the handling of `SIGXCPU` signal by running the following code block.
+```
+        AndroidJavaObject paramVal = new AndroidJavaClass("com.arthenica.mobileffmpeg.Signal").GetStatic<AndroidJavaObject>("SIGXCPU");
+        configClass.CallStatic("ignoreSignal", new object[] { paramVal });
+```
 
 - Use the following code block to call `execute` method and run `ffmpeg` commands.
 
