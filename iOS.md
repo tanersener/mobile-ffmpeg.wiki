@@ -1,10 +1,10 @@
 1. Add MobileFFmpeg dependency to your `Podfile` in `mobile-ffmpeg-<package name>` format
 
     ```
-    pod 'mobile-ffmpeg-full', '~> 4.3.2'
+    pod 'mobile-ffmpeg-full', '~> 4.4'
     ```
 
-2. Execute FFmpeg commands.
+2. Execute synchronous FFmpeg commands.
     ```
     #import <mobileffmpeg/MobileFFmpegConfig.h>
     #import <mobileffmpeg/MobileFFmpeg.h>
