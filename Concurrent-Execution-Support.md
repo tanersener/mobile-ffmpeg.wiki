@@ -1,8 +1,8 @@
-`v4.3.1` introduces concurrent execution support for both `FFmpeg` and `FFprobe`. You can start running multiple commands at the same time without waiting other executions to finish.
+`v4.3.1` introduces concurrent execution support for both `FFmpeg` and `FFprobe`. You can start running multiple commands at the same time without waiting for other executions to finish.
 
 **Return code**
 
-For synchronous executions, return code returned by the method call represents the completion status of that command. On async API methods, `ExecuteCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS` includes `returnCode` field, which carries the completion status.
+For synchronous executions, integer returned by the method call is the return code of that execution. On async API methods, `ExecuteCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS` includes `returnCode` field, which represents the completion status.
 
 **Cancel**
 
@@ -22,6 +22,6 @@ For synchronous executions, return code returned by the method call represents t
 
 **Command Output**
 
-`LoCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS` includes `executionId` field. You can identify which log call belongs to which execution by looking at the value of that field. Note that for synchronous executions `executionId` is always 0.
+`LogCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS` includes `executionId` field. You can identify which log call belongs to which execution by looking at the value of that field. Note that for synchronous executions `executionId` is always 0.
 
 Unfortunately, `Config.getLastCommandOutput()` method does not support concurrent executions. It returns output from all commands being executed at that moment. 
