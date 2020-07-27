@@ -1,11 +1,9 @@
-This project contains source code of `MobileFFmpeg`, `FFmpeg` and the following external libraries. `MobileFFmpeg` top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`) compile these external libraries according to the build options provided.
-
-Additionally, there are libraries with GPL license which are also supported by the top level build scripts. Their source code is not included in the repository and downloaded when enabled. If any of them is enabled, `MobileFFmpeg` is subject to the GPL v3.0 license.
+This project generates binaries for `MobileFFmpeg`, `FFmpeg` and the following external libraries. `MobileFFmpeg` top level build scripts (`android.sh`, `ios.sh` and `tvos.sh`) compile these external libraries according to the build options provided.
 
 ### External Libraries
 
 These libraries are supported by `FFmpeg` and needs to be compiled before `FFmpeg`, when enabled.
-Below you can see the list of external libraries included and dependencies between them. Their versions can be found in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
+Below you can see the the dependencies between them. Their versions can be found in the [Versions](https://github.com/tanersener/mobile-ffmpeg/wiki/Versions) page.
 
 - chromaprint
 - fontconfig
@@ -86,10 +84,10 @@ Since `v1.1`, `fontconfig` and `libass` depends on `expat` instead of `libxml2`.
 Starting from `v2.x`, `libjpeg` is replaced with `libjpeg-turbo`. Both `libwebp` and `tiff` depends on it. `libjpeg-turbo` is a `libjpeg` fork which uses SIMD instructions to accelerate JPEG operations.
 
 ### libiconv 
-Since `v4.3.1`, libiconv external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libiconv` system library.
+Since `v4.3.1`, libiconv external library is used only on `Android` platform. `iOS` and `tvOS` platforms use `libiconv` system library.
 
 ### libuuid 
-Since `v4.3.2`, libuuid external library is only used on `Android` platform. `iOS` and `tvOS` platforms use `libuuid` system library.
+As of `v4.3.2`, libuuid external library is used only on `Android` platform. `iOS` and `tvOS` platforms use `libuuid` system library.
 
 ### vo-amrwbenc
-Starting from `v4.4.LTS` and `v4.4`, libopencore-amrwb which provides an amr-wb decoder is replaced with vo-amrwbenc external library. vo-amrwbenc includes VisualOn AMR-WB encoder.
+Starting from `v4.4.LTS` and `v4.4`, libopencore-amrwb, which provides an amr-wb decoder, is replaced with vo-amrwbenc external library which includes VisualOn AMR-WB encoder.
