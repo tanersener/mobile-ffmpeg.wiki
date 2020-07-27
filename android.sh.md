@@ -1,6 +1,6 @@
-`android.sh` builds FFmpeg and MobileFFmpeg for Android platform.
+`android.sh` builds `FFmpeg` and `MobileFFmpeg` for Android platform.
 
-By default five Android ABIs (armeabi-v7a, armeabi-v7a-neon, arm64-v8a, x86 and x86_64) are built without any external libraries enabled. Options can be used to disable ABIs and/or enable external libraries. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends an Android Archive (AAR) file is created under the prebuilt folder.
+By default five Android ABIs (`armeabi-v7a`, `armeabi-v7a-neon`, `arm64-v8a`, `x86` and `x86_64`) are built without any external libraries enabled. Options can be used to disable ABIs and/or enable external libraries. Please note that `GPL` libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends an Android Archive (AAR) file is created under the `prebuilt` folder.
 
 Options can be used to disable ABIs and/or enable external libraries.
 
@@ -16,7 +16,7 @@ Options:
   -f, --force			ignore warnings
 
 Licensing options:
-  --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
+  --enable-gpl			allow use of GPL libraries, created libs will be licensed under GPLv3.0 [no]
 
 Platforms:
   --disable-arm-v7a		do not build arm-v7a platform [yes]
@@ -56,6 +56,7 @@ Libraries:
   --enable-speex		build with speex [no]
   --enable-tesseract		build with tesseract [no]
   --enable-twolame		build with twolame [no]
+  --enable-vo-amrwbenc		build with vo-amrwbenc [no]
   --enable-wavpack		build with wavpack [no]
 
 GPL libraries:
@@ -67,6 +68,7 @@ GPL libraries:
 
 Advanced options:
   --reconf-LIBRARY		run autoreconf before building LIBRARY [no]
+  --redownload-LIBRARY		download LIBRARY even it is detected as already downloaded [no]
   --rebuild-LIBRARY		build LIBRARY even it is detected as already built [no]
 ```
 
