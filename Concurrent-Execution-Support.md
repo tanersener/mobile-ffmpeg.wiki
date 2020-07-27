@@ -2,11 +2,15 @@
 
 **Return code**
 
-For synchronous executions, integer returned by the method call is the return code of that execution. On async API methods, `ExecuteCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS` includes `returnCode` field, which represents the completion status.
+For synchronous executions, integer returned by the method call is the return code of that execution. 
+
+On async API methods, `ExecuteCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS` includes `returnCode` field, which represents the completion status.
 
 **Cancel**
 
-`cancel()` method can be used to cancel all ongoing executions. If you need to cancel a specific execution, start a new execution using the new `Async` API introduced in `v4.4`, get the `executionId` of that execution and invoke the `cancel` method with that id.
+`cancel()` method can be used to cancel all ongoing executions. 
+
+If you need to cancel a specific execution, start a new execution using the new `Async` API introduced in `v4.4`, get the `executionId` of that execution and invoke the `cancel` method with that id.
 
 - **Android**
   ```
@@ -22,6 +26,6 @@ For synchronous executions, integer returned by the method call is the return co
 
 **Command Output**
 
-`LogCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS` includes `executionId` field. You can identify which log call belongs to which execution by looking at the value of that field. Note that for synchronous executions `executionId` is always 0.
+`LogCallback` interface on Android and `ExecuteDelegate` on `iOS/tvOS`, both include a field named `executionId`. This field is the id of execution that log call belongs to. You can use this field to get/collect logs for a specific execution. Note that for synchronous executions, `executionId` is always 0.
 
 Unfortunately, `Config.getLastCommandOutput()` method does not support concurrent executions. It returns output from all commands being executed at that moment. 
