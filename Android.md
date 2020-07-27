@@ -1,4 +1,4 @@
-1. Add MobileFFmpeg dependency to your `build.gradle` in `mobile-ffmpeg-<package name>` format.
+1. Add MobileFFmpeg dependency to your `build.gradle` in `mobile-ffmpeg-<package name>` pattern.
     ```
     dependencies {
         implementation 'com.arthenica:mobile-ffmpeg-full:4.4'
