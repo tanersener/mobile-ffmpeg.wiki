@@ -41,6 +41,7 @@
      -  [[Decreasing Binary Size|How-to-decrease-binary-size]]
      -  [[Reconf Option]]
      -  [[Rebuild Option]]
+     -  [[Redownload Option]]
      -  [[Optimize for Speed Option|Speed-Optimization]]
      -  [[Known Issues]]
      -  [[ASM Support]]
