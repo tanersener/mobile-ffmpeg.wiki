@@ -1,6 +1,6 @@
-`ios.sh` builds FFmpeg and MobileFFmpeg for iOS platform. 
+`ios.sh` builds `FFmpeg` and `MobileFFmpeg` for iOS platform. 
 
-By default seven architectures (armv7, armv7s, arm64, arm64e, i386, x86-64 and x86-64-mac-catalyst) are built without any external libraries enabled. Options can be used to disable architectures and/or enable external libraries. Please note that GPL libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends, library bundles are created under the prebuilt folder. By default framework bundles and universal fat binaries are created. If `--xcframework` option is provided then `xcframework` bundles are created.
+By default seven architectures (`armv7`, `armv7s`, `arm64`, `arm64e`, `i386`, `x86-64` and `x86-64-mac-catalyst`) are built without any external libraries enabled. Options can be used to disable architectures and/or enable external libraries. Please note that `GPL` libraries (external libraries with GPL license) need `--enable-gpl` flag to be set explicitly. When compilation ends, library bundles are created under the `prebuilt` folder. By default framework bundles and universal fat binaries are built. If `--xcframework` option is provided then only `xcframework` bundles are created.
 
 Options can be used to disable architectures and/or enable external libraries.
 
@@ -17,7 +17,7 @@ Options:
   -f, --force			ignore warnings and build with given options
 
 Licensing options:
-  --enable-gpl			allow use of GPL libraries, resulting libs will be licensed under GPLv3.0 [no]
+  --enable-gpl			allow use of GPL libraries, created libs will be licensed under GPLv3.0 [no]
 
 Platforms:
   --disable-armv7		do not build armv7 platform [yes]
@@ -32,7 +32,6 @@ Libraries:
   --full			enables all non-GPL external libraries
   --enable-ios-audiotoolbox	build with built-in Apple AudioToolbox support[no]
   --enable-ios-avfoundation	build with built-in Apple AVFoundation support[no]
-  --enable-ios-coreimage	build with built-in Apple CoreImage support[no]
   --enable-ios-bzip2		build with built-in bzip2 support[no]
   --enable-ios-videotoolbox	build with built-in Apple VideoToolbox support[no]
   --enable-ios-zlib		build with built-in zlib [no]
@@ -63,6 +62,7 @@ Libraries:
   --enable-speex		build with speex [no]
   --enable-tesseract		build with tesseract [no]
   --enable-twolame		build with twolame [no]
+  --enable-vo-amrwbenc		build with vo-amrwbenc [no]
   --enable-wavpack		build with wavpack [no]
 
 GPL libraries:
@@ -74,6 +74,7 @@ GPL libraries:
 
 Advanced options:
   --reconf-LIBRARY		run autoreconf before building LIBRARY [no]
+  --redownload-LIBRARY		download LIBRARY even it is detected as already downloaded [no]
   --rebuild-LIBRARY		build LIBRARY even it is detected as already built [no]
 ```
 
