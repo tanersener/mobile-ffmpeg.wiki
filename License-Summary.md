@@ -44,6 +44,7 @@
 | [tesseract](https://github.com/tesseract-ocr/tesseract) | Apache License v2.0 |
 | [tiff](http://www.libtiff.org) | BSD like license |
 | [twolame](http://www.twolame.org) | LGPL v2.1+ |
+| [vo-amrwbenc](https://sourceforge.net/projects/opencore-amr) | Apache License v2.0 |
 | [wavpack](http://www.wavpack.com) | New BSD License |
 | [x264](https://www.videolan.org/developers/x264.html) | GPL v2.0 |
 | [x265](https://bitbucket.org/multicoreware/x265/wiki/Home) | GPL v2.0 |
