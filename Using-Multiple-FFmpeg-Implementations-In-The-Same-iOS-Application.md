@@ -8,6 +8,8 @@ You can use those 7 `FFmpeg` frameworks without `MobileFFmpeg`. But you can not 
 
 If you add another `FFmpeg` implementation into your application you may experience unexpected errors or crashes. It all depends on how the second `FFmpeg` implementation is packaged and in which order frameworks/libraries are loaded.
 
+Remember that sometimes it may not be possible to resolve those errors.
+
 ### 1. Second FFmpeg as Single Framework/Library
 
 Some libraries like `MobileVLCKit` does not use the same package layout as `MobileFFmpeg` and produce only a single framework/library. `FFmpeg` is included in that single library.
