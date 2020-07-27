@@ -1,6 +1,6 @@
-Build scripts of libraries try to enable all CPU optimizations possible. But some libraries do not support CPU optimizations and configure/build operations fail when asm is enabled.
+Build scripts of the libraries try to enable all CPU optimizations possible. But some libraries do not support CPU optimizations and configure/build operations fail when asm is enabled.
 
-Below you can see the libraries and architectures that do not support asm. Other than that all libraries are built with asm enabled.
+Below you can see the libraries and architectures that do not support asm. Other than these, all libraries are built with asm enabled.
 
 ### Android
 - `gmp`: Enabling assembly produces `cannot locate symbol "__gmp_binvert_limb_table"` error when library is loaded.
