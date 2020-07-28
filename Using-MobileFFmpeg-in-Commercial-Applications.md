@@ -1,4 +1,6 @@
-It is possible to use `MobileFFmpeg` in commercial applications but there are licensing conditions that must be met depending on the version used.
+In order to use `MobileFFmpeg` in commercial applications, there are two things that must be considered.
+
+### 1. Licenses
 
 First of all, please note that `iOS` and `tvOS` libraries are static and `Android` libraries are dynamic/shared.
 
@@ -8,6 +10,6 @@ First of all, please note that `iOS` and `tvOS` libraries are static and `Androi
 
 - When `GPL libraries` are used, either dynamic or static, commercial application will be licensed under `GPL`, all conditions defined by `GPL` must be met. This means `you must make the source code available to the users of your commercial application as described in the GPL, and they must be allowed to redistribute and modify it as described in the GPL`.
 
-#### Openh264
+### 2. Patents
 
-If `MobileFFmpeg` is built with `openh264` library and your commercial application distributes that library, then you are subject to pay `MPEG LA` licensing fees. Refer to [OpenH264 FAQ](https://www.openh264.org/faq.html) page for the details.
+Refer to [Patents](https://github.com/tanersener/mobile-ffmpeg/wiki/Patents) wiki page.
