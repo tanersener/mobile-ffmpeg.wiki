@@ -59,6 +59,7 @@
         -  [[Prerequisites|tvOS-Prerequisites]]
         -  [[tvos.sh|tvos.sh]]
   -  [[External Libraries|External-Libraries]]
+  -  [[Patents|Patents]]
   -  [[License|License]]
         -  [[Summary|License-Summary]]
         -  [[LGPL v3.0|License-LGPL-v3.0]]
