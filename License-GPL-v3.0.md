@@ -1,9 +1,9 @@
-If `MobileFFmpeg` is built using the optional `--enable-gpl` flag then it is subject to the GPL v3.0 with the following copyright notices.
+If `MobileFFmpeg` is built using the optional `--enable-gpl` flag or prebuilt binaries with `-gpl` postfix are used, then MobileFFmpeg is subject to the GPL v3.0 with the following copyright notices.
 
 ## ffmpeg
 
 ffmpeg is licensed under the LGPL v3.0. 
-- On `development` and `master` branches, source code under the src/ffmpeg folder includes all files from `FFmpeg` master tree tagged with `n4.3-dev-2955-g19a16330f4`.
+- On `development` and `master` branches, `ffmpeg` source code is not included in the repository. It is downloaded as part of the build process from `FFmpeg` master tree with `n4.4-dev-416-g1998d1d6af` version tag.
 - On `dev-v3.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `FFmpeg` master tree tagged with `n4.1-10-g59e30c05d7`.
 - On `dev-v2.x` branch, source code under the src/ffmpeg folder includes all files from `v4.0.3` release, plus patch for issue #[7433](https://trac.ffmpeg.org/ticket/7433).
 - On `dev-v1.x` branch, source code under the src/ffmpeg folder is not modified and includes all files from `v3.4.4` release. 
@@ -67,6 +67,10 @@ THE SOFTWARE.
 `GNU Lesser General Public License version 2.1 (LGPL 2.1)`
 
 You can find the full text of the license [here](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html).
+
+### cpu_features
+
+cpu_features is licensed under the Apache License v2.0.
 
 ### expat
 
@@ -165,7 +169,7 @@ gnutls is licensed under the LGPL v2.1 or later. Source code, under src/gnutls f
 
 ### kvazaar
 
-kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to `rt library`. Other than that, all files are from v1.3.0 release.
+kvazaar is licensed under the LGPL v2.1. Source code, under src/kvazaar folder, is not modified but build scripts (configure, configure.ac) are edited to disable linking to `rt library`. Other than that, all files are from v2.0.0 release.
 
 Copyright to the code is held by the following parties:
 2012-2015              Tampere University of Technology
@@ -500,7 +504,7 @@ libvid.stab is licensed under the GPL v2.1 or later. Source code is not included
 ### libvorbis
 
 libvorbis is licensed under the 3-clause BSD License with the following copyright notice. 
-- On `development` and `master` branches, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
+- On `development` and `master` branches, source code includes v1.3.7 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
 - On `dev-v3.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
 - On `dev-v2.x` branch, source code includes v1.3.6 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
 - On `dev-v1.x` branch, source code includes v1.3.5 release and configure script is edited to remove `force_cpusubtype_ALL` flag for iOS / tvOS.
@@ -631,9 +635,9 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## nettle
+### nettle
 
-nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from v3.5.1 release.
+nettle is licensed under the LGPL v3.0. Source code, under src/nettle folder, is not modified and includes all files from v3.6 release.
 
 ### opencore-amr
 
@@ -886,6 +890,10 @@ OF THIS SOFTWARE.
 
 twolame is licensed under the LGPL v2.1 or later. Source code, under src/twolame folder, is not modified but config.sub and config.guess files are updated from http://git.savannah.gnu.org/gitweb/?p=config.git to enable detection of Android ABIs. Other than these two files, all files are from v0.4 release.
 
+### vo-amrwbenc
+
+vo-amrwbenc is licensed under the Apache License v2.0.
+
 ### wavpack
 
 wavpack is licensed under the New BSD License with the following copyright notice.
@@ -919,7 +927,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### x264
 
 x264 is licensed under the GPL v2.0. Source code is not included in the repository. 
-- On `development` and `master` branches, when library is enabled with `--enable-x264` flag, source code of `x264` is downloaded from the latest tested commit at [x264 stable branch](https://code.videolan.org/videolan/x264/commit/296494a4011f58f32adc54304a2654627558c59a). Then top level scripts build x264 library without making any modifications.
+- On `development` and `master` branches, when library is enabled with `--enable-x264` flag, source code of `x264` is downloaded from the latest tested commit at [x264 stable branch](https://code.videolan.org/videolan/x264/commit/cde9a93319bea766a92e306d69059c76de970190). Then top level scripts build x264 library without making any modifications.
 - On `dev-v3.x` branch, source code of `x264 snapshot-20181208-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
 - On `dev-v2.x` branch, source code of `x264 snapshot-20181107-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/).
 - On `dev-v1.x` branch, source code of `x264 snapshot-20180815-2245` is downloaded from [www.videolan.org](ftp://ftp.videolan.org/pub/videolan/x264/snapshots/). 
