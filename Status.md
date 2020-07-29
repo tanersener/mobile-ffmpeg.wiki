@@ -1,6 +1,6 @@
-`master` includes source code of the latest published release `v4.3.2`.
+`master` includes source code of the latest published release `v4.4`.
 
-`development` is the current development branch, includes the source code of `FFmpeg v4.3-x` based releases.
+`development` is the current development branch, includes the source code of `FFmpeg v4.4-x` based releases.
 
 `dev-v3.x` branch includes the source code of `FFmpeg v4.1.x` based releases.
 
