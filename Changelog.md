@@ -35,8 +35,10 @@ All notable changes to this project will be documented in this file.
 [#446](https://github.com/tanersener/mobile-ffmpeg/issues/446),
 [#447](https://github.com/tanersener/mobile-ffmpeg/issues/447),
 [#462](https://github.com/tanersener/mobile-ffmpeg/issues/462), 
-[#466](https://github.com/tanersener/mobile-ffmpeg/issues/466) and 
-[#480](https://github.com/tanersener/mobile-ffmpeg/issues/480)
+[#466](https://github.com/tanersener/mobile-ffmpeg/issues/466), 
+[#480](https://github.com/tanersener/mobile-ffmpeg/issues/480), 
+[#508](https://github.com/tanersener/mobile-ffmpeg/issues/508) 
+and [#511](https://github.com/tanersener/mobile-ffmpeg/issues/511)
 
 ## [v4.4.LTS](https://github.com/tanersener/mobile-ffmpeg/tree/v4.4.LTS) - 24-07-2020
 Long Term Support packages for MobileFFmpeg `v4.4`. Supports the following device specifications.
