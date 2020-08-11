@@ -36,6 +36,7 @@ All notable changes to this project will be documented in this file.
 [#447](https://github.com/tanersener/mobile-ffmpeg/issues/447),
 [#462](https://github.com/tanersener/mobile-ffmpeg/issues/462), 
 [#466](https://github.com/tanersener/mobile-ffmpeg/issues/466), 
+[#472](https://github.com/tanersener/mobile-ffmpeg/issues/472), 
 [#480](https://github.com/tanersener/mobile-ffmpeg/issues/480), 
 [#508](https://github.com/tanersener/mobile-ffmpeg/issues/508) 
 and [#511](https://github.com/tanersener/mobile-ffmpeg/issues/511)
