@@ -18,7 +18,7 @@ If you add one of those libraries into your application, you need to make sure t
 
 You need to edit `OTHER_LDFLAGS` flag in `Pods-<Your App>.debug.xcconfig` file of your project and move the second `FFmpeg` implementation after `MobileFFmpeg`.
 
-For example, in order to to use `MobileVLCKit` inside your application, edit `OTHER_LDFLAGS` and move `-framework "MobileVLCKit"` section after the `-framework "mobileffmpeg”`. If you do that, you will be able to use both libraries without any major issues.
+For example, in order to use `MobileVLCKit` inside your application, edit `OTHER_LDFLAGS` and move `-framework "MobileVLCKit"` flag to end. Or make sure that all `MobileFFmpeg` frameworks `-framework "mobileffmpeg” -framework "libavcodec" -framework "libavdevice" -framework "libavfilter" -framework "libavformat" -framework "libavutil" -framework "libswresample" -framework "libswscale"` are ahead of `-framework "MobileVLCKit"`. If you do that, you will be able to use both libraries without any major issues.
 
 ### 2. Second FFmpeg as Multiple Frameworks/Libraries
 
