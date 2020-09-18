@@ -18,10 +18,39 @@ libswresample.so
 libswscale.so
 ```
 
-To enable NEON support on `armeabi-v7a`, the following libraries with `-neon` postfix are included additionally. 
+To enable NEON support on `armeabi-v7a`, the following libraries with `_neon` postfix are included additionally. 
 ```
-libavcodec-neon.so
-libavfilter-neon.so
-libmobileffmpeg-armv7a-neon
-libswscale-neon.so
+libavcodec_neon.so
+libavdevice_neon.so
+libavfilter_neon.so
+libavformat_neon.so
+libavutil_neon.so
+libmobileffmpeg_armv7a_neon.so
+libswresample_neon.so
+libswscale_neon.so
+```
+
+If you want to decrease the size of `armeabi-v7a` ABI, you can use the following configurations and exclude one of these two architectures.
+- Use this configuration in `build.gradle` to remove `arm-v7a-neon` architecture
+```
+android {
+    packagingOptions {
+        exclude 'lib/armeabi-v7a/*_neon.so'
+    }
+}
+```
+
+- Use this configuration in `build.gradle` to remove `arm-v7a` architecture
+```
+android {
+    packagingOptions {
+        exclude 'lib/armeabi-v7a/libavcodec.so'
+        exclude 'lib/armeabi-v7a/libavformat.so'
+        exclude 'lib/armeabi-v7a/libavfilter.so'
+        exclude 'lib/armeabi-v7a/libavutil.so'
+        exclude 'lib/armeabi-v7a/libswscale.so'
+        exclude 'lib/armeabi-v7a/libswresample.so'
+        exclude 'lib/armeabi-v7a/libavdevice.so'
+    }
+}
 ```
