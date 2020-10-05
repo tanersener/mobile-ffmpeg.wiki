@@ -18,7 +18,7 @@ If `Cocoapods` is not available or you don't want to use `Cocoapods` on your pro
 <p>
 <br/>
 
-**3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`.
+**3.** Open your project in `Xcode` and drag & drop all frameworks from Finder's project folder into your project window inside `Xcode`. Also make sure that `Framework Search Path` for `PROJECT_DIR` is set to `recursive` in `Xcode`.
 
 <img src="https://github.com/tanersener/mobile-ffmpeg/blob/master/docs/assets/ios-frameworks/3.png" width="250">
 <p>
