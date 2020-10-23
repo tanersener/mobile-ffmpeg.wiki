@@ -18,7 +18,40 @@ If you add one of those libraries into your application, you need to make sure t
 
 You need to edit `OTHER_LDFLAGS` flag in `Pods-<Your App>.debug.xcconfig` file of your project and move the second `FFmpeg` implementation after `MobileFFmpeg`.
 
-For example, in order to use `MobileVLCKit` inside your application, edit `OTHER_LDFLAGS` and move `-framework "MobileVLCKit"` flag to end. Or make sure that all `MobileFFmpeg` frameworks `-framework "mobileffmpeg” -framework "libavcodec" -framework "libavdevice" -framework "libavfilter" -framework "libavformat" -framework "libavutil" -framework "libswresample" -framework "libswscale"` are ahead of `-framework "MobileVLCKit"`. If you do that, you will be able to use both libraries without any major issues.
+For example, in order to use `MobileVLCKit` inside your application, edit `OTHER_LDFLAGS` and move `-framework "MobileVLCKit"` flag to the end. Or make sure that all `MobileFFmpeg` frameworks `-framework "mobileffmpeg” -framework "libavcodec" -framework "libavdevice" -framework "libavfilter" -framework "libavformat" -framework "libavutil" -framework "libswresample" -framework "libswscale"` are ahead of `-framework "MobileVLCKit"`. If you do that, you will be able to use both libraries without any major issues.
+
+#### 1.1 Post Install Script for MobileVLCKit
+
+Instead of manually editing `OTHER_LDFLAGS`, it is possible to define a `post_install` script in `Podfile` to make the necessary adjustments. Use the following one if you use `MobileFFmpeg` and `MobileVLCKit` in the same application. It will re-arrange `OTHER_LDFLAGS` and resolve the incompatibilities. Do not forget to replace `MYPROJECT` with your target name.
+
+```
+post_install do |installer|
+    installer.pods_project.targets.each do |target|
+        if target.name == "Pods-MYPROJECT"
+            puts "Updating #{target.name} OTHER_LDFLAGS"
+            target.build_configurations.each do |config|
+                xcconfig_path = config.base_configuration_reference.real_path
+
+                # read from xcconfig to build_settings dictionary
+                build_settings = Hash[*File.read(xcconfig_path).lines.map{|x| x.split(/\s*=\s*/, 2)}.flatten]
+
+                # modify OTHER_LDFLAGS
+                vlc_flag = ' -framework "MobileVLCKit"'
+                build_settings['OTHER_LDFLAGS'].gsub!(vlc_flag, "")
+                build_settings['OTHER_LDFLAGS'].gsub!("\n", "")
+                build_settings['OTHER_LDFLAGS'] += vlc_flag + "\n"
+
+                # write build_settings dictionary to xcconfig
+                File.open(xcconfig_path, "w") do |file|
+                  build_settings.each do |key,value|
+                    file.write(key + " = " + value)
+                  end
+                end
+            end
+        end
+    end
+end
+```
 
 ### 2. Second FFmpeg as Multiple Frameworks/Libraries
 
